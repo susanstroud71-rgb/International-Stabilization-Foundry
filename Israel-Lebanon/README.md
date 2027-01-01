@@ -1,1 +1,7 @@
-test
+Israel–Lebanon Relations: Diplomatic Resolution and Regional Stabilization Frameworks
+
+This directory contains independently developed diplomatic frameworks, protocols, and supporting mechanisms intended to encourage peaceful engagement, the cessation of hostilities, and long-term stability between Israel and Lebanon. These materials explore practical pathways toward de-escalation, border stabilization, civilian protection, independent verification, humanitarian assistance, reconstruction, the safe and voluntary return of displaced populations, and sustainable security arrangements.
+
+The frameworks are offered with respect for the sovereignty, territorial integrity, national dignity, and legitimate security concerns of both nations. They acknowledge the complex historical, political, religious, and regional dimensions of the conflict, including the involvement of non-state armed actors. Their purpose is to facilitate constructive dialogue, address sources of recurring instability, and identify mechanisms that protect civilian populations without prejudice to existing legal, territorial, or diplomatic positions.
+
+All original materials are freely donated for consideration under the **CC0 1.0 Universal Public Domain Dedication**. They may be adopted, adapted, reproduced, or incorporated into other diplomatic initiatives without restriction. These materials do not represent any government, political organization, religious institution, or armed group and are offered in good faith in the interest of peace, human dignity, humanitarian recovery, and enduring regional stability throughout the Middle East.
