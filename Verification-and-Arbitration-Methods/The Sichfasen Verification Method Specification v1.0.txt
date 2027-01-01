@@ -1,0 +1,2909 @@
+THE SICHFASEN VERIFICATION METHOD SPECIFICATION
+Version 1.0
+Adaptive uncertainty, commitment formation, and bilateral trade verification
+
+Prepared for consideration as a modular verification methodology for an
+interim trade agreement between Canada and the United States
+
+17 December 2026 | First complete working specification
+CC0 1.0 Universal public-domain dedication, to the extent applicable to
+the original material in this specification:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+STATUS AND USE
+
+This specification is a donation for consideration, not an offer, treaty,
+official governmental position, or assertion of existing legal authority.
+It establishes a proposed institutional and technical design for review,
+simulation, consultation, adaptation, and possible adoption by competent
+authorities. No proposed obligation becomes operative merely because it
+appears here. Parameters introduced in v1.0 are pilot design defaults, not
+empirically established optima. The worked examples are hypothetical.
+
+Sichfasen is a coined name derived from the German expression
+"Unsicherheit erfassen": capturing, recording, or comprehending
+uncertainty. The method takes conceptual inspiration from The Schrodinger's
+Cat Peace Architecture v1.0 and its distilled bilateral trade verification
+concept. It uses conventional administrative, evidentiary, and negotiation
+mechanisms; it does not depend on quantum mechanics, quantum computation,
+or a literal application of the thought experiment to human behaviour.
+
+DOCUMENT CONTROL
+
+Version    Description
+1.0        First complete specification; incorporates dual-state
+           verification, confidence and observation metrics, controlled
+           convergence, finality, independent findings, rolling-horizon
+           governance, No-Fade continuity, and interoperability.
+
+Normative language: SHALL denotes a required feature of an adopting
+Sichfasen instrument; SHALL NOT denotes a prohibition; SHOULD denotes a
+recommended practice subject to recorded justification for deviation;
+MAY denotes an authorized option. These words prescribe the proposed
+method, not existing legal obligations. SIF identifiers are stable design
+references. Time periods are defaults unless an approved sector protocol
+states otherwise. Business days are days common to both Parties' agreed
+administrative calendar; hours and calendar days are expressly identified.
+All timestamps shall identify timezone and use UTC in the registry.
+
+CONTENTS
+
+ 1. Executive architecture and purpose
+ 2. Scope, authority and foundational commitments
+ 3. Terminology and invariant requirements
+ 4. Institutions, appointments and anti-capture safeguards
+ 5. Dual-state model and obligation lifecycle
+ 6. Compliance registry and historical position memory
+ 7. Provisional positions and confidence bands
+ 8. Bounded commitments, convergence and conflict diagnosis
+ 9. Confidential deliberation and constraint disclosure
+10. Managed observation and adaptive inspection
+11. Evidence confidence and observation-distortion measurement
+12. Negotiation health and position stability
+13. Verified compliance: independent measurement and findings
+14. Flexibility budget and convergence acceleration
+15. Side-channel arrangements and parallel exploration
+16. Deliberately unresolved issues and interpretation diversity
+17. Structured confirmation and commitment finality lock
+18. Managed disclosure and protective controls
+19. Linked obligations and dependency verification
+20. Disagreement resolution and corrective action
+21. Rolling horizon and No-Fade continuity
+22. Review cycle, dashboards and administration
+23. Security, transparency, rights and data governance
+24. Deployment profiles and first 100 days
+25. Validation, failure modes and red-team examination
+Annex A. Sector obligation and verification schedule template
+Annex B. Parameter register and calculation conventions
+Annex C. Worked bilateral automotive example
+Annex D. Worked operational observation and compliance example
+Annex E. Modular interoperability and hybridization contract
+Annex F. Record templates and event vocabulary
+Annex G. Traceability to conceptual sources and improvements
+Annex H. Readiness and acceptance checklist
+Annex I. Glossary and design-source register
+
+
+1. EXECUTIVE ARCHITECTURE AND PURPOSE
+
+1.1 Core proposition
+
+An agreement need not force every negotiable matter into a single settled
+position before cooperation can begin. Sichfasen maintains a distinction
+between uncertainty a Party may legitimately hold about future terms and
+uncertainty a verifier may encounter when determining whether an existing
+obligation has been performed. The former is a negotiation condition; the
+latter is an evidentiary condition. Neither is itself proof of breach.
+Conversely, neither may excuse the nonperformance of an operative
+obligation. This separation permits simultaneous negotiation of future
+measures and verification of existing measures, without confusing a
+preference, a forecast, or a proposed concession with a binding promise.
+
+The method is designed to help Parties:
+(a) register multiple credible outcomes without premature foreclosure;
+(b) discover practical agreement despite unresolved policy differences;
+(c) identify genuine convergence, divergence and negotiation stagnation;
+(d) verify operative obligations using representative evidence;
+(e) detect observation-induced changes in measured performance;
+(f) convert selected candidates into commitments through an explicit gate;
+(g) maintain verification continuity through reviews and agreement changes;
+(h) refer established findings to compatible correction mechanisms without
+    double counting, unauthorized sanctions or overlapping mandates.
+
+1.2 Functional layers
+
+The five primary layers and their interfaces are:
+
+  POSITION LAYER     Candidate outcomes, likelihood estimates, constraints,
+                     ranges, interpretation records, alternative tracks.
+  CONFIRMATION LAYER Selected texts, authorization, disclosure, activation,
+                     commitment finality, supersession and transition.
+  EVIDENCE LAYER     Continuous authorized records, intermittent
+                     inspections, sampling, provenance and confidence.
+  FINDING LAYER      Independent determinations, compliance coverage,
+                     response, correction and review.
+  CONTINUITY LAYER   Versioned memory, rolling programme, No-Fade,
+                     protected archives and modular referrals.
+
+There are two independent decision paths:
+
+  Provisional position -> convergence review -> negotiated text ->
+  provisional confirmation -> authorization -> activation -> binding record
+
+  Operative obligation -> evidence plan -> observation -> evidence review ->
+  finding -> response/appeal -> authorized correction -> re-verification
+
+Activation connects the paths only by creating a verifiable obligation.
+A finding may inform future negotiations, but shall not rewrite a legal
+commitment. A negotiating preference may inform inspection design, but shall
+not alter a finding. An implementation proposal cannot be scored compliant
+before its obligation is operative and its performance is due.
+
+1.3 Intended contribution
+
+Sichfasen is not principally a tariff formula, time-credit scheme, trade
+sanction mechanism or dispute settlement tribunal. Its distinctive
+contribution is an integrated administrative method for holding legitimate
+uncertainty, measuring the quality of convergence and verification, and
+maintaining a disciplined boundary between flexibility and accountability.
+It can operate independently or as part of a larger verification portfolio.
+
+
+2. SCOPE, AUTHORITY AND FOUNDATIONAL COMMITMENTS
+
+2.1 Scope
+
+The Parties are Canada and the United States for the baseline bilateral
+profile. The user of this design may adapt Party count, governance and
+aggregation rules for other agreements through an approved profile; v1.0
+does not silently extrapolate bilateral consent to a multilateral setting.
+Candidate sectors include customs facilitation, conformity assessment,
+agricultural market access, automotive trade, energy, procurement and
+other measures expressly designated by an adopting instrument.
+
+Only obligations listed in an authorized sector schedule (Annex A) may be
+evaluated as operative compliance obligations. Negotiation issues may be
+registered before such designation. No agency, enterprise, province,
+state, territory, Indigenous government, third country, or other person
+shall acquire a duty solely because it is mentioned in a candidate or an
+administrative record. Competent authorities, jurisdiction, delegated
+powers, and necessary domestic procedures shall be identified before
+activation. Nothing in Sichfasen changes a Party's domestic law or
+pre-existing international rights without the lawful instruments needed
+to do so.
+
+2.2 Foundational commitments (FC)
+
+Before enabling binding-sector operation, both Parties shall endorse an
+identical foundational record:
+
+FC-01 Good-faith performance of operative designated obligations, subject
+      to their express conditions, exceptions and lawful remedies.
+FC-02 Non-application of unilateral trade-restrictive measures within the
+      specifically agreed scope except as expressly authorized or reserved
+      under the governing instruments; no inferred general surrender of
+      regulatory, emergency, security or dispute rights.
+FC-03 Maintenance of agreed customs, regulatory and administrative
+      cooperation channels and designated contact points.
+FC-04 Equal procedural access, independent evidence assessment, reasoned
+      findings and an opportunity to respond.
+FC-05 Protection of safety, public welfare, confidential information,
+      lawful oversight and the interests of affected persons.
+FC-06 Non-retroactivity of newly activated obligations and preservation
+      of accrued obligations and historical records under Section 21.
+
+Foundational commitments cannot be reopened by routine technical review.
+Amendment requires express written agreement of both Parties and all
+necessary approvals. No score or algorithm may amend, suspend or waive
+them. Withdrawal, replacement or termination is governed by applicable
+instruments and Section 21, not inferred from failure to agree at review.
+
+2.3 Variable participation
+
+Supplementary strands may be adopted separately, such as additional data
+sharing, environmental verification or supply-chain transparency. Their
+acceptance, responsible authority, operational scope and constraints shall
+be recorded. Declining an unaccepted supplementary strand is not a breach
+and shall not reduce verified compliance or flexibility points. Once
+activated, a supplementary obligation remains subject to the same
+finality and transition rules as other operative obligations.
+
+2.4 Relationship to other instruments
+
+The adoption instrument shall identify the hierarchy of obligations,
+exceptions, remedies and dispute fora. This specification supplies no
+independent authority for customs action, disclosure, inspection access,
+tariffs or penalties. If a conflict is identified, the affected operation
+shall be referred for competent legal determination; unrelated authorized
+monitoring continues. Findings are limited to the designated obligation,
+period and jurisdiction. Negotiating materials and provisional positions
+are without prejudice unless expressly made admissible under applicable
+law; this protection is not a shield for falsified evidence or a bar to
+lawful proceedings. No-precedent treatment cannot override mandatory law
+or a competent adjudicator's authority.
+
+
+3. TERMINOLOGY AND INVARIANT REQUIREMENTS
+
+3.1 Principal definitions
+
+Candidate: a described alternative under consideration, with a stable ID.
+Provisional Position Register (PPR): each Party's approved candidate set,
+including current preference estimates, constraints and version history.
+Confidence Band (CB): an ordinal representation of declared likelihood
+that a candidate will be selected; distinct from evidentiary confidence.
+Negotiation Range (NR): nonbinding interval of acceptable or explored
+outcomes, in specified units and context.
+Binding Range (BR): a legally activated obligation that permits outcomes
+within a precisely defined interval.
+Evidence Confidence Index (ECI): a rubric score for evidentiary fitness,
+not a probability of truth.
+Observation Distortion Index (ODI): a diagnostic measure of the difference
+between comparable observed-window and ordinary-window performance.
+Negotiation Health Index (NHI): a measure of process readiness and health.
+Verified Compliance Index (VCI): a weighted summary of determined
+performance, accompanied by coverage and uncertainty bounds.
+Finality Lock: registry control preventing unauthorized reversion or
+retroactive alteration of an activated commitment.
+Rolling Horizon: continuously maintained planning and review programme.
+No-Fade: continuity of lawful obligations, findings, review rights,
+accrued consequences and records despite administrative transitions.
+Assessment unit: the discrete eligible consignment, action, transaction,
+administrative period or other unit specified in an evidence plan.
+Materiality: importance threshold defined in advance in the sector
+schedule; it cannot legalize a violation by averaging it away.
+
+3.2 Non-negotiable method invariants
+
+SIF-01  A provisional position shall never be treated as an activated
+        commitment merely because it is likely, public or preferred.
+SIF-02  Negotiation health shall never offset or erase noncompliance.
+SIF-03  Missing, disputed or insufficient evidence shall not be deemed
+        compliant; nor shall it alone establish the underlying breach.
+SIF-04  Inspection cadence shall not create gaps in required authorized
+        recordkeeping or override safety-critical monitoring.
+SIF-05  A legally activated obligation shall change only through approved
+        legal and administrative mechanisms, not registry edits.
+SIF-06  Risk scoring, point changes and metric thresholds shall not impose
+        economic measures without express lawful authorization.
+SIF-07  No automatic sunset, lapse, reset, or evidentiary erasure shall
+        occur through passage of a review date or horizon boundary.
+SIF-08  Confidentiality shall be scoped, reviewable, proportionate and
+        subordinate to mandatory disclosures and lawful oversight.
+SIF-09  No Party shall veto a factual assessment by withholding approval
+        of a mutually agreed technical procedure.
+SIF-10  No linkage or external module shall create a new obligation by
+        inference, nor apply duplicate correction for the same harm.
+SIF-11  All consequential states, evidence references, review rights and
+        corrections shall be attributable, versioned and reconstructable.
+SIF-12  A lawful exit shall not be prevented by the continuity architecture;
+        consequences and residual duties survive only to the extent
+        provided by the governing instruments and applicable law.
+
+
+4. INSTITUTIONS, APPOINTMENTS AND ANTI-CAPTURE SAFEGUARDS
+
+4.1 Joint Review Board (JRB)
+
+Each Party appoints an equal delegation, one authorized lead and an
+alternate. The JRB owns the administrative workplan, approves metrics
+before their use, determines policy-level interventions, sponsors
+sectoral instruments, and coordinates handover. It does not decide facts
+by bargaining. Adoption or amendment of obligations, foundational terms,
+operational authority, or remedy rules requires affirmative written
+consent of both Parties and any required domestic approvals. Routine
+administration follows a previously approved delegation schedule;
+otherwise the existing authorized procedure continues pending resolution.
+No new substantive rule may be adopted through silence or missed review.
+The chair rotates between Parties at agreed intervals; chairmanship does
+not confer a casting vote.
+
+4.2 Verification Secretariat (VS)
+
+The Secretariat is a jointly established technical service with a
+separate budget, equal access commitments and functional independence.
+Its responsibilities include registry administration, validation of
+submissions, independent calculation of indices, simultaneous notice of
+findings, coordination of technical assessments and public reporting.
+An adopting instrument shall specify its legal form, audit authority,
+staff protections, funding contributions, and credentials. Funding is
+pooled under a preapproved workplan; contributions shall not be allocated
+to desired outcomes. No Party may unilaterally withhold a particular
+assessor's pay as leverage against a finding.
+
+Appointments follow published competence and conflict criteria, balanced
+input and documented selection. Staff disclose financial, employment,
+family and other relevant interests; conflicted staff recuse. A protected
+reporting channel, anti-retaliation procedure within competent authority,
+and external financial and procedural audit are required. Staff removal
+requires reasoned process, not disagreement with a finding. The JRB shall
+maintain a continuity reserve or alternate service provider authorized
+to preserve essential records and notices if funding is disrupted.
+
+4.3 Inspection Coordination Office (ICO)
+
+The ICO designs the sample plan, recruits and trains Verification
+Officers, schedules authorized windows, maintains sealed schedules and
+monitors officer rotation. It produces inspection reports but cannot
+negotiate the disposition of findings. Officers must be competent in
+the sector, inspection law, statistical design, confidentiality, evidence
+handling and conflicts. No officer shall lead more than two consecutive
+routine cycles in the same sector without a recorded competence-based
+exception, independent second review and a rotation plan. Preserving
+specialist expertise is permitted; capture prevention shall not require
+unqualified replacement.
+
+4.4 Sectoral Working Groups (SWGs)
+
+Each SWG has reciprocal technical representation and an independent
+technical chair or facilitator. It proposes sector schedules, validates
+feasibility, identifies legal and technical dependencies, and resolves
+implementation questions without modifying activated text. Its staff
+shall distinguish policy advocacy from verified evidence. Sectoral
+participants and affected stakeholders may advise under a documented
+consultation process without becoming treaty decision-makers.
+
+4.5 Position Officers (POs) and constraint stewards
+
+Each Party appoints a PO and deputy to maintain its PPR, authorize
+negotiation-status communications, record candidate updates and identify
+potential premature foreclosure. The PO is not a verifier of that Party's
+compliance and cannot activate commitments without competent authority.
+A confidential facilitator receives constraint disclosures, and the
+steward of a held-open issue maintains its rationale and milestones.
+These roles may be combined in a small deployment only if conflicts
+and access boundaries are documented.
+
+4.6 Independent Technical Review Panel (ITRP)
+
+The Parties shall preapprove an independent roster and appointment
+mechanism before sector activation. For disputed technical findings,
+one qualified non-conflicted reviewer selected through the agreed roster
+procedure handles straightforward cases; a three-member panel handles
+material or complex disputes. A jointly selected neutral chair is drawn
+from the roster; each Party may nominate a qualified reviewer from the
+same roster within five business days. If it does not, the Secretariat
+uses the preagreed rotation to fill that seat, subject to conflict
+challenge. No ad hoc consent of the Party disputing the finding is
+required after the roster procedure is authorized. The panel issues a
+reasoned technical determination within its delegated competence; it
+cannot activate policy terms or impose unauthorized economic measures.
+If no valid panel can be constituted, the case remains disputed and is
+referred to the designated dispute forum while the Secretariat preserves
+evidence. It shall not be converted to a passing finding.
+
+4.7 Separation of functions
+
+The PO proposes; the competent authority authorizes; the Secretariat
+records; the ICO observes; the designated assessment officer determines;
+the ITRP reviews; the JRB coordinates; the authorized authority orders
+any lawful correction. A single person must not originate evidence,
+approve their own material finding, and adjudicate its challenge. All
+delegations, replacements and recusals are registered. Both Parties have
+access to the same non-restricted record and receive notices concurrently.
+
+
+5. DUAL-STATE MODEL AND OBLIGATION LIFECYCLE
+
+5.1 Negotiation states (N-states)
+
+N0 Registered: issue and candidate identity validated, no commitment.
+N1 Exploring: credible alternatives and supporting information open.
+N2 Converging: required convergence/readiness evidence is developing.
+N3 Selected: one text identified for structured confirmation, still
+   nonbinding unless it independently embodies an already operative duty.
+N4 Provisionally confirmed: both authorized negotiating representatives
+   have endorsed identical draft text subject to approvals and activation.
+N5 Authorization complete: documentary conditions and required domestic
+   approvals verified; activation pending or scheduled.
+N6 Activated: operation moves to the legal commitment track.
+NH Held open: a documented unresolved element not presently ready.
+NA Archived: choice not selected, replaced or withdrawn; searchable
+   historical lineage maintained subject to lawful retention controls.
+
+A Party may retract its own N0-N5 candidate or provisional confirmation
+before legal activation, subject to the actual authorization instruments
+and recorded reason. No such retraction excuses any preexisting duty.
+No post-activation retraction is permitted through the N-state interface.
+The Secretariat logs each change; the issue may have multiple candidate
+states until an exclusive choice is selected. An activated obligation's
+renegotiation creates a new issue version, not a reversion of N6.
+
+5.2 Legal states (L-states)
+
+L0 Draft: not operative; no VCI denominator contribution.
+L1 Authorized, not yet operative: authority and effective condition
+   recorded; no performance finding for a duty not yet due.
+L2 Operative: performance or continuing conditions may be verified.
+L3 Expressly suspended in whole or part: legal basis, precise extent,
+   effective condition and residual obligations recorded; unsuspended
+   duties stay in L2.
+L4 Superseded or concluded under applicable instrument: closed to new
+   duties within that scope, open to valid historical verification,
+   remedies, appeals and retention.
+L5 Transferred: successor authority assumes identified duties or records
+   under an approved handover; underlying legal status separately retained.
+
+5.3 Finding states (F-states)
+
+F0 Not assessed; F1 In assessment; F2 Verified conforming; F3 Verified
+partially conforming (only for expressly divisible duties); F4 Verified
+nonconforming; F5 Indeterminate/insufficient; F6 Disputed; F7 Corrected
+and re-verified; F8 Reversed or superseded finding. F7 and F8 do not erase
+original records. A finding includes assessed period, covered population,
+evidence version, authority, scope, rubric, classification, materiality
+and response rights. A procedural recordkeeping breach, where defined as
+an obligation, receives its own finding; it cannot substitute for proof
+of the underlying performance violation.
+
+5.4 Transition guard
+
+The registry validates each state change against permitted predecessor
+states and records who approved it, the legal basis and the applicable
+effective instant. A changed negotiation state shall not automatically
+alter an L-state or F-state. A finding state shall not change an
+obligation's terms. An obligation may have multiple findings for distinct
+time periods, components or sampled populations; a superseded finding
+remains visible in the authorized audit history. A valid correction
+closes only the identified deficit and period unless its instrument
+expressly provides otherwise.
+
+
+6. COMPLIANCE REGISTRY AND HISTORICAL POSITION MEMORY
+
+6.1 Canonical record
+
+The Compliance Registry (CR) is the authoritative administrative record
+for Sichfasen's internal status, subject to correction and competent
+legal instruments. It is not a substitute for legislation, signed
+agreements or lawful adjudications. The registry assigns immutable
+identifiers to issues, candidates, obligations, evidence sets, cases,
+findings, links, review cycles, controls, events and referrals. A
+candidate ID is not an obligation ID. Versions are monotonic and
+timestamped; old versions cannot be quietly overwritten. The data model
+records relations such as derived-from, supersedes, replaces, confirms,
+refers-to, addresses and transferred-to. Record templates are in Annex F.
+
+6.2 Historical Position Memory (HPM)
+
+Each candidate retains its description, reasoning, feasibility assessment,
+constraint categories, likelihood history, materially changed assumptions,
+and archive reason. When an alternative is reconsidered, the Secretariat
+creates a new version or successor candidate referencing its ancestor;
+the prior probability estimates are not copied forward as current
+estimates. The responsible PO shall identify which assumptions changed
+and which previous technical findings remain relevant. Archived options
+do not remain operative obligations and may not create legal precedent
+without approval. Comparative lessons may be reused in anonymized form
+consistent with access and retention requirements.
+
+6.3 Audit trail and access
+
+All consequential entries are authenticated, time-stamped, access-logged,
+and linked to written authority and source records. A content digest or
+equivalent integrity protection should be maintained over versioned
+evidence manifests; integrity checks establish that content did not
+change, not that it is truthful. Both Parties receive the same
+non-restricted records and notifications. A trusted restricted evidence
+vault can retain source material that cannot be shared in raw form;
+reviewable summaries, methods, provenance and access rules shall be
+provided. Where adequate review cannot be provided, the finding must
+reflect the resulting evidentiary limitation rather than rely on secret
+assertions that cannot be contested.
+
+6.4 Continuity during outage
+
+A degraded-mode register records authorized signed entries and receipt
+times offline. Recovery reconciles entries by unique IDs and version
+checks, flags conflicts for human resolution, and reproduces the actual
+effective time recorded in legal authority. Neither offline operation
+nor restoration creates an automatic new legal activation. Due dates,
+protection measures and pending findings are monitored through agreed
+fallback communication channels. The recovery plan shall be tested
+before operation and at least annually.
+
+
+7. PROVISIONAL POSITIONS AND CONFIDENCE BANDS
+
+7.1 Registration and update
+
+A Party may register at least one and ordinarily no more than ten
+distinct candidates per issue (including an explicit residual option
+where a distribution is supplied). The registry requires a clear outcome,
+affected scope, relevant units, constraints, legal pathway, milestones,
+and a status. For disputed or confidential questions, the Party may
+provide indicative likelihood bands rather than exact estimates and may
+mark the estimate unavailable with reasons. Estimates describe the
+Party's current judgment about selection, not a legal undertaking, a
+statistical forecast validated by the Secretariat, or evidence about
+performance. Honest revisions are expected.
+
+Where mutually exclusive and collectively exhaustive candidates receive
+exact estimates, probabilities shall sum to 100%, with residual "other/
+not yet selected" where appropriate. If bands alone are used, the
+Secretariat checks that their stated lower and upper bounds permit a
+total of 100% (sum of lower bounds <=100 <= sum of upper bounds, with
+endpoint conventions observed). Nonexclusive candidates shall be
+labelled as such; estimates then must not be added as a distribution.
+No Party is required to disclose internal voting intentions, privileged
+advice or sensitive bargaining data to score well.
+
+7.2 Confidence Band scale
+
+Band     Declared selection likelihood     Administrative description
+CB0      0 <= p < 10%                      Remote/exploratory
+CB1      10 <= p < 20%                     Possible
+CB2      20 <= p < 30%                     Emerging possibility
+CB3      30 <= p < 40%                     Developing preference
+CB4      40 <= p < 50%                     Material preference
+CB5      50 <= p < 60%                     Majority likelihood
+CB6      60 <= p < 70%                     Strong preference
+CB7      70 <= p < 80%                     Advanced preference
+CB8      80 <= p < 90%                     Highly likely
+CB9      90 <= p <= 100%                   Near-certain to certain estimate
+CB-U     Undisclosed or not assessable     Not scored as zero
+
+No band, including CB9, signifies an operative commitment. The band
+remains separate from ECI, legal states and VCI. Exact values, if
+provided, are optional for public reporting. A band history shows what
+was declared at each time; it is not proof of knowledge of intentions.
+If the Parties use intervals with open boundaries, the calculation engine
+shall preserve that convention rather than round a 49.99% estimate up
+to CB5. Corrections are versioned, and purposeful fabrication of a
+material submitted fact is handled separately from honest preference
+changes under Sections 14 and 20.
+
+7.3 Evidence of progress
+
+At each review the PO shall record whether each candidate is maintained,
+revised, merged, selected, held or archived; what substantive action
+occurred; dependencies and next steps. Material updates should be filed
+within five business days of awareness, subject to lawful restrictions.
+Where a Party's communication inadvertently portrays a provisional
+candidate as settled, a nonbinding clarification should be sent through
+the PO promptly. This requirement applies to official communications
+under the instrument and does not restrict independent political,
+legislative, journalistic or stakeholder speech.
+
+An anti-evasion review is triggered if more than ten distinct live
+candidates are retained beyond an approved exception, or two
+consecutive reviews show neither documentary progress nor a credible
+constraint-based explanation. The VS checks whether alternatives are
+genuine, distinguishes necessary exploration from obstruction, and
+recommends a scoped response. Counter-signature may apply to new
+candidate registration after a reasoned adverse process finding, never
+to underlying sovereign decisions. No automatic forced confirmation
+follows a high count, long negotiation or changed estimate.
+
+
+8. BOUNDED COMMITMENTS, CONVERGENCE AND CONFLICT DIAGNOSIS
+
+8.1 Negotiation ranges versus binding ranges
+
+A negotiation range is a nonbinding acceptable or explored interval for a
+candidate parameter. Both Parties shall use the same defined units,
+population, reference date, measurement precision and admissible domain
+[Dmin,Dmax]. Where Dmax > Dmin, normalized width equals 100 times
+(U-L)/(Dmax-Dmin). The pilot exploration guidance is 20%-80% of this
+agreed domain. A narrower range is a signal to consider precise text,
+not a compulsory commitment; broader ranges require explanation and a
+narrowing plan, not punishment. The domain cannot be enlarged merely to
+make an interval appear narrow. Qualitative outcomes use coded
+alternatives instead of invented numeric scales.
+
+A binding range, by contrast, shall specify the obligated Party, units,
+lower and upper limits, measurement rule, observation period, allowed
+exceptions, evidence, effective conditions, treatment of uncertainty,
+and remedy authority. Its width is determined by the approved text,
+not the exploratory guidance. For instance, an operative service
+obligation can explicitly allow a decision time between agreed bounds
+with a specified percentile; uncertainty about its measurement is
+handled by Section 13, not by widening the actual obligation. An
+operative range can change only by authorized amendment, not because an
+NR changes. The Secretariat shall preserve both versions independently.
+
+8.2 Overlap
+
+For two comparable closed negotiation intervals A=[La,Ua], B=[Lb,Ub],
+let overlap length I=max(0,min(Ua,Ub)-max(La,Lb)); union length
+U=(Ua-La)+(Ub-Lb)-I. Where U>0, overlap score R=100*I/U.
+For a single common endpoint with no positive-length overlap, R=0
+and a separate "touching" flag applies; if endpoints do not overlap in
+the registered admissible sets, status is divergent. If both are
+identical feasible point ranges, R=100; if they are distinct points,
+R=0 (divergent). Where one is a feasible point inside the other's
+interval, report R=0 with "point feasible" and explicitly examine the
+shared point rather than misclassifying it as no agreement. Discrete
+sets use 100*|intersection|/|union| for nonempty union. Empty or
+incomparable inputs are unassessed, not zero.
+
+Pilot statuses: green R>=50 or identical feasible point; yellow
+0<R<50 or feasible touching/point overlap; red no feasible shared
+outcome. These statuses diagnose opportunities and do not rank either
+Party. Sector protocols may select a more appropriate overlap measure
+in advance and declare it in Annex A. Width, actual shared interval
+and units accompany every score; increasing width just to improve
+overlap is not credited as substantive progress.
+
+8.3 Candidate convergence
+
+For exact mutually exclusive distributions over a common aligned set,
+distribution overlap C=100*sum_i min(pA_i,pB_i), using probabilities
+as fractions, lies between 0 and 100. With only bands, VS may report
+a range of possible C, not an invented midpoint; a conservative bound
+can be found by minimizing or maximizing this expression over all
+feasible distributions satisfying the disclosed bands and sums. If
+alignment or sufficient data is missing, report unavailable. High
+distribution overlap can occur when both Parties are uncertain or
+prefer a residual option. It is not itself a confirmation trigger.
+
+The default readiness screen is a common specified candidate with both
+Parties declaring p>=50% (CB5 or higher), plus a feasible shared
+parameter set, material dependencies identified, matching candidate
+text, and voluntary PO concurrence in proceeding. This is a screening
+criterion, not proof of consent or an absolute numerical veto: both
+Parties may jointly document readiness without numeric estimates.
+Convergence scores cannot compel a decision or bypass approvals.
+
+8.4 Divergence resolver
+
+The Secretariat flags opposite changes of two bands or more for the
+same candidate in one review, a red NR intersection, or evidence that
+negotiated terms have become mutually incompatible. Within seven
+business days the JRB offers a diagnosis session: check comparable
+definitions; identify technical, legal, timing or political constraints;
+test narrower scope, altered sequencing, alternative equivalent outcomes
+or side-channel options; record results and owners. Constructive
+alignment may similarly warrant acceleration when documented evidence
+reduces unresolved prerequisites. The aim is an achievable shared
+outcome, not conformity of each Party's internal thinking.
+
+
+9. CONFIDENTIAL DELIBERATION AND CONSTRAINT DISCLOSURE
+
+9.1 Protected deliberation environment
+
+The Parties may use an access-controlled deliberation environment for
+provisional candidates, feasibility studies and negotiation constraints.
+The Secretariat shall distinguish shared confidential material from
+Party-restricted material; access shall be role-based, least-privileged,
+logged and limited to a stated purpose. Records admitted to restricted
+discussion shall not automatically become public, nor shall confidential
+status automatically restrict a competent authority's lawful access.
+A summary of the process, operative obligations and aggregate status
+should be public to the maximum lawful extent. Legitimate stakeholder
+consultation is part of the design, not an unwanted observation.
+
+9.2 Constraint Disclosure Record (CDR)
+
+Each Party may submit a scoped record of regulatory competence,
+statutory procedures, fiscal or operational feasibility, political
+approval pathways, industry capacity, data limitations, and material
+dependencies. It need not reveal classified, privileged or personally
+sensitive information. Where disclosure is restricted, the facilitator
+records the functional constraint and possible mitigation without
+revealing the protected detail. Officers assess whether a proposal is
+feasible, not whether a Party's beliefs or fears are objectively true.
+The facilitator may share an approved constraint summary with the
+other Party; raw material stays in the agreed access tier. If a material
+constraint cannot be validated enough to support activation or a finding,
+the affected step remains pending rather than assuming it does not exist.
+
+9.3 Negotiating integrity
+
+A Party may hold different lawful interpretations, seek changes, or
+decline a proposed term. Official assertions made under the verification
+instrument must distinguish facts from forecasts, and candidate text
+from binding text. Suspected deception is referred for evidence-based
+review; a subsequent change of mind does not establish that an earlier
+likelihood estimate was false. Protected sources may supply evidence
+through Section 23. Disclosure controls specific to external pressure
+are addressed in Section 18.
+
+
+10. MANAGED OBSERVATION AND ADAPTIVE INSPECTION
+
+10.1 Dual observation design
+
+Authorized routine records are maintained continuously, meaning without
+unapproved gaps in the sector's agreed collection schedule. Routine
+administrative capture may include aggregate customs processing records,
+inspection decisions, permit outcomes and other specified data. Physical
+or intensive external inspection windows are intermittent and timed
+using a concealed, auditable sample schedule where the governing
+authority permits unannounced activity. Reduced onsite presence is
+not reduced obligation. Safety-critical or legally mandated continuous
+monitoring shall remain continuous. No inspection, data access or
+facility entry occurs beyond applicable authorization.
+
+10.2 Sector evidence plan
+
+Before activation the ICO and VS shall document:
+- target population, sampling frame, eligibility exclusions and units;
+- baseline and observation windows with the same metric definitions;
+- routine record source, reporting frequency and completeness checks;
+- sample selection method, strata, sample size justification, clustering,
+  selection probabilities and method of estimating uncertainty;
+- risk-triggered inspections as a designated separate sample stream;
+- observation duration, authorization, notifications and officer rotation;
+- preservation, chain of custody, evidence challenge and missing-data rules;
+- controls for seasonality, route, commodity, firm size, queue conditions,
+  emergency incidents and other relevant comparability variables.
+
+The eligible obligation, denominator, strata, comparison design, and
+materiality policy shall be fixed before analyzing results for a period.
+Any necessary alteration is reasoned, versioned and prospectively
+authorized; material corrections to a flawed prior design require
+reassessment, not quiet retroactive threshold changes.
+
+10.3 Sampling and concealment
+
+Within lawful inspection constraints, the ICO should use probability
+sampling stratified by relevant operational characteristics. Maintain
+a locked pre-selection population or defensible sampling frame and
+an auditable seed or schedule commitment under restricted custody.
+Timing and sampled records are withheld from the assessed operational
+unit until legally required notice or execution. Authorized oversight
+auditors may access the schedule and verify that it was not changed
+to target favourable or unfavourable outcomes. Where unannounced access
+is prohibited, use lawful notice, compare pre-notice and routine
+records, and disclose the limitation. Evidence from targeted inspections
+is reported separately from representative estimates unless the analysis
+properly accounts for selection probabilities. Rotation may be combined
+with staggered locations and independent secondary review to limit both
+capture and inspection-induced behaviour changes.
+
+10.4 Cadence
+
+Default routine self-reporting occurs every 30 calendar days and formal
+review every 60 calendar days. Each sector has a risk tier assigned
+before a cycle, based on prior findings, reliability, materiality, volume,
+anomalies and environmental change, with a published rationale.
+
+Tier       Illustrative onsite/intensive windows per 60-day review*
+Low        at least one
+Standard   at least two
+Elevated   at least three plus focused follow-up as warranted
+
+*These are programme defaults, not claims of statistically sufficient
+sample size. A window may include a randomized set of authorised
+record audits, visits or verifications. Sector protocols may require
+more, use remote sampling, increase sample size within a window or
+approve a different minimum based on feasibility, statutory powers,
+statistical quality and risk. All tiers retain required routine
+recordkeeping, and no tier prevents a necessary urgent inspection.
+
+Move up a tier upon a credible material adverse finding, repeated
+material evidence gaps, or significant corroborated distortion or
+operational change. A single uncertain diagnostic triggers investigation
+rather than an automatic breach. Move down only by affirmative
+recorded approval after two completed reviews with adequate coverage,
+no unresolved material findings or serious reliability alerts, and
+evidence that the minimum tier is adequate. An overdue decision retains
+the last authorized plan or invokes an authorized safety contingency;
+it does not stop recording or evidence preservation. Inspectors report
+factual observations, sampling limitations and any threats to integrity.
+
+10.5 Reconciliation and targeted follow-up
+
+The Secretariat cross-checks routine reports against independently
+selected records, timestamps, source-system totals, documentary
+evidence and authorized third-party datasets. Discrepancies receive
+their own ID and explanation opportunity. A corrected filing retains the
+original record and reason. The ICO may increase representative
+sampling or open targeted fact checks, separately labelled. The
+verification plan shall identify who can request follow-up, which
+powers are available, how refusal is recorded, and what legal channel
+handles a failure to provide required evidence.
+
+
+11. EVIDENCE CONFIDENCE AND OBSERVATION-DISTORTION MEASUREMENT
+
+11.1 Evidence Confidence Index (ECI)
+
+Each material evidence set is assessed against five dimensions. Score
+each 0, 25, 50, 75 or 100 using the anchors below; interpolations
+between anchors are not permitted without an approved revised rubric.
+
+Dimension              Weight  0 anchor / 50 anchor / 100 anchor
+Provenance (P)          .25    absent / traceable but incomplete /
+                               authenticated chain and source
+Independence (I)        .20    uncorroborated conflicted assertion /
+                               some independent checks /
+                               independently corroborated or validated
+Completeness (K)        .25    material population missing /
+                               known partial coverage /
+                               complete or demonstrably representative
+Consistency (C)         .15    unresolved material contradiction /
+                               explainable minor discrepancies or
+                               partial reconciliation /
+                               reconciled with material cross-checks
+Timeliness (T)          .15    unusably stale or out-of-period /
+                               partially timely /
+                               timely and attributable to the full
+                               relevant assessment period
+
+Scores of 25 and 75 indicate documented intermediate cases between
+adjacent anchors. ECI=.25P + .20I + .25K + .15C + .15T. Report all five
+components, justification, evidence manifest, limitations and assessor.
+Where a dimension is unknown rather than poor, explicitly mark it U;
+provide a score interval by assigning unknown components 0 for its
+lower bound and 100 for its upper bound, and do not use the upper bound
+to qualify a finding. ECI measures fitness to support a finding, not
+truth probability, confidence band, opinion certainty or proof of fraud.
+An apparent low-independence source can be corroborated by external
+checks without penalizing routine collection solely for its origin.
+
+Pilot qualification:
+- 80-100: strong, eligible for a determination if other safeguards pass.
+- 65-<80: moderate, eligible with recorded limitations and any specified
+  corroboration if risk and decision standard permit.
+- <65: insufficient for ordinary conclusive finding.
+- For high-impact adverse findings, ECI >=80 is the pilot default.
+- A critical authenticity defect, unresolved contradiction material to
+  classification, invalid sampling frame, unavailable opportunity for
+  meaningful challenge or missing mandatory element blocks the affected
+  determination regardless of aggregate ECI. The outcome is ordinarily
+  indeterminate pending remedy, not automatically nonconforming.
+
+A sector may need a specialized evidentiary standard. It shall state
+required evidence, applicable legal standard, burden of establishing a
+claim, and whether the ECI serves as a supplementary quality screen
+rather than a decision rule. Numeric confidence alone cannot replace
+the actual standard.
+
+11.2 Observation Distortion Index (ODI)
+
+Observation can affect behaviour, or observed windows can differ because
+of real operating conditions. To diagnose this, compare a predefined
+performance measure in randomly selected or adequately matched intensive
+inspection windows (O) and ordinary windows (B). The comparison unit
+must be normalized to 0-100 and oriented so that higher = better.
+For a directly comparable success rate, O and B are percentages. For
+continuous measures, a fixed sector normalization or meaningful
+threshold shall be approved in advance; no retrospective scaling.
+
+Define signed gap D=O-B (percentage points) and ODI=abs(D). Report the
+signed gap, uncertainty interval, sample sizes, period, data source
+and method alongside ODI. Positive D means more favourable measured
+performance during observed windows, not necessarily intentional
+manipulation. Negative D may reflect inspection burden, changed
+conditions or other effects. Stratification, matched controls and
+time effects shall be considered. When sample inclusion probabilities
+vary, use appropriate weighted estimates; when windows are clustered,
+calculate uncertainty at the relevant cluster level or use a defensible
+design-based method. Compare routine records independently validated
+for completeness rather than treating unchecked self-reports as a
+gold standard.
+
+Pilot alert bands, conditional on adequate comparable evidence:
+ODI <5 pp       ordinary variance range: monitor
+5 <= ODI <15 pp attention: evaluate uncertainty and confounding
+ODI >=15 pp     enhanced diagnostic: strengthen sampling and inspect cause
+
+Use the signed gap estimate and its confidence interval jointly:
+if the interval includes zero, report an inconclusive difference even
+when the point estimate enters an alert band. If the comparison is
+underpowered, not representative or lacks a defensible variance
+estimate, label it exploratory and plan additional observations.
+Where a materially significant gap survives predeclared checks, the ICO
+reviews sample design, process conditions and the record system.
+Neither ODI nor an alert itself proves observation-induced misconduct.
+A separate evidence-backed finding is needed to establish an operative
+obligation was violated.
+
+11.3 Statistical decision discipline
+
+The reference confidence level is 95% for representative sample
+estimates unless the sector establishes a more suitable standard.
+The evidence plan specifies precision goals, cluster structure and
+method for interval calculation. For binary performance, an appropriate
+binomial interval may be used only where its sampling assumptions
+are met; probability-weighted or clustered designs require suitable
+design-based inference. Multiple comparisons may warrant correction
+or explicit exploratory designation. A census of complete reliable
+records can have no sampling error but still has measurement,
+classification and completeness uncertainty. All uncertainty relevant
+to the legal test is propagated or explicitly bounded. Sample-size
+and comparison requirements are set from risk and desired precision,
+not from the number of planned inspections alone.
+
+
+12. NEGOTIATION HEALTH AND POSITION STABILITY
+
+12.1 Scored inputs
+
+The NHI describes negotiation process health, not legal performance.
+VS freezes the set of active issues and weights at the start of each
+cycle. Unavailable inputs are U; they are not scored as zero or removed
+to inflate the result. The following pilot components use documented
+checklists, with each listed item worth equal shares:
+
+A. Position discipline (PD): percentage of issue records that pass each
+   of four checks (25 points per check): defined scope and owner; coherent
+   distinct candidates; timely or justified updates; explanations for
+   material changes. Confidentiality-compatible summaries qualify.
+B. Convergence progress (CP): per issue, score four items at 25 each:
+   a comparable outcome definition established or maintained; at least
+   one credible alternative tested or both Parties document that none
+   is needed; a material dependency narrowed/resolved or a verified
+   milestone achieved (or a jointly agreed ready/held-open state
+   maintained as planned); next decision or review milestone recorded
+   with owners. Report overlap trends separately under Section 8 so
+   unchanged high-scoring process does not masquerade as convergence.
+C. Mutual understanding (MU): each Party's summary (up to 1,000 words)
+   of the other's stated objectives, constraints, acceptable scope and
+   outstanding uncertainties is returned for correction. Rate one
+   point per accurately captured category, up to four, using the
+   documented shared or consented information. The VS mediates contested
+   ratings; an unassessable category is U. Assess factual fidelity,
+   not political sympathy, agreement or willingness to reveal restricted
+   material. A Party is not penalized for rejecting the other's policy.
+D. Flexibility health (FH): normalized balance in Section 14; use the
+   two Party balances equally for the bilateral score and show each.
+
+For bilateral issue aggregation, average paired PD and MU scores with
+equal Party weights, then use the predeclared issue weights. CP is
+assessed on joint documented process. FH uses the Party balances, not
+a sum across candidate issues. Each tick is linked to a record so that
+the score can be reconstructed. A component for which no eligible
+issue exists is N/A; report NHI as N/A if there is no active negotiating
+portfolio. Do not invent a health score for a closed issue.
+
+12.2 Negotiation Health Index
+
+For available complete components:
+NHI = 0.25PD + 0.25CP + 0.25MU + 0.25FH.
+For unknown entries, compute a lower and upper bound using 0 and 100,
+and report weighted data availability. Do not rank Parties using an
+incomplete score. Interventions based on bands require a complete score
+or a band supported by the entire feasible interval.
+
+NHI band       Default response
+0-25           Critical: weekly coordination, diagnose process failure
+>25-50         Concerning: targeted facilitator intervention
+>50-70         Stable: ordinary review and milestones
+>70-85         Good: screen ready eligible candidates for confirmation
+>85-100        Excellent: consider voluntary acceleration or exploration
+
+Low NHI shall never automatically activate secrecy, authorize sanctions
+or suppress reporting. High NHI shall never override any F-state, ECI
+gate, legal condition or material dissent. If health decreases, the
+VS shall diagnose the component responsible rather than prescribe a
+generic penalty.
+
+12.3 Position Stability Vector (PSV)
+
+PSV is a process diagnostic with magnitude and directional flags.
+Magnitude M=.25PD + .30CD + .25FH + .20HI, where CD is the weighted
+comparable overlap measure (range R or distribution C as predeclared,
+not both counted for the same dimension), FH is normalized flexibility,
+and HI is holding integrity. HI is based on documented held-issue
+purpose, steward, review and non-interference with operative duties
+(25 each); if there are no held-open issues, set HI=100 only if that
+absence is documented and no eligible held issue was inappropriately
+closed; otherwise mark unavailable. No metric rewards creating more
+candidate positions. For incomplete inputs show bounds.
+
+Flags assessed independently (more than one may be present):
+- READY: Section 8.3 readiness screen satisfied for an identified issue;
+  JRB offers confirmation preparation. The overall M is not a veto.
+- PRESSURE: credible documented events threaten premature foreclosure
+  or information security; evaluate proportionate control under
+  Section 18, without prejudging valid public scrutiny.
+- STAGNANT: two consecutive reviews without substantive milestones or
+  meaningful convergence improvement (pilot threshold: 5 points on
+  comparable C/R, if measured), unless a legitimate hold with plan is
+  recorded; offer diagnosis or parallel exploration.
+- DIVERGING: Section 8.4 trigger; convene conflict diagnosis.
+- HOLDING: documented unresolved dependencies with no evidence of
+  improper obstruction; continue planned stewardship.
+
+These signals are complementary. READY and PRESSURE can coexist, for
+example. A high PSV or NHI expresses process qualities, not legal status.
+
+
+13. VERIFIED COMPLIANCE: INDEPENDENT MEASUREMENT AND FINDINGS
+
+13.1 Obligation-specific test
+
+Before activation, every assessable obligation shall have a versioned
+sector schedule defining the precise duty, obligated authority, effective
+conditions, due dates, legal exceptions, metric and units, acceptable
+range or threshold, population and evidence, evidentiary standard,
+materiality, verification frequency, authorized correction and review
+route. A binding performance target must be expressed intelligibly:
+for example, "at least X% of eligible complete applications receive
+the defined decision within Y agreed business days, excluding
+specified documented exceptions." A vague aspiration or a candidate
+without authority shall remain outside VCI. An obligation may be
+verified by a binary test, bounded interval, milestone or legally
+divisible performance rule, as approved in Annex A.
+
+13.2 Evidence and classification gate
+
+The assessment officer verifies scope, applicable version, authority,
+due status, evidence validity and explicit exceptions, then applies the
+approved decision standard. For a hypothetical at-least target T with
+a sample estimator and an approved interval rule: if the lower bound
+of the relevant performance interval is >=T, establish conformity;
+if the upper bound is <T, establish nonconformity; otherwise classify
+indeterminate pending further evidence. For an at-most target, reverse
+the direction: upper bound <=T establishes conformity; lower bound
+>T establishes nonconformity. For a closed binding range, the approved
+interval shall be wholly inside the range for conformity, wholly
+outside on one side for nonconformity under this conservative pilot
+rule, or otherwise indeterminate. A sector's governing legal standard
+may specify a different decision rule. Precise deterministic evidence
+uses the applicable measurement uncertainty; no artificial interval
+is imposed where not relevant.
+
+A finding shall carry ECI, scope, legal threshold and actual estimate,
+uncertainty interval, exception and missing-data decisions, narrative
+and materiality. If required evidence is unavailable or contradictory,
+F5 applies unless another applicable legal rule authorizes a reasoned
+determination. An obligation to retain or supply lawful records may
+itself be breached, separately. The VS provides preliminary findings
+concurrently to both Parties, allows the Section 20 response, considers
+new evidence, and publishes the resulting technical finding in the
+applicable access tier.
+
+13.3 Verified Compliance Index (VCI)
+
+For each Party and review period, freeze the set of due, operative,
+applicable verifiable obligations and positive predeclared weights w_i.
+An expressly inapplicable or not-yet-due obligation is excluded with a
+recorded reason. For assessed determined items assign v_i as follows:
+1 for conforming, 0 for nonconforming; a predeclared 0<=v_i<=1
+partial performance fraction only for a genuinely divisible obligation
+with an agreed component rule. For a binary target, the measured
+success rate itself is not v_i; a 94% rate against a 95% binding
+threshold is not 94% legal compliance.
+
+Let W be sum of all eligible weights; K sum of determined weights;
+S sum of w_i*v_i among determined items. Classify all indeterminate,
+missing and unresolved contested items as undetermined for the
+conservative displayed aggregate until resolved. If an independently
+operative finding is challenged, display its standing status separately
+and identify precisely what is contested; the case's exclusion from this
+conservative aggregate does not suspend the underlying duty or remedy
+authority.
+
+Coverage               = 100*K/W
+VCI determined portion = 100*S/K (only if K>0)
+All-eligible lower     = 100*S/W
+All-eligible upper     = 100*(S+W-K)/W
+If W=0, report not applicable; if K=0, VCI determined portion is
+unavailable and bounds are [0,100] with 0% coverage. Bounds are logical
+missing-data bounds, not sampling confidence intervals. In the absence
+of a preapproved weighting basis use equal weights, publish rationale,
+and do not change weights after seeing the performance data.
+
+13.4 Separate materiality and completeness alerts
+
+The VCI cannot net noncompliance against good performance elsewhere.
+Every operative foundational breach, material nonconformity, unresolved
+material evidence deficit, and missed response or correction milestone
+remains separately visible to authorized users. A verified conforming
+classification for an aggregate obligation does not conceal discrete
+violations that are individually verifiable under separate obligations.
+The pilot coverage objective is at least 90% by weight; falling below
+it triggers an evidence recovery plan, not an arbitrary presumption of
+noncompliance. Where coverage is below 90%, do not publish a simple
+"compliant" aggregate label. Where it is at least 90%, the bounds,
+material flags and individual findings still accompany any summary.
+
+13.5 Findings after remediation
+
+A corrected finding shall show the original violation period, verified
+corrective act, applicable authority, new assessment window and any
+residual obligations or accrued consequences. Correction does not
+retroactively change the historic VCI. Re-evaluation of a demonstrably
+incorrect finding issues a superseding version with reasons; the
+original calculation can be reproduced as issued and as corrected.
+A later high NHI cannot reopen a settled historical fact.
+
+
+14. FLEXIBILITY BUDGET AND CONVERGENCE ACCELERATION
+
+14.1 Procedural reserve
+
+Each Party starts its first operational cycle with 100 flexibility
+points (FP). Initial and maximum reserve are 100; minimum is zero.
+The reserve measures process behaviour under the agreed negotiation
+protocol and does not represent money, customs days, tariff authority,
+legal entitlement, or the right to demand concessions. It is an
+administrative intervention tool, recorded separately from VCI and any
+external method's account. Points do not reset at each review, change
+of government, or new agreement version.
+
+14.2 Ledger events
+
+Event and amount, applicable only after factual review:
++5  documented productive maintenance, advancement or responsible
+    consolidation of a provisional issue through a substantive milestone.
++5  verified completion of an agreed additional convergence milestone,
+    such as a feasibility study satisfying an unresolved prerequisite,
+    provided it is distinct from a milestone credited above.
+-10 materially premature foreclosure contrary to an expressly agreed
+    process obligation, without authorized basis or prompt clarification.
+-10 established tactical registration or intentional procedural evasion
+    following review and an opportunity to respond.
+-10 materially false objectively checkable statement knowingly submitted
+    under an agreed process requirement, as independently determined.
+
+The positive credit cap is 10 per Party per review; repeated score-driven
+creation, widening, renaming or recycling of candidates earns nothing.
+A Party earns no credit solely by retaining options or reporting higher
+subjective likelihood. Only one debit is assessed for one underlying
+event even if several labels apply, unless separate acts are identified
+and reasoned. No debit for lawful refusal to consent, genuinely changed
+circumstances, required public accountability, exercise of legal rights,
+legitimate reversion before activation, or honest uncertainty.
+
+Apply all finalized debits for the cycle and then finalized eligible
+credits (bounded to 0-100 after cycle settlement), preserving full event
+amounts and recording any amounts clipped by floor or ceiling.
+Provisional disputed debits do not lower the settled balance until
+decided. A later correction is implemented as a replay of the affected
+versioned cycle ledger, with before/after balances and clipping preserved,
+not an unbounded ad hoc credit. If settlement changes subsequent
+effective balances, issue superseding records. At FH assessment,
+use the last settled balances: FH=(F_CA+F_US)/2 for the bilateral case.
+
+A balance below 50 triggers collaborative process diagnosis and agreed
+improvement plan. A balance below 25 also triggers an independent
+process review and enhanced facilitation. Replenishment follows the
+same earned-credit rules. A zero balance is not a forfeiture of
+sovereignty, representation, lawful rights, or access to verification.
+
+14.3 Convergence acceleration protocol (CAP)
+
+After a substantive readiness milestone the VS prepares a short
+Convergence Brief: candidate, documented change, remaining dependencies,
+feasible shared scope, estimated benefit and effort, responsible
+authorities, legal pathway and proposed next decision. The Parties may
+agree to shorten administrative scheduling, appoint a focused technical
+group, align data definitions, stage a demonstration, narrow a term
+or initiate confirmation. No reduction of statutory notice, due
+process, evidence quality or required consultation is automatic.
+Acceleration is not awarded for policy concessions or increased
+likelihood alone; it rewards the removal of credible uncertainty
+through verified work. If new evidence reopens a dependency, pause
+acceleration with reasons; already earned valid credits remain.
+
+
+15. SIDE-CHANNEL ARRANGEMENTS AND PARALLEL EXPLORATION
+
+15.1 Practical side-channel arrangements (SCA)
+
+Where an issue is blocked by a fundamental difference, the Parties
+may pursue a separate practical outcome without requiring resolution
+of the underlying dispute. A proposed arrangement shall specify the
+blocked issue, practical mechanism, legal authority, expected result,
+affected persons, safeguards, evidence plan, interaction with existing
+obligations and replacement conditions. The facilitator checks
+constraint summaries; the SWG checks feasible alternatives; the JRB
+determines whether to register it as a candidate. An approved candidate
+does not confer legal authority; binding implementation requires
+Section 17 or another expressly authorized equivalent procedure.
+
+Default capacity: one new side-channel proposal per Party per review,
+and three approvals per Party in a rolling 12-calendar-month window.
+The JRB may prospectively adjust capacity for documented need, workload
+and anti-capture reasons. These are limits on workload, not the life
+of an arrangement. A recurring review assesses compatibility. When
+the underlying issue is settled, the JRB prepares an affirmative
+replacement or transition instrument specifying whether the side
+arrangement is continued, merged, or lawfully concluded. Resolution
+of the parent issue shall not automatically dissolve a valid
+arrangement or erase accrued duties. No third-party obligation,
+evasion of a foundational commitment or disguised unauthorized
+substitution is permitted.
+
+15.2 Parallel-track exploration (PTE)
+
+Where several credible models remain, the JRB may convene up to three
+active exploration tracks, each testing no more than three paths by
+default. Each has its own team, scope, cost/benefit criteria, feasibility
+criteria, evidence requirements, shared reporting template and
+protected information level. Competing teams may not alter comparison
+criteria after observing their results without documented co-approval.
+Track-specific evaluations identify implementation readiness, legal
+dependencies, affected stakeholders, distributional impacts, risks,
+and evidence limitations; probability estimates remain optional.
+
+A comparative selection review normally occurs after three reviews and
+no later than the twelfth review after opening, unless the JRB
+affirmatively revises the review mandate earlier. The twelfth review
+is a mandatory decision and justification point, not an expiry.
+The Parties may select a candidate for formal confirmation, consolidate
+paths, maintain justified exploration under a renewed rolling plan, or
+archive alternatives by recorded decision. Failure to select triggers
+facilitation, not coerced agreement or automatic termination. An
+unselected path is archived in HPM and may be reopened through a
+new version if assumptions change. Active-track capacity is monitored
+to prevent endless fragmentation.
+
+15.3 Review criteria
+
+Each SCA or PTE shall have at least one objective feasibility criterion,
+a documented relationship to the parent issue, a proportionate resource
+allocation and a success or learning milestone. No pathway can displace
+an operative obligation merely by being attractive. The sector's
+binding performance record continues independently of exploration.
+
+
+16. DELIBERATELY UNRESOLVED ISSUES AND INTERPRETATION DIVERSITY
+
+16.1 Held-open issue register
+
+Each Party may designate up to three held-open issues by default,
+with joint review of shared issues. Designation requires a statement
+of why final resolution is premature, scope, responsible steward, legal
+status, possible paths, milestones, constraints and dependencies.
+The steward maintains the Holding Record (HR), proposes periodic
+review and protects legitimate uncertainty against premature
+foreclosure. Held-open status cannot be applied to already due binding
+performance, used to avoid a material finding, or create an exception
+to an operative obligation. Holding a future policy question does
+not suspend today's rule.
+
+At each review the JRB considers whether to maintain the hold with a
+documented plan, narrow it, select a candidate for confirmation or
+archive it by explicit decision. More than three live designations
+or two unexplained stagnant reviews trigger a process audit. A valid
+hold may persist across rolling horizons; the lack of progress must
+remain visible and justified. An obstructive designation may be
+withdrawn on reasoned process review, with enhanced registration
+checks. No finding compels the Party to accept the other Party's
+underlying policy position.
+
+16.2 Separate interpretation statements
+
+Where the Parties agree on operational conduct but not on the wider
+interpretation of the matter, each may append an Interpretation Statement
+to the common text. The shared operational obligation must still be
+precise enough to verify, including which interpretive differences
+are excluded from performance evaluation. Interpretations do not
+create exceptions or override the common operative text unless the
+Parties expressly authorize them. If the ambiguity affects the actual
+legal standard, withhold activation of the affected portion until
+clarified, or use the governing interpretation/dispute process for
+an existing duty. The verifier shall not select one Party's political
+narrative as truth in order to manufacture agreement.
+
+
+17. STRUCTURED CONFIRMATION AND COMMITMENT FINALITY LOCK
+
+17.1 Confirmation preparation
+
+Upon the readiness screen in Section 8 or jointly recorded equivalent
+readiness, the POs propose a Confirmation Notice with exact candidate
+version, issue scope, prerequisites, impact assessment, draft Annex A
+obligation schedule and legal pathway. The JRB identifies competent
+negotiating and activating authorities, required consultations and
+approval instruments. The normal text preparation window is 7-30
+calendar days, extendable by recorded review. No time window creates
+assent or expiration. Existing commitments continue unchanged.
+
+17.2 Staged confirmation
+
+Stage 1 - Internal selection (N3): each Party selects a preferred
+candidate; the Secretariat checks that both refer to the same
+candidate and subterms. Differing choices go back to exploration.
+
+Stage 2 - Cross-Party examination: compare exact text, translations if
+required, conditions, schedule, verification rules, reserved exceptions
+and any interpretation statements. Prepare a common text digest and
+explicit outstanding items. Do not treat agreement on a slogan or
+high-level principle as agreement on the operative obligation.
+
+Stage 3 - Provisional confirmation (N4): both authorized negotiating
+representatives confirm the identical version in writing, expressly
+subject to required approvals and legal activation. Pilot receipt
+window: five common business days. If a confirmation is not received,
+the candidate remains pending; the Secretariat requests clarification
+and prepares a renewed schedule. Silence is not consent.
+
+Stage 4 - Internal and stakeholder disclosure/approval (Section 18):
+the Parties undertake all required domestic processes, validate the
+operational means, and document approval or outstanding conditions.
+Each Party provides an authorized statement as to readiness and the
+recorded evidence of required approvals. Verification of receipt and
+authentication is administrative; substantive legal sufficiency is the
+responsibility of the competent authority and any applicable forum.
+
+Stage 5 - Authorization complete (N5/L1): the Secretariat checks the
+agreed activation instrument, exact text and version, effective date
+or objectively determinable effective conditions, signatory authority,
+required approvals and readiness to collect evidence. A material
+text change returns the affected term to Stage 2. Nonmaterial clerical
+corrections are jointly certified and versioned.
+
+Stage 6 - Legal activation (N6/L2): on satisfaction of the conditions
+specified by the governing instrument, the Secretariat records the
+actual effective instant and publishes or notifies the operative
+obligation as required by law and agreed procedure. The registry
+acknowledges, not creates, authority. If activation is subject to
+notice or publication, completion of that condition must be established
+before the legal record marks the obligation operative. Where the
+legal text activates independently of the registry entry, correct
+the entry to the actual lawful effective date. The assessment schedule
+starts when its duty becomes due.
+
+17.3 Reversion and anti-oscillation
+
+Before activation, reversion is permitted with notice and a reason
+category (technical infeasibility, domestic approval, newly revealed
+constraint, text mismatch, changed conditions, or other legitimate
+reason). The record returns to the appropriate N-state by versioned
+entry; neither Party shall treat that alone as noncompliance. If a
+separate signed instrument already imposes a duty at an earlier stage,
+that instrument controls and the duty remains in the legal track.
+
+After two successive reversions on the same issue without meaningful
+change in circumstances, a third attempt triggers facilitated review.
+If an independent process finding establishes tactical oscillation,
+the JRB may apply a supervised preparatory interval, ordinarily 90
+calendar days before unsupervised reconfirmation is considered, and
+the applicable nonduplicate FP event. A justified change may receive
+an earlier supervised review. The 90-day checkpoint calls for an
+affirmative reasoned decision to restore normal process or prescribe
+proportionate alternative safeguards, not automatic loss of rights,
+expiry of a candidate or continuing political exclusion. No
+restriction prevents a Party from communicating, participating in
+urgent lawful work, or exercising dispute rights.
+
+17.4 Commitment Finality Lock (CFL)
+
+An activated commitment is locked against unilateral editing,
+probability-based reversion, score-based suspension, and silent
+replacement. To change L2 terms, the system requires an authorized
+amendment, lawful suspension, lawful conclusion, or other legally
+recognized change, including its actual effective instant, scope and
+successor relationship. The registry preserves the original text,
+its authorized versions, performance periods, unresolved findings,
+accrued obligations and applicable review rights. A Party cannot
+alter the historic evaluation period by negotiating a more convenient
+future candidate. A post-activation disagreement about interpretation
+is handled under Section 20 and the governing dispute provisions,
+not by reopening the provisional confirmation process.
+
+
+18. MANAGED DISCLOSURE AND PROTECTIVE CONTROLS
+
+18.1 Phased disclosure
+
+The following pilot planning sequence starts at provisional confirmation,
+not after irrevocable legal activation. Its order and duration are adapted
+to actual domestic approval and publication requirements.
+
+Phase A, internal review: ordinarily allow at least 14 calendar days
+for technical, legal, senior official and other authorized consultation.
+If required approval is not obtained, document reversion or a renewed
+plan under Section 17. No registry score substitutes for authority.
+
+Phase B, stakeholder and approval review: ordinarily allow at least
+30 calendar days for required legislative, public, industry,
+community and other consultations as applicable. The timing, access and
+participation requirements of governing law override the pilot default.
+Neither Party may make the other's internal approval conditional on
+concealing information required for its lawful process.
+
+Phase C, public notification: coordinate the release of common
+operative text, effective conditions, public verification schedule,
+public explanation of any material changes, and separate interpretation
+statements. Where feasible, simultaneous publication reduces asymmetry.
+If law or urgent public interest requires earlier disclosure, disclose
+as required and notify the other Party through authorized channels.
+Historical likelihood bands may be released only at agreed access
+level, with necessary redaction and context; no mandatory publication
+of privileged bargaining estimates. Public notice may itself be a
+legal condition of activation.
+
+18.2 Controls and limits
+
+The VS may administer the following scoped controls under authority
+specified in the adopting instrument:
+- Channel access control: restrict access to identified deliberative
+  records and sessions, not independent journalism or political speech.
+- Third-party access screening: verify authorization and conflicts of
+  advisers and outside participants; preserve required consultations
+  and lawful oversight.
+- Managed official communications: coordinate official release of
+  defined draft negotiation material; maintain timely accurate public
+  information about operative measures and rights.
+- Incident response: contain unauthorized access, verify suspected
+  leaks or false material, preserve evidence, inform affected authorities
+  and communicate accurate corrections.
+
+Restrictions must identify record categories, purpose, lawful authority,
+necessary scope, named decision owner, access exclusions and next review.
+No blanket media ban, censorship power, denial of legislative oversight,
+or obstruction of a legitimate whistleblower, safety alert, emergency
+notification, mandatory information request or court order is conferred.
+A low score, material breach or political embarrassment alone is not
+grounds for heightened controls. The Party or facilitator proposing
+the control bears responsibility for a reasoned necessity assessment.
+
+18.3 Rolling protective-control review (replacing automatic expiry)
+
+Every protective-control order has a rolling review horizon, not a
+sunset. The default is review at each 60-day cycle, and heightened
+controls receive a scoped review no later than 14 calendar days after
+activation and at shorter intervals if risk warrants. At three
+consecutive regular reviews with a heightened control still in use,
+the JRB shall convene an enhanced proportionality and exit-readiness
+review, including ITRP or other preauthorized independent assessment.
+Possible affirmative outcomes: maintain justified scope, narrow it,
+replace it with ordinary safeguards, authorize phased deactivation,
+or terminate a specific control. A record shall state why lesser
+restrictions suffice or do not.
+
+A layer may be lifted through an agreed 14-calendar-day observation
+test of the safer baseline. At the end, the authority evaluates
+evidence and records whether to complete deactivation, modify
+protections, or reinstate a scoped layer by reasoned decision.
+Neither the test endpoint nor three reviews turns protection off
+automatically. Equally, continuing a control without substantive
+necessity review is not valid administration: a missed review
+triggers overdue notice, urgent independent review within five
+business days, and affirmative action by the delegated authority
+to remove restrictions no longer justified. Existing lawful
+ordinary privacy, source protection, record integrity and mandatory
+disclosure duties shall be maintained; the prior order is not a
+license to exceed its lawful basis. No-Fade preserves the control
+history and lawful residual protections, not perpetual secrecy.
+
+
+19. LINKED OBLIGATIONS AND DEPENDENCY VERIFICATION
+
+19.1 Linked Obligation Instrument (LOI)
+
+The Parties may explicitly correlate two or more obligations where
+reciprocal action, compatibility or sequencing is important. A LOI
+shall identify each obligation ID and version, responsible authorities,
+link type, triggering event, evidence and decision rule, units and
+calculation if applicable, permissible adjustment bounds, authorized
+effect, notification and challenge procedure, dependency graph,
+material exceptions, effective conditions, remedy and replacement
+mechanism. It passes Section 17 where it creates or changes legal
+duties. A provisional linkage is a candidate only.
+
+Three baseline types:
+- Symmetrical: specified reciprocal standards or agreed parity rule.
+- Cascading: verification of an event enables a later prescribed stage,
+  with sequence and dependency conditions defined.
+- Mirrored: each Party undertakes a corresponding specified action,
+  subject to the agreed differences in jurisdiction or context.
+
+The graph shall identify circular dependency risks. A cycle of
+mutually dependent actions requires an explicit synchronized activation
+or agreed initial step; otherwise it cannot operate by inference.
+
+19.2 Event handling
+
+A Party shall notify the Secretariat within 24 hours of awareness of
+a material event affecting an LOI where feasible and lawfully required;
+if not feasible it records reasons and provides notice as soon as
+permitted. Candidate position changes create linked alerts, not changes
+to another Party's position or binding duty. The VS validates the event
+and displays proposed consequences to both affected authorities.
+The receiving authority confirms the event or requests technical
+review. A disputed trigger remains visibly pending; a vested
+entitlement or operative duty arising under the actual legal rule
+is not suspended solely by a registry delay.
+
+Automated calculation, notices and proposed updated records are allowed.
+Automatic legal consequences are allowed only to the precise extent
+expressly prescribed by the existing activated LOI, with objective
+conditions, bounded effects, an authoritative event record and
+challenge/reversal process. Even then the software records the effect
+provided by the legal instrument; it cannot invent a new obligation.
+No external method's score can alter linkage by inference.
+
+19.3 Adjustment and continuity
+
+An untenable dependency triggers a joint adjustment review, not
+automatic dissolution of both obligations or retaliatory suspension.
+Maintenance, re-sequencing, scoped suspension or dissolution require
+the authority provided by the LOI or governing instrument and a
+recorded effective condition. Unaffected obligations continue;
+accrued performance, findings, appeals and correction duties are
+preserved by Section 21. Where one linked event feeds several
+verification or correction systems, use the same source event and
+case links and apply Annex E's nonduplication check.
+
+
+20. DISAGREEMENT RESOLUTION AND CORRECTIVE ACTION
+
+20.1 Distinguish dispute classes
+
+Class N: candidate preferences, interpretation proposals, negotiation
+process or readiness. Handle through SWGs, facilitation and JRB;
+no body may compel consent to a new trade obligation.
+
+Class E: evidence provenance, representativeness, confidence,
+distortion, classification or score calculations. Handle through
+technical clarification and independent review.
+
+Class L: legal authority, operative text, exceptions, jurisdiction
+or entitlement/remedy disputes. Refer to the competent forum defined
+in the governing instrument. The ITRP may clarify technical facts
+but shall not usurp legal determination.
+
+Class P: institutional procedure, access, conflict of interest,
+confidentiality, budget ledger or record integrity. Route to the
+designated independent reviewer and legal forum where applicable.
+
+A case may involve multiple classes, each with an explicit owner,
+status and prerequisite. A political deadlock shall not block a
+factual report solely because the report is unwelcome.
+
+20.2 Procedure
+
+1. Issue preliminary finding or process notice with record ID,
+   authority, facts, evidence, limitations, calculation and proposed
+   classification; send concurrently to designated Parties.
+2. Allow ten business days for response by default, with reasonable
+   documented extension for complexity, lawful restrictions or
+   exceptional circumstances. Allow meaningful access to reviewable
+   evidence or a safe alternative that meets the applicable standard.
+3. The assessment officer considers the response, records accepted or
+   rejected points with reasons, and issues a determination or
+   indeterminate result. Ordinary target: five business days after
+   response closes.
+4. Either Party may request independent technical review through the
+   roster within ten business days of notice, or later to the extent
+   permitted by the governing rules. Specify challenge scope and
+   grounds. The panel targets a decision within 20 business days of
+   appointment, with documented extensions for complexity.
+5. Record the panel's reasoned disposition, scope, updated status,
+   applicable legal referral and effect on existing technical
+   determination. Findings do not require JRB consensus to be recorded
+   when the review authority is already delegated.
+6. If a legal issue remains, the designated competent forum resolves it.
+   Pending resolution the registry retains the standing obligation,
+   records the issue and applicable interim authority, and avoids
+   automatic enforcement outside that authority.
+
+The default windows are action and escalation targets, not sunset
+mechanisms. Missing a deadline produces notice, reasons and a
+recovery or escalation schedule. It does not produce deemed assent,
+automatic forgiveness, deletion or a new sanction. Hearings required
+by law or approved rules shall be afforded. Urgent legally authorized
+protective measures may proceed under the applicable instruments with
+prompt notice and review; normal safety and welfare obligations are
+not held hostage to negotiation.
+
+20.3 Correction pathway
+
+A determined nonconformity receives a correction record identifying
+the duty and affected period, materiality, root-cause inquiry,
+responsible authority, proposed corrective action, due condition,
+verification plan and authorized remedy route. Technical correction
+may include record reconciliation, restored access, corrected process,
+training, administrative capacity improvements or other lawfully
+agreed measures. The JRB promotes cooperative restoration and
+proportionate response while leaving any economic authorization to
+the competent authority. If the governing instrument expressly
+authorizes incentives, trade adjustments or temporal remedies, the
+VS may transmit an authenticated referral through Annex E.
+
+A foundational-commitment violation triggers immediate notice and
+emergency coordination under the governing authority. It shall not
+automatically seal the deliberation environment, stop unrelated
+humanitarian/safety channels, suspend sectoral obligations or impose
+tariffs. Materiality, causation, evidence, third-party impact, scope,
+proportionality, cumulative effects, lawful authority and review rights
+are assessed before a response. Repeated nonperformance triggers
+enhanced inspection and escalation as prescribed, not a fictitious
+automatic correction. Only independent re-verification closes the
+evidentiary deficit; a promised plan alone does not close it.
+
+
+21. ROLLING HORIZON AND NO-FADE CONTINUITY
+
+21.1 General prohibition on automatic sunset
+
+The Parties shall not design Sichfasen or any of its associated
+procedural safeguards with automatic expiration solely upon passage of
+time, completion of a review cycle, the end of a planning horizon, a
+change of officeholder, an administrative lapse or failure to renew
+paperwork. This principle extends to the programme itself, schedules,
+candidate histories, confidentiality orders, held-open matters,
+side-channel arrangements, links, pending cases and accepted corrective
+records. Ordinary milestones, evidence periods, response targets and
+legally agreed effective conditions remain necessary; they initiate
+actions or define performance, not automatic erasure of the architecture.
+
+This design does not purport to extend an external treaty, domestic
+statutory authority, expressly finite substantive measure or lawfully
+concluded instrument beyond its actual legal authority. An adopting
+instrument must lawfully provide continuity of authority and residual
+duties before deployment. If authority actually ceases, new operations
+requiring that authority cease accordingly, while lawful handover,
+record retention, adjudication access and accrued rights remain
+protected to the extent authorized. No-Fade is not a unilateral
+extension of another Party's substantive obligations.
+
+21.2 Rolling programme
+
+The VS maintains a forward 12-calendar-month operational programme
+with detailed first 60-day activities, next-cycle schedule and
+quarterly milestones. Each regular review extends the end of the
+programme to 12 months from that review, subject to authorized planning
+parameters. The operative legal agreement, evidentiary baselines and
+settled ledger do not reset. Reviews examine:
+- due and pending verification, findings, appeals and corrections;
+- evidence coverage and risk-tier changes;
+- unfinished approvals, holds, parallel tracks and side arrangements;
+- confidentiality necessity, source protection and lawful transparency;
+- budget, staffing, officer rotation and institutional dependencies;
+- successor rules, readiness, instrument conflicts and archive custody.
+
+A missed or contested workplan update leaves the last valid authorized
+procedures in place where lawful. The VS issues an overdue alert,
+continues essential authorized evidence collection and notices, and
+requests an urgent review and explicit plan. No new funding,
+inspection power, obligation or confidentiality authority is inferred
+from administrative continuity. Where permission is absent, the affected
+new activity is held, limitations recorded, and continuity alternatives
+identified.
+
+21.3 No-Fade ledger (NFL)
+
+For each review, amendment, transition or institutional change
+publish an authorized continuity statement identifying:
+(a) all active obligations with controlling version and legal status;
+(b) pending or historical findings, evidence versions, and applicable
+    retention periods;
+(c) accrued duties, entitlements, authorized corrective consequences,
+    settled FP entries and pending ledger corrections;
+(d) open candidate, held issue, SCA, PTE and LOI records;
+(e) pending proceedings, review windows and outstanding notices;
+(f) continuing protected-data obligations and segregated access;
+(g) custodian, authority continuity, transfer manifest and reconciliation.
+
+No-Fade prevents silent loss of these items through review rollover,
+delayed negotiation, reforms or changes in record format. It does
+not reopen a concluded case, extend all limitation periods indefinitely,
+resurrect a lawfully discharged duty, permit data storage contrary to
+law, or empower an institution to enforce a duty that has ended.
+Disposition, satisfaction, lawful destruction and adjudicated reversal
+are valid affirmative record events, not fading. A minimal lawful
+disposition record should be retained even where raw data must be
+deleted, without retaining prohibited personal or confidential content.
+
+21.4 Amendment, transition and lawful exit
+
+A change to a governing instrument or body shall identify effective
+date/conditions, successor authority, affected obligations, defined
+future and accrued duties, ongoing proceedings, data custody, recognized
+findings and treatment of pending corrections. The predecessor and
+successor reconcile the manifest before transfer where feasible.
+Both Parties receive a continuity report identifying accepted records,
+unresolved exceptions, owners and next steps. Unsettled matters
+retain their status and cannot be deemed forgiven by silence.
+
+An adopting agreement may specify a lawful withdrawal, termination,
+or replacement mechanism. Before an effective change, the Parties
+should undertake a continuity review and prepare an authenticated
+handover; if cooperation is unavailable, the VS shall preserve
+records and issue available lawful notices without purporting to
+prevent the legal exit. No-Fade preserves only those post-transition
+duties, procedural rights and records authorized by the controlling
+instruments and applicable law. Subsequent adoption of another method
+may reuse records and findings under Annex E without reopening legal
+authority or imposing retroactive standards.
+
+21.5 Baseline migration and extraordinary conditions
+
+If metrics or sector definitions change, old assessments remain
+associated with the old version; comparability across versions is
+reported explicitly. When useful, calculate parallel historical
+estimates using the new rule for analysis only, label them nonoperative
+and avoid changing historical legal determinations. Emergencies may
+require authorized deviations, triage or suspension of specific
+procedures; record scope, reasons, authority, impacts and rolling
+review. No blanket automatic end of the method or automatic return
+to normal operation follows a date. The delegated authority records
+an explicit, evidence-based change. Mandatory confidentiality, safety
+and legal restrictions continue independently of the calendar.
+
+
+22. REVIEW CYCLE, DASHBOARDS AND ADMINISTRATION
+
+22.1 Standard cycle
+
+The pilot default is a formal review every 60 calendar days. The
+Secretariat issues a data cut-off and report package at least five
+business days before the meeting, with corrections clearly flagged.
+The ICO supplies sampling and observation summaries; POs supply PPR
+updates and constraints summaries; assessment officers supply
+evidence-linked findings and flags; the VS supplies NHI, PSV,
+FP, VCI and coverage, outstanding referrals and the No-Fade ledger.
+The JRB reviews both tracks independently and publishes decisions,
+owners, deadlines, reasons and version references. More frequent
+coordination may be triggered by material risk or process failure;
+longer intervals require a recorded evidence and workload rationale
+with preservation of routine monitoring and applicable deadlines.
+Routine procedural changes apply prospectively unless lawful and
+expressly authorized otherwise.
+
+22.2 Dashboard structure
+
+Panel 1 Negotiation: issue and candidate state, disclosed confidence
+bands and trends, ranges in actual units, overlap, readiness flags,
+holds, milestones, and alternative tracks.
+Panel 2 Legal commitments: operative versions, effective conditions,
+responsible authorities, due obligations, legal change and link alerts.
+Panel 3 Evidence and findings: coverage, ECI components, ODI with
+direction and uncertainty, VCI determined portion and all-eligible
+bounds, unresolved material flags, case and correction status.
+Panel 4 Process governance: NHI components, PSV flags, each Party's
+FP balance and events, overdue reviews and escalation status.
+Panel 5 Continuity: horizon, transfer status, controls and next
+necessity review, open-case manifest, policy and parameter versions,
+system outages and known data limitations.
+
+Public, shared restricted and privileged Party-specific views shall
+be separated. Status labels distinguish verified, declared,
+preliminary, contested, missing, not-yet-due and not applicable.
+No single traffic light shall collapse the two tracks.
+
+22.3 System state
+
+Report two headline states rather than a single composite:
+
+Negotiation: ADVANCING if documented eligible milestones are advancing
+with complete NHI >70 or a reasoned readiness finding; HOLDING if
+credible plans or held issues continue without qualifying acceleration;
+FRAYING if critical/concerning process indicators persist across two
+reviews or a material process failure is documented; UNKNOWN where
+information is inadequate. Complement with directional flags. A
+documented critical process failure takes precedence over ADVANCING.
+
+Verification: ESTABLISHED if coverage meets the preapproved target,
+no unresolved material finding or material evidence deficit exists,
+and the underlying record supports that description; ATTENTION if
+a nonmaterial nonconformity, evidence or process alert needs action;
+MATERIAL CONCERN if an active material adverse finding or material
+evidence gap exists; INSUFFICIENT if coverage is below target and no
+more specific material alert applies, or no defensible determination
+can be made; NOT APPLICABLE if no assessable obligation is due.
+ESTABLISHED describes assurance of the operating verification picture,
+not an assertion of perfect compliance; all individual findings remain
+visible. ATTENTION takes precedence over ESTABLISHED, MATERIAL CONCERN
+over both. Coverage insufficiency is displayed even if another flag
+is present.
+
+22.4 Governance record and change control
+
+All parameters, access policies, scoring versions, approval procedures,
+technical delegation and correction authority are maintained in a
+controlled configuration register. A proposed change includes impact
+analysis on affected obligations, comparison, public accountability,
+burden and interoperability. Core invariants require formal amendment
+to the method and adoption instrument if affected; other design
+defaults may change by recorded approval within existing authority.
+Report conflicts and technical errors promptly. A defect in a dashboard
+shall not alter legal obligations or cancel valid independent evidence.
+
+
+23. SECURITY, TRANSPARENCY, RIGHTS AND DATA GOVERNANCE
+
+23.1 Sovereignty and data minimization
+
+Only data within express authority, voluntarily provided data lawfully
+shareable, observable information or agreed third-party material may
+be collected. The specific source, purpose, permitted access,
+jurisdiction, retention and restrictions are recorded. The VS should
+use aggregate or pseudonymized records, split access or verified
+summaries where sufficient, and request the least sensitive data
+necessary. Neither Party is required by this specification alone
+to transfer classified, legally privileged, commercially restricted
+or personal data. Where a valid legal obligation specifically
+requires provision, the adopted instrument and applicable law govern
+the procedure and exceptions.
+
+23.2 Security controls
+
+The implementing system shall provide authenticated identities,
+role-based authorization, least privilege, protection of records
+in transit and storage, access and change logs, independent backups,
+tested restoration, incident notification, vulnerability review and
+separation of inspection schedules from ordinary operational access.
+Sensitive keys and credentials must have defined custody and rotation.
+A secure, versioned evidence manifest and integrity checks support
+auditability; no particular programming platform or cryptographic
+scheme is mandated by v1.0. Technical choices require independent
+security evaluation before operational use. A corruption or suspected
+compromise triggers containment, preservation and independent
+reconstruction; affected determinations remain qualified until validated.
+
+23.3 Fair process and external participation
+
+Evidence may be submitted through protected channels by businesses,
+officials, workers and other stakeholders, subject to authority and
+privacy rules. Anonymous or restricted-source reports are leads
+requiring corroboration, not by themselves conclusive adverse
+determinations. A protected channel shall explain the limits of
+confidentiality and referral pathways; no promise of immunity beyond
+competent authority may be made. Intentional false submissions
+require evidence and fair process; a mistaken or unproven complaint
+is not automatically misconduct. Independent auditors verify the
+Secretariat's procedures, conflicts, financial integrity, access and
+sampling controls. A Party or affected participant may use the
+applicable lawful complaint or review process without loss of points.
+
+23.4 Retention and public accountability
+
+A retention matrix identifies each record class, lawful retention
+authority or period, pending-case holds, custodian, destruction
+procedure and permissible minimal disposition record. A calendar
+retention requirement is a data-governance duty, not a governance
+sunset; No-Fade shall not defeat deletion mandated by law. Public
+reports should provide operative measures, assessment criteria,
+aggregate performance and coverage, material findings where lawful,
+review cadence and authorized correction status. Redaction should
+be scoped and reasoned, with public summaries when full release is
+not permitted. No-Fade must preserve legitimate accountability
+without unbounded accumulation of sensitive data.
+
+
+24. DEPLOYMENT PROFILES AND FIRST 100 DAYS
+
+24.1 Profiles
+
+Essential: foundational commitments, distinct N/L/F states, registry
+and history, sector evidence plans, structured confirmation, ECI
+quality checks, independent review, VCI/coverage and No-Fade. Suitable
+for limited scope or constrained resources; NHI, ODI and FP introduced
+only when their underlying data and governance are ready.
+
+Standard (v1.0 reference): Essential plus NHI/PSV, negotiated ranges
+and likelihood bands where voluntarily supplied, FP, adaptive
+inspection and ODI, held issues, narrow confidential controls,
+side channels, and modular event/referral interface.
+
+Expanded: Standard plus multiple parallel tracks, explicit LOIs,
+independent audit and specialized evidence models across several
+sectors. Requires clear authority, staffing, validated integrations
+and greater review capacity.
+
+Emergency implementation within any profile may prioritize essential
+evidence preservation, contact points, independently reviewed findings
+and legal safeguards while deferring optional process metrics. An
+emergency designation is reviewed on a rolling schedule; operations
+may expand or return to normal only by documented lawful decision.
+None of these profiles weakens SIF-01 through SIF-12. Optional
+modules must be explicitly marked inactive/N/A, not assigned passing
+scores or hidden.
+
+24.2 Days 1-30: establishment and candidacy
+
+Confirm purpose, scope, willingness to distinguish negotiation and
+binding performance, legal authority, evidence access, independent
+review roster, staffing, funding and dispute route. Identify affected
+authorities and stakeholders. Approve foundational commitments and
+role delegations through competent procedures. Define the programme,
+record policy, default parameters and authority for changes. Inventory
+existing obligations and separate them from candidates; an interim
+mechanism does not imply suspension of preexisting rights. Establish
+protected and shared channels and registry test environment.
+
+24.3 Days 31-60: design and simulation
+
+Choose an initial manageable pilot: preferably one or two sector
+duties representing different evidence challenges, with an agreed
+pipeline of four to six sectors or obligations if capacity permits.
+Prepare Annex A for each, including a realistic statistical plan.
+Recruit and train assessors and rotate inspection leads; authorize
+independent review procedures; prepare reference datasets and test
+N/L/F transitions, missed deadlines, withdrawals, disputes and data
+outages. Baseline lawful routine records; define public and restricted
+views and stakeholder consultation plan. Establish evidence-quality
+and reporting benchmarks. Simulate Annexes C and D and modular
+messages with duplicate and out-of-order cases.
+
+24.4 Days 61-100: staged activation and first monitoring
+
+Authorize sectors only when the checklist in Annex H passes and
+all legally required approvals are complete. Publish operative
+schedule and verification approach. Begin routine monitoring and
+intermittent inspections in accordance with applicable authority.
+Conduct initial review of candidate issues, VCI coverage and
+evidence gaps; publish a limited pilot dashboard with clear
+assurance status. Identify deficiencies and schedule corrective
+validation before scaling. A day-100 review determines explicit
+next milestones, profile changes and readiness of additional
+sectors; neither the pilot nor the authority automatically expires
+on day 100. If readiness fails, maintain lawful existing activity
+and records, hold unready functions and roll the validation plan
+rather than force activation.
+
+24.5 Resource envelope
+
+Before adoption estimate workload by sector: eligible population,
+inspection windows and sample burden, evidence-processing time,
+secretariat staffing and specialist capability, independent panel and
+audit capacity, infrastructure and secure storage. Budget for
+contingency and retraining. If resources are constrained, reduce
+the optional negotiation programme or stage new sectors rather than
+silently reduce required evidence quality. Document the service
+standard for review, evidence response and record recovery.
+
+
+25. VALIDATION, FAILURE MODES AND RED-TEAM EXAMINATION
+
+25.1 Verification versus validation
+
+The internal specification defines how records, scores and decisions
+are intended to operate. Whether the method improves negotiation
+outcomes, reduces observation distortion, or accurately identifies
+noncompliance requires independent evidence. Before relying on its
+metrics, run deterministic calculation tests, representative sampling
+simulations, tabletop legal and administrative reviews, shadow
+operation without new economic consequences, and an authorized
+limited pilot. Design evaluation should compare against a suitable
+baseline verification process for similar obligations and assess
+administrative burden as well as performance. Define evaluation
+criteria prospectively; do not evaluate a method only on its own
+scores.
+
+25.2 Suggested evaluation questions
+
+- Can operators independently reproduce classifications and scores?
+- Does the distinction between candidate and operative commitment
+  survive leaks, revisions, unresolved approvals and leadership change?
+- Do ordinary and inspection-window estimates remain comparable?
+  How sensitive are ODI and coverage to selection, cluster effects,
+  and missing data?
+- Do stronger ECI rubrics improve inter-assessor agreement and
+  correspondence with independently reviewed evidence?
+- Are NHI and FP useful predictors of actionable readiness without
+  incentivizing point farming or artificial concessions?
+- Does independent resolution shorten technical deadlocks without
+  weakening fair process or legal review?
+- Are pending duties, findings, claims and protected records faithfully
+  retained and transferred through transitions?
+- Can another authorized module consume a finding without altering
+  its legal effect or applying the same correction twice?
+
+Report false positive/negative findings against independently
+established test cases where available, rates of indetermination,
+coverage, reproducibility, time and workload, challenge outcomes,
+and affected-stakeholder feedback. Calibration may change pilot
+thresholds prospectively by versioned approval. No claim of novelty,
+effectiveness or legal compatibility is established by these
+examples alone.
+
+25.3 Failure-mode register (initial FMEA-style qualitative examination)
+
+Mode   Failure scenario / impact / control / residual concern
+
+FM01   Provisional promise presented as binding. Legal ambiguity and
+       retaliatory action. N/L state separation, activation gate and CFL.
+       Residual: external legal effect depends on actual instrument.
+
+FM02   High NHI conceals an operative breach. False assurance. Separate
+       VCI/finding track and persistent material flags. Residual:
+       dashboard misinterpretation; public definitions and audit.
+
+FM03   Staged compliance during known inspections. Inflated results.
+       Concealed lawful sampling, routine records, ODI, independent
+       corroboration and targeted follow-up. Residual: selection and
+       confounding; representative design and uncertainty limits.
+
+FM04   Data omission or fabricated self-report. False favourable
+       estimate. Completeness and provenance checks, ECI blocker,
+       missing-data bounds and separate records obligation. Residual:
+       restricted source access; seek lawful alternatives.
+
+FM05   Endless candidate creation or probability inflation. Negotiation
+       stagnation. Candidate cap, milestone-based credit, audits and
+       no assumed commitment from CB9. Residual: genuine intent
+       cannot be measured perfectly; use observable records.
+
+FM06   Flexibility point farming or double debit. Distorted incentives.
+       Ceiling, cycle credit cap, deduplicated event ledger, appeal and
+       no direct economic effect. Residual: milestone gaming; audit.
+
+FM07   Reversion after activation. Evasion of due performance. CFL,
+       legal versioning and separate future amendment track.
+       Residual: actual legal suspension/exit remains governed by law.
+
+FM08   Confidential channel becomes a shield against accountability.
+       Narrow scope, rolling necessity review, independent challenge,
+       mandatory disclosures and public summaries. Residual: sensitive
+       data and transparency conflict; lawful adjudication.
+
+FM09   One Party blocks technical finding. Deadlock. Preapproved
+       independent roster, separate factual authority, recorded
+       contested status and escalation. Residual: unavailable panel or
+       funding; agreed fallback and honest indeterminate status.
+
+FM10   Linked trigger cascades beyond authority. Unintended obligations.
+       LOI bounds, verified trigger, graph review and explicit change
+       authority. Residual: contradictory governing instruments.
+
+FM11   Side arrangement used to bypass binding rule or affect outsiders.
+       Scope limits, legality checks, Section 17 activation and preserving
+       parent duty. Residual: sector legal review required.
+
+FM12   Missed review used to erase arrears or evidence. No-Fade ledger,
+       rolling programme, custody reconciliation, overdue escalation.
+       Residual: lost authority or service outage; authorized handover.
+
+FM13   Duplicate cross-module remediation. Excessive correction.
+       Canonical case ID, authority check, remedy ledger and review.
+       Residual: incompatible external records; human reconciliation.
+
+FM14   Over-engineered institutions burden routine trade. Profile
+       scaling, authorized delegation, manageable pilots and budget
+       review. Residual: insufficient staff; pause unready expansions.
+
+FM15   Record compromise, insider conflict or unauthorized disclosure.
+       Segregated access, verified logs, backup, rotation, review and
+       lawful incident response. Residual: technical/security evaluation.
+
+FM16   Parameter changes after seeing data. Manipulated results.
+       Frozen period definitions, rule versions, prospective changes
+       and historical reproducibility. Residual: genuine data-design
+       errors; independent re-assessment and transparent correction.
+
+25.4 Adversarial test vignettes
+
+T1: A Party moves its preferred candidate to CB9, asks the other to
+perform immediately, and later retracts. Expected: no legal
+activation or F-state for the candidate; preexisting duties unchanged;
+process clarification and anti-evasion review only if warranted.
+
+T2: A Party advertises excellent NHI and refuses a documented customs
+obligation. Expected: NHI remains separate; adverse or indeterminate
+finding follows authorized evidence, VCI and material flag independently;
+a valid remedy referral is not cancelled by health score.
+
+T3: The inspected sample looks unusually favourable, but consists
+mostly of lower-complexity shipments. Expected: unadjusted ODI
+exploratory, comparable strata assessed; no causal accusation.
+
+T4: A Party insists all unrelated matters are held open and requests
+repeated credits. Expected: enforce designation caps and milestone
+credit check, process audit, no suspension of due performance.
+
+T5: A heightened disclosure control reaches its third regular review
+and one Party refuses deliberation. Expected: urgent enhanced review,
+documented necessity and affirmative narrowing or continuation by
+authorized procedure; no automatic lapse, indiscriminate secrecy or
+suppression of required disclosure.
+
+T6: A legal approval fails after both negotiators endorse the draft.
+Expected: return N4 to exploration or renewed approval plan; no
+activated commitment inferred, existing L2 obligations persist.
+
+T7: Both Parties agree to new terms with an effective future date
+but an unresolved finding relates to the earlier version. Expected:
+apply old rule to covered historic period, new rule prospectively,
+preserve remedy and appeal according to the governing instrument.
+
+T8: Two modules ingest the same established finding and independently
+propose economic correction. Expected: common external case reference,
+human authority and cumulative-effect check; block unapproved
+duplicate or stacked correction.
+
+T9: The calendar rolls beyond the operational horizon during a
+funding interruption. Expected: record continuity incident, use
+last valid authority and funded fallback to preserve evidence and
+notices as lawful; plan successor recovery, no automatic forgiveness
+or invention of authority.
+
+T10: A panel overturns a point deduction after later reviews and
+credit clipping. Expected: versioned replay of affected ledger cycles,
+original history retained; no extra compensating points beyond the
+approved calculation.
+
+These are design acceptance scenarios, not completed field tests.
+
+
+ANNEX A. SECTOR OBLIGATION AND VERIFICATION SCHEDULE TEMPLATE
+(normative when adopted)
+
+An SWG shall complete one template per operative verifiable duty or
+clearly defined group of divisible duties. No template is an activated
+commitment unless Section 17 or an expressly authorized equivalent
+procedure is satisfied.
+
+A.1 Identification and authority
+
+Agreement/instrument ID and version:
+Sector ID / issue ID / obligation ID and version:
+Title and exact operative text (or authenticated pointer):
+Obligated Party/competent authority:
+Beneficiary, counterpart and affected population:
+Authority and jurisdiction; required implementing measures:
+Activation conditions / actual effective instant:
+Duty duration or completion conditions as lawfully agreed:
+Due date(s), calendar and review periods:
+Exceptions, exclusions, reserved powers and scope boundaries:
+Interpretation of amendments and legal forum:
+
+A.2 Verification rule
+
+Assessment unit and eligible population:
+Sampling frame or census source:
+Metric definition, units and direction:
+Target/threshold, range or milestone; boundary inclusivity:
+Divisible duty? If so, explicit scoring components:
+Measurement precision, error and rounding:
+Applicable legal and evidentiary decision standard:
+Missing/late evidence and treatment of exceptions:
+Materiality, consequence and coverage policy:
+Weight in portfolio VCI (positive, predeclared):
+High-impact designation and additional safeguards:
+
+A.3 Evidence and inspection
+
+Routine records / sources / reporting cadence:
+Required data and source authority:
+Authentication, corroboration and completeness checks:
+Representative sampling method, strata, selection probabilities,
+sample-size and precision justification, interval method:
+Targeted inspection method (separately reported):
+ODI comparator and normalization, if applicable:
+Inspection tier, minimum windows, notification authority:
+Authorized reviewers, response and review route:
+Sensitivity, retention, access and source protection:
+Degraded-mode provision:
+
+A.4 Governance and corrective interface
+
+Independent technical authority and review roster:
+Permitted corrective measures and competent authorizer:
+Correction deadlines and re-verification:
+Authorized external method adapters, if any:
+Canonical case-ID and nonduplication policy:
+LOI relationships and lawful effects:
+Continuity, migration, archive and handover instructions:
+Approval evidence, effective conditions and decision record:
+
+Example of an invalid schedule: "seamless cross-border trade shall be
+ensured; VS scores compliance based on stakeholder opinion." This
+does not define a verifiable duty. Example of a candidate for a valid
+schedule: an expressly agreed processing standard identifying
+eligible complete records, clock start/end, target, exceptions,
+responsible authority and sampling requirements. The Parties must
+supply actual negotiated figures and authority; Sichfasen does not
+supply unagreed substantive trade terms.
+
+
+ANNEX B. PARAMETER REGISTER AND CALCULATION CONVENTIONS
+(pilot defaults, subject to prospective approval and legal requirements)
+
+Control ID  Parameter / baseline
+P-01        Regular review: 60 calendar days.
+P-02        Routine reporting: 30 calendar days.
+P-03        Rolling programme: 12 calendar months from each review.
+P-04        Active distinct candidates: ordinarily <=10 per issue.
+P-05        CBs: ten half-open 10 percentage-point bands, CB9 includes 100.
+P-06        Exploration range width: 20%-80% of predeclared domain
+            as guidance, not binding target.
+P-07        Range overlap: green >=50; yellow shared but not green;
+            red no shared feasible outcome.
+P-08        Common candidate readiness: both >=50% estimate, plus
+            prerequisites; reasoned joint nonnumeric alternative.
+P-09        Convergence diagnostic: two reviews with no material
+            progress; 5-point comparable overlap improvement guide.
+P-10        Inspection window minimum: low 1, standard 2, elevated 3
+            per 60-day cycle; evidence design takes precedence.
+P-11        Officer rotation: ordinarily no more than two consecutive
+            lead cycles per sector.
+P-12        ECI: .25/.20/.25/.15/.15, general eligibility >=65,
+            high-impact adverse >=80, critical blockers override.
+P-13        ODI point-estimate bands: <5, 5-<15, >=15 pp;
+            inference and corroboration required.
+P-14        NHI: .25 each PD, CP, MU, FH.
+P-15        PSV: .25PD+.30CD+.25FH+.20HI.
+P-16        VCI target coverage: >=90% weighted; always show bounds.
+P-17        FP: start 100, range 0-100; +5 per qualifying milestone
+            to +10 per cycle; -10 per established event; threshold
+            below 50, independent review below 25.
+P-18        SCA: one proposal per Party per review; three approvals
+            per Party per rolling 12 months.
+P-19        PTE: three active tracks, three paths each, selection review
+            ordinarily after 3 and no later than 12 regular reviews.
+P-20        Held-open issues: up to three per Party absent approved
+            adjustment.
+P-21        Text preparation window: ordinarily 7-30 calendar days.
+P-22        Provisional confirmation receipts: five business days.
+P-23        Reversion review: third successive attempt after two
+            reversions without meaningful change; supervised 90-day
+            planning interval if independently established tactical.
+P-24        Internal/stakeholder phases: ordinarily >=14 and >=30
+            calendar days respectively, governing requirements prevail.
+P-25        Heightened disclosure control review: within 14 calendar
+            days of activation; enhanced review at 3 consecutive regular
+            reviews; phased deactivation test 14 calendar days;
+            independent missed-review attention within 5 business days.
+P-26        LOI material event notification: 24 hours where feasible
+            and authorized; otherwise reasoned prompt alternative.
+P-27        Finding response: 10 business days; disposition target
+            5 business days thereafter; challenge 10 business days;
+            panel target 20 business days from appointment.
+P-28        Reference confidence level for sample estimates: 95%;
+            precision and design sector-specific.
+P-29        Material position update: normally 5 business days.
+P-30        Review report package: >=5 business days before meeting.
+P-31        First deployment plan: 100 days; readiness-based activation.
+P-32        Enhanced intervention review following range conflict:
+            offer diagnosis within 7 business days.
+
+B.1 Numeric conventions
+
+Percent denotes fraction times 100; percentage points (pp) denote
+difference of percentages. Use full calculation precision for threshold
+decisions, show ordinary dashboard scores to one decimal place with
+units, and flag when display rounding appears to cross a threshold.
+A bound shown with rounded digits must not be interpreted as a
+different legal test. Keep exact underlying values and version of the
+decision algorithm. Distinguish N/A (not applicable), U (unavailable)
+and 0 (a measured zero). All inputs have an explicit scale and domain;
+a denominator of zero produces N/A or unavailable as specified.
+For any score with incomplete fixed-weight inputs, propagate logical
+bounds instead of inventing or quietly renormalizing missing scores.
+
+B.2 Change discipline
+
+The register for each approved parameter includes owner, scope,
+baseline, version, effective date, rationale, required approval,
+validation evidence and dependencies. A parameter change cannot
+relax an already operative threshold unless the legal text and competent
+authority actually permit such change. Predefined sampling and
+evidence rules are fixed within an assessment period except for
+documented independent correction of methodological error. P-03 and
+all review parameters trigger review and action, never automatic
+expiry, as required by SIF-07.
+
+
+ANNEX C. WORKED BILATERAL AUTOMOTIVE EXAMPLE
+(all values, decisions, and obligations below are fictional)
+
+C.1 Initial state
+
+Imagine that Canada and the United States wish to reduce duplicative
+administrative work associated with selected automotive conformity
+assessment documents. Under the hypothetical interim programme,
+neither Party is prepared to promise general regulatory harmonization.
+The issue is registered as SIF-ISS-AUTO-001; each option is nonbinding.
+Both Parties agree that all current safety and legal requirements
+remain unaffected. Four mutually exclusive candidate approaches are
+recorded:
+
+Candidate                  Canada p    US p     Canada / US bands
+A Shared testing process     30%       20%       CB3 / CB2
+B Recognition of defined
+  test documents              40%       45%       CB4 / CB4
+C Narrow pilot for jointly
+  specified documents         20%       25%       CB2 / CB2
+D No new term/other           10%       10%       CB1 / CB1
+Totals                       100%      100%
+
+The distribution overlap is 100*(.20+.40+.20+.10)=90.0. Despite this
+high similarity, the common-candidate readiness threshold is not
+satisfied: no single candidate has both estimates >=50%. The Parties
+are not in breach for failing to agree, and the legal state remains L0
+for these prospective terms. The VS reports high distribution overlap
+but no candidate eligible by the numerical readiness screen.
+
+C.2 Ranges and parallel paths
+
+For candidate C, the Parties agree to explore what share of an
+illustrative eligible document class might be included in a pilot.
+On a predeclared 0%-100% domain, Canada records [20%,60%], and the
+United States records [40%,70%]. Widths are 40 pp and 30 pp.
+The shared interval is [40%,60%], length 20; union length is 50.
+R=100*20/50=40 (yellow). The ranges are exploratory and neither Party
+is yet obligated to accept documents.
+
+The JRB opens parallel exploration of A, B and C using the same
+feasibility criteria: legal capacity, safety protections, document
+integrity, administrative burden and implementation cost. A constraint
+summary identifies a concern about recognition of foreign regulatory
+judgments. Without resolving the sovereignty question, the Parties
+introduce a side-channel candidate concerning standardized submission
+format and joint validation of specified documentary fields. This
+reduces a practical administrative obstacle without treating either
+Party's regulatory judgment as automatically binding on the other.
+
+After a documented feasibility milestone the Parties adjust the
+exploratory ranges to Canada [40%,60%] and United States [45%,65%].
+Intersection length 15; union length 25; R=60 (green). They agree a
+feasible point of 50%, but no legal promise has yet been established.
+Likelihoods are revised for the selection of substantively updated
+candidate C: Canada (A 15, B 25, C 55, D 5); US (A 20, B 15, C 60,
+D 5). Overlap=15+15+55+5=90. The distribution overlap is unchanged;
+nevertheless both now prefer the same specific candidate at >=50%.
+This illustrates why candidate readiness, actual range overlap and
+documentary milestones matter more than maximizing one aggregate.
+
+C.3 Health and flexibility demonstration
+
+Suppose a completed review supports PD=100, CP=75, MU=75 and
+FH=95 (settled Party balances of 100 and 90).
+NHI=.25*(100+75+75+95)=86.25, displayed 86.3.
+For a range-based PSV assume CD=60 and HI=100 (absence of a necessary
+held issue documented or legitimately maintained held issues all pass).
+M=.25*100+.30*60+.25*95+.20*100=86.75.
+READY is recorded only for candidate C if all prerequisites,
+comparable text and voluntary PO concurrence are also satisfied.
+The Secretariat does not activate C based on either score.
+
+For illustration, Canada's settled opening balance is 100, with
+one qualifying +5 milestone; clipping leaves 100. The United States
+has an established, nonduplicate -10 process event and no qualifying
+credit during the same cycle, leaving 90. The mere choice of different
+regulatory policy is not such an event. If the US later completes
+two distinct eligible milestones (+10) its balance can return to
+100, without erasing the debit event history or changing VCI.
+
+C.4 Confirmation, activation and legal finality
+
+The Parties select an exact pilot scope, including specified document
+classes and a process for checking completeness, safety-related
+exceptions, responsible authorities and an independently verifiable
+standard. The negotiators provisionally confirm identical draft
+version 3. During internal approval, an authority identifies a
+technical incompatibility; both Parties record reversion to Stage 2.
+No breach of the proposed pilot is recorded, and any preexisting
+operative customs duty remains independently assessable.
+
+Version 4 resolves the incompatibility, receives all required approvals,
+passes its evidence-plan test and has an agreed effective date.
+The Secretariat records N6/L2 at the actual lawful activation instant.
+Thereafter a Party cannot revert to candidate A to eliminate its
+activated duty; a new issue version is required for future amendment.
+
+Suppose the agreement includes the following purely illustrative
+obligation: "At least 95% of eligible complete pilot applications
+shall receive the specified decision within three agreed business
+days, subject to exactly defined exceptions." The actual Parties
+would need to define the metric, authority and exceptions in Annex A.
+The 50% candidate scope determines which predefined subset enters
+the pilot, not the performance target. Verification uses operative
+version 4, not earlier confidence bands. Findings are assessed under
+Section 13. If later the Parties lawfully replace the pilot with a
+new arrangement, version 4 performance and pending reviews survive
+in the lawful continuity ledger; the replacement does not mark past
+failures as successes. Nonselected alternatives A and B remain in
+HPM and can inform future negotiation.
+
+
+ANNEX D. WORKED OPERATIONAL OBSERVATION AND COMPLIANCE EXAMPLE
+(fictional data; numbers demonstrate formulas, not field validation)
+
+D.1 Evidence confidence
+
+Assume an evidence set for the pilot obligation receives P=100,
+I=75, K=75, C=100, T=75 from documented anchors.
+ECI=.25*100+.20*75+.25*75+.15*100+.15*75=85.0.
+This exceeds the pilot high-impact adverse screen of 80, but only
+supports a determination if the evidence plan, applicable legal
+standard, sampling design and critical blocker checks also pass.
+
+If the source chain is later shown to be materially unreliable,
+the authenticity defect blocks the affected finding even if the
+weighted score were still above 65. The registry issues a corrected
+assessment; it does not accept a valid-looking average as a
+substitute for provenance.
+
+D.2 Observation diagnostic
+
+For simplicity only, assume two independently sampled, comparable
+sets of 500 eligible records each, with the same strata and no
+material cluster effect. During intensive observation windows, 490
+of 500 pass the performance test (98%). During ordinary windows,
+450 of 500 pass (90%). D=98-90=+8 pp, ODI=8 pp (attention tier).
+Under the stated simple independent-sample assumption, an illustrative
+normal-approximation standard error is approximately
+100*sqrt(.98*.02/500+.90*.10/500)=1.48 pp, giving approximate
+95% interval +5.1 to +10.9 pp for the difference. This is an
+illustrative inference; real inspection designs often require
+cluster-aware or stratified estimates and a predeclared interval
+method. The comparison suggests a difference warranting follow-up,
+but the Secretariat cannot infer why the difference occurred.
+If observed windows were skewed toward less complex records, it
+would reassess the comparator. Neither observation alone establishes
+system-wide noncompliance.
+
+D.3 Independent finding illustration
+
+Separately, assume a representative probability sample of 1,000
+eligible complete pilot applications, with simple random independent
+sampling appropriate as a working example and ECI 85. The approved
+at-least target is T=95%, assessed using the conservative interval
+rule. Suppose 920 meet the three-business-day standard. Estimate
+92%, approximate 95% Wilson interval 90.2%-93.5%. Its upper bound
+is below 95%; the technical classification is nonconforming, F4,
+subject to fair process and independent review. In a different
+example with 980 passing out of 1,000, the corresponding Wilson
+interval is approximately 96.9%-98.7%; its lower bound is above
+95%, supporting F2 for that assessed obligation and period. For
+950 out of 1,000, the interval is approximately 93.5%-96.2%:
+classification is indeterminate under this particular approved rule.
+The assessed failure or success fractions are not themselves VCI
+scores for the binary obligation.
+
+Wilson interval calculation for the simple illustrative binomial case:
+with p=x/n, z=1.96, denominator d=1+z^2/n,
+center=(p+z^2/(2*n))/d,
+half-width=z*sqrt(p*(1-p)/n+z^2/(4*n^2))/d.
+Interval=[center-half-width,center+half-width].
+Multiply endpoints by 100 to express percentages. For an actual
+weighted, clustered, nonprobability or finite-population design,
+the sector plan must use a defensible alternative where appropriate.
+
+D.4 VCI calculation with incomplete data
+
+Suppose one Party has four independently designated, due obligations
+in a review. Its predeclared portfolio weights total 100:
+Obligation                    Weight    Classification       v
+Document integrity               40     Conforming F2         1
+Processing standard              30     Nonconforming F4      0
+Required report quality          20     Indeterminate F5      U
+Divisible training milestones    10     Partial F3            0.5
+
+W=100, K=40+30+10=80, S=40*1+30*0+10*.5=45.
+Coverage=80%.
+VCI determined portion=45/80*100=56.25%.
+All-eligible bounds=[45%,65%].
+Dashboard displays 56.3% of determined weight, 80% coverage,
+45.0%-65.0% bounds and the F4/F5 flags with their assessed scope.
+Coverage is below the pilot target, so an evidence recovery plan
+is needed. A simultaneous NHI of 86.25 does not change these
+results, and an authorized correction for F4 cannot be offset by
+good document integrity. If the report-quality obligation is
+subsequently verified conforming for the same period, the corrected
+version has K=100, S=65, VCI=65% and coverage 100%; preserve
+the first version and explain the source of the update. If F4 is
+later corrected in performance, future assessment records may
+reflect correction, but historically verified violation remains
+unless independently reversed for error.
+
+D.5 Rolling-control example
+
+A leak involving draft document categories gives rise to a lawful,
+scoped protection order for a restricted draft repository. Public
+information about existing rules continues. The VS reviews at 14 days
+and at regular reviews. After the third regular review the independent
+assessment concludes that ordinary role-based protection is adequate
+for most records but that a small subset still needs enhanced controls.
+The authorized decision narrows the control and begins a documented
+14-day test of the ordinary baseline for the affected layer. On review
+the authority records final deactivation of that layer and maintains
+only the separately justified restrictions. No order simply vanished
+at the three-review or fourteen-day mark. The ledger preserves
+necessity assessments, actual access changes and protected lawful
+retention; it does not perpetuate unnecessary secrecy.
+
+
+ANNEX E. MODULAR INTEROPERABILITY AND HYBRIDIZATION CONTRACT
+(SIF interface profile v1.0; proposed common family interface)
+
+E.1 Design objective
+
+A verification library should enable a combination of methods by
+exchanging precisely defined records rather than merging every
+method into one score. Sichfasen can supply the negotiation and
+commitment-formation layer, evidence-quality diagnostics and its own
+standalone factual verification. A separately authorized evidence or
+correction method may consume or provide specific records. The
+following is a proposed interoperability contract, not a claim that
+the existing specifications of other methods already implement it.
+No external dependency is required for standalone Sichfasen operation.
+
+E.2 Module capability declaration
+
+Each adapter SHALL declare method name and version, interface schema
+version, accepted and emitted event types, domain and jurisdiction,
+obligation/finding authority, evidence confidence semantics, units,
+required data fields, access classifications, correction authority
+(if any), handling of missing and disputed data, retry/duplicate
+policy, version compatibility and accountable operator. An integration
+approval shall enumerate which module owns each function and which
+may provide advisory signals. Unmapped concepts and unknown versions
+must be quarantined for review, not guessed. No module can assume
+that a confidence band, evidence score, compliance percentage,
+flexibility point, or time-based unit means the same thing as any
+other metric.
+
+E.3 Standard record envelope (illustrative JSON)
+
+{
+  "schema": "verification-interchange/1.0",
+  "event_id": "SIF-EVT-00051",
+  "event_type": "FINDING_FINALIZED",
+  "producer_method": "Sichfasen",
+  "producer_version": "1.0",
+  "instrument_id": "DEMO-ITA-01",
+  "sector_id": "DEMO-AUTO",
+  "issue_id": "SIF-ISS-AUTO-001",
+  "obligation_id": "DEMO-AUTO-002",
+  "obligation_version": 4,
+  "case_id": "DEMO-CASE-0007",
+  "finding_id": "SIF-F-00007",
+  "finding_version": 1,
+  "assessed_party": "CA",
+  "legal_state": "L2",
+  "finding_state": "F4",
+  "determination_status": "technical-final-under-delegated-procedure",
+  "challenge_status": "reviewable",
+  "period_start": "2027-06-01T00:00:00Z",
+  "period_end_exclusive": "2027-07-01T00:00:00Z",
+  "recorded_at": "2027-07-15T15:00:00Z",
+  "effective_at": null,
+  "standard_version": "DEMO-AUTO-SCHEDULE-4",
+  "metrics": [
+    {"name": "eligible_on_time_percent", "value": 92, "unit": "percent",
+     "lower": 90.2, "upper": 93.5, "interval_type": "illustrative-95pct"},
+    {"name": "evidence_confidence_index", "value": 85, "unit": "ECI_0_100"}
+  ],
+  "materiality": "to-be-determined-by-authorized-schedule",
+  "evidence_manifest_ref": "DEMO-EVIDENCE-007",
+  "authority_ref": "DEMO-DELEGATION-01",
+  "access_tier": "shared-restricted",
+  "supersedes_event_id": null,
+  "authorized_effect": "none-by-transmission",
+  "remedy_case_ref": null
+}
+
+All identifiers and times in this record are fictional. The evidence
+manifest reference is an access-controlled pointer, not embedded
+sensitive evidence. Actual implementations may use canonical JSON,
+signed documents or another agreed interoperable serialization. If
+a field does not apply, use an explicit null or a typed not-applicable
+value defined in the schema; do not silently change units. The
+receiver must verify the producer, authority, signatures or other
+authentication, schema, access permissions and version lineage.
+
+E.4 Event vocabulary and interface gates
+
+Events emitted by Sichfasen:
+POSITION_REGISTERED / POSITION_UPDATED / POSITION_ARCHIVED
+RANGE_UPDATED / CONVERGENCE_ALERT / CONVERGENCE_BRIEF_APPROVED
+HOLD_REVIEWED / SIDE_CHANNEL_REVIEWED / TRACK_REVIEWED
+PROVISIONAL_CONFIRMED / CONFIRMATION_REVERTED
+AUTHORIZATION_RECORDED / OBLIGATION_ACTIVATED
+OBLIGATION_CHANGED / OBLIGATION_TRANSFERRED
+EVIDENCE_REGISTERED / EVIDENCE_CONFIDENCE_UPDATED / ODI_ALERT
+FINDING_PRELIMINARY / FINDING_FINALIZED / FINDING_DISPUTED
+FINDING_SUPERSEDED / REMEDIATION_REFERRED / CORRECTION_VERIFIED
+FP_EVENT_FINALIZED / CONTROL_REVIEWED / HORIZON_REVIEWED
+NO_FADE_MANIFEST_ISSUED / RECORD_DISPOSITION_CONFIRMED
+
+Possible incoming adapter events (authorized and mapped):
+EXTERNAL_EVIDENCE_REGISTERED / EXTERNAL_ASSESSMENT_RECEIVED
+EXTERNAL_FINDING_REFERRED / CORRECTION_PROPOSED
+CORRECTION_AUTHORIZED / CORRECTION_APPLIED / CORRECTION_REVERSED
+EXTERNAL_CASE_STATUS_CHANGED / SUCCESSOR_RECEIPT_CONFIRMED
+
+A POSITION_UPDATE is never admissible as authority for a corrective
+debit. A FINDING_PRELIMINARY, ODI_ALERT, or incomplete VCI alone is
+never a remedy authorization. A FINDING_FINALIZED message may be
+admissible as factual input to a distinct expressly authorized
+decision procedure. Challenge status, standing legal effect,
+material scope and governing authority must be checked. If a legal
+challenge precludes the downstream action under the instrument,
+the adapter shall mark the referral pending. If another verifier
+has authority for the same fact, Sichfasen receives its determination
+in the authorized scope and exposes disagreements instead of
+silently rewriting it.
+
+E.5 Example of three-method coordination
+
+Applicable profiles may allocate responsibilities as follows:
+1. Sichfasen manages provisional options, identifies convergence and
+   records the exact activated obligation version.
+2. Verestica (if chosen and authorized) supplies an independent
+   standards/evidence-based assessment or acts as designated primary
+   verifier for specified obligations. Its actual adopted version and
+   evidence criteria shall be mapped, not presumed interchangeable
+   with ECI or VCI. Where Verestica is primary, Sichfasen may register
+   the authorized finding with source provenance and refrain from
+   duplicate determination unless expressly reviewing a distinct issue.
+3. Tecunia (if chosen and authorized) receives a validated referral for
+   an operative breach or eligible correction and evaluates its own
+   time-based rules and safeguards. No FP-to-time-unit conversion is
+   permitted by Sichfasen; no time-unit debit follows merely from an
+   ECI, ODI, or likelihood score. Obtain a separately authorized
+   correction event from the Tecunia decision authority.
+
+Illustrative chain:
+Candidate -> activated obligation -> independent finding ->
+authorized referral -> authorized correction decision ->
+correction execution -> independent re-verification -> closure record.
+
+Modules can also be paired in other legally approved configurations.
+If no module is delegated as primary verifier, Sichfasen uses its
+own Section 13. If no correction adapter is adopted, referrals remain
+within the governing agreement's existing process. Integration
+approval identifies fallback, unavailability and historical transfer
+arrangements before exchange.
+
+E.6 Idempotency, version and authority checks
+
+Each event ID is unique within its producer namespace and persistent
+across retries. A receiver stores its receipt, verifies the payload,
+checks authority and processes each event once. Repeated identical
+events yield the original receipt and no new effect. Reuse of an
+event ID with a different payload is a conflict requiring review.
+Out-of-order successor events remain pending until required predecessor
+versions are established. Corrected or reversed records issue new
+events referencing superseded versions, never deletion of the old
+event. A receiver shall acknowledge accepted, rejected, quarantined
+or duplicate state with the exact event ID, schema/version and reason.
+A successful transport receipt is not a substantive finding or
+remedy approval. Failed delivery triggers retry or agreed manual
+notice without duplication; it does not nullify the source record.
+
+E.7 Nonduplication and cumulative-effect control
+
+Before corrective authorization, the responsible authority reconciles
+the canonical case, obligation version, Party, affected time period,
+conduct, affected population and harm. The remedy ledger identifies
+existing proposed, authorized, executed and reversed actions, and
+any credits, offsets, parallel claims or overlapping measures.
+Multiple measured effects derived from one event are not automatically
+multiple breaches. Conversely, distinct operative duties may generate
+separate supported findings where legally appropriate. The governing
+instrument must authorize any combination of corrective actions and
+account for overlap, proportionality, prior satisfaction, affected
+persons and cumulative impact. If identity or overlap is uncertain,
+the additional correction remains pending human review; the underlying
+findings stay on record. Sichfasen does not override the independent
+rules or units of another method.
+
+E.8 Compatibility and conformance tests
+
+Test at least: missing authorization; unknown obligation version;
+stale data; confidential reference without access; unauthorized
+correction request; preliminary finding transition; duplicate event;
+conflicting replay; out-of-order supersession; overturned finding;
+already satisfied remedy; interrupted exchange; migration to a
+successor. Both Parties approve mapping tables, authority matrix,
+data sharing and rollback before using operational outputs. A
+schema version change has a rolling compatibility plan and No-Fade
+migration. A hybrid configuration passes only if its selected modules
+collectively preserve all SIF invariants and any other module's
+adopted non-negotiable safeguards.
+
+
+ANNEX F. RECORD TEMPLATES AND EVENT LINEAGE
+
+At minimum, machine-readable records or equivalent authenticated
+documents shall contain the following fields. All carry ID, version,
+creation and effective timestamps as relevant, producer/authority,
+access tier, previous version/reference, source and state.
+
+F.1 Position record: issue ID, Party, candidate IDs and definitions,
+exclusive/exhaustive declaration, declared p or CB/U, NR units and
+domain if applicable, constraints summary reference, milestone, reason
+for change, PO confirmation, archive/successor links.
+
+F.2 Confirmation record: issue/candidate version, common text digest,
+scope, matching selections, negotiating representatives, provisional
+status, consultation and approval prerequisites, required authority
+refs, activation instrument, legal conditions, notices and effective
+instant, resulting obligation IDs, reversion reason if applicable.
+
+F.3 Evidence manifest: obligation and period, source and custodian,
+authorization, eligible population and exclusions, sample frame,
+selection method and sample IDs, time range, chain of custody,
+measurement and interval methods, missing and conflicting evidence,
+ECI components and blockers, access and retention controls.
+
+F.4 Finding record: finding and case IDs, obligation version, Party,
+period, precise test, estimate and uncertainty, ECI and evidence
+manifest, applicable legal standard, status/classification, materiality,
+exceptions, reasons, response, challenge rights, applicable authority,
+re-verification and predecessor/successor references.
+
+F.5 Flexibility event: Party, issue, cycle, underlying unique event
+ID, evidence and determination refs, event type, proposed/final amount,
+status, before/after balance, clipping, review/challenge, correction
+and replay reference.
+
+F.6 Protective control: purpose, authority, defined restricted
+records, access roles and exclusions, necessity rationale, less
+restrictive alternatives, next rolling review, independent reviewer,
+test deactivation scope, actual decision and effective record.
+
+F.7 Linked obligation: parent IDs/versions, obligation IDs and Party
+roles, trigger event/verification rule, dependencies, bounded effect
+and authority, notice, dispute, actual change and replacement record.
+
+F.8 No-Fade manifest: instrument and authority version, as-of date,
+list of legal states and open cases, ledger and evidence references,
+retention and disposition rules, custodian and successor, verified
+counts and integrity checks, acknowledged and disputed items,
+transition decisions and responsible owner. No unnecessary sensitive
+evidence shall be duplicated in the transfer summary.
+
+F.9 Review decision: agenda ID, participants and conflict declarations,
+reports/metric versions, approved decisions with exact authority,
+disagreements, owner, due milestone, risks, horizon and next review,
+affected records and notice receipts.
+
+
+ANNEX G. TRACEABILITY TO CONCEPTUAL SOURCES AND IMPROVEMENTS
+
+G.1 Conceptual lineage
+
+Original design principle            Sichfasen implementation
+Superposition of possibilities       Sections 5-8, PPR and N-states
+Sealed negotiation space             Sections 9 and 18, scoped access
+Managed uncertainty                  Sections 7-8, CB and ranges
+Observer effect                      Sections 10-11, dual observations
+Productive unresolved contradiction  Section 16, held-open issue register
+Hidden mechanisms                    Section 9, constraint disclosure
+Structured collapse                  Section 17, staged legal confirmation
+Ethical imagination                  Section 12, mutual understanding
+Ambiguity reserve                    Section 14, flexibility budget
+Interpretation diversity             Section 16, interpretation statements
+Revealing without harm               Section 18, phased disclosure
+Co-creation                          Sections 4 and 22, joint governance
+Barrier bypass                       Section 15, side-channel arrangement
+Parallel possibilities               Section 15, archive and exploration
+Linked actions                       Section 19, authorized LOI
+Interference resolution              Section 8, divergence resolver
+Protective shield                    Section 18, proportionate controls
+Non-negotiable core                  Section 2, foundational commitments
+
+The source architecture is used as design inspiration. No scientific
+or diplomatic empirical claim of the source is required to validate
+this institutional methodology. Important deliberate translations:
+the negotiation range guidance is not a legal target; likelihood
+does not equal commitment; no automatic shift of the counterpart's
+position; no compulsory final selection; and controlled disclosure
+cannot override lawful accountability. All time-based deactivation
+proposals are replaced by affirmative decisions on rolling review.
+
+G.2 Ten specified improvements incorporated
+
+1. Dual-state verification: Sections 5, 12, 13; distinguish negotiation
+   health and legal performance, plus independent finding states.
+2. Evidence Confidence Index: Section 11, quality rubric and blockers.
+3. Observation Distortion Index: Section 11, comparable samples,
+   signed gap and uncertainty.
+4. No-Fade Continuity Clause: Sections 18 and 21, all programme and
+   control reviews on rolling horizon, lawful transitions protected.
+5. Adaptive Inspection Frequency: Section 10, evidence-based risk tiers.
+6. Commitment Finality Lock: Section 17, legal activation distinguished
+   from provisional confirmation and disclosure.
+7. Flexibility Budget Ceiling: Section 14, bounded points, anti-gaming
+   and duplicate-event protection.
+8. Convergence Acceleration Protocol: Sections 8 and 14, substantive
+   readiness and milestone-based incentives.
+9. Independent Deadlock Resolution: Sections 4 and 20, preapproved
+   review roster, evidence findings independent of political consensus.
+10. Historical Position Memory: Section 6, immutable lineage and
+    reactivation of alternatives only by versioned candidate review.
+
+Additional design work includes independent VCI coverage and logical
+bounds, illustrative review-state rules, evidence-aware remediation,
+privacy and transparent oversight, explicit data and authority
+interfaces, modular conformance tests, and a first 100-day rollout.
+
+
+ANNEX H. READINESS AND ACCEPTANCE CHECKLIST
+
+H.1 Entry gates (all mandatory for the relevant activated functions)
+[ ] Competent Parties approved adoption authority and foundational terms.
+[ ] Role, funding, independence, legal review and panel roster established.
+[ ] All active duties mapped to exact legal versions and Annex A.
+[ ] N/L/F status separated; provisional confirmation cannot activate.
+[ ] Evidence frame and test rules independently reviewed.
+[ ] Metrics and weights versioned; missing and contested cases handled.
+[ ] Routine records, risk tier, schedule concealment lawful and tested.
+[ ] Access, retention, whistleblower and mandatory disclosure procedures
+    reviewed; protection controls proportional and subject to rolling review.
+[ ] Finality Lock prevents unauthorized state and history edits.
+[ ] Process score and economic remedy authority are separate.
+[ ] Rolling 12-month programme and No-Fade manifest operate.
+[ ] Backup, outage notice, recovery, handover and rights access tested.
+[ ] For each adapter, mapping, duplicate, reversal and permission tests pass.
+[ ] Consultation and public notice requirements are satisfied.
+[ ] Competent authorities expressly activate only the ready scope.
+
+H.2 Numeric reference test vectors
+
+CB: p=49.9 -> CB4; p=50 -> CB5; p=100 -> CB9; unavailable -> CB-U.
+Range: [20,60] and [40,70] -> R=40, yellow.
+Range: [40,60] and [45,65] -> R=60, green.
+Range: identical feasible point [50,50] -> R=100, green.
+Range: [20,40] and [40,60] -> touching, R=0, yellow if 40 feasible.
+Range: [20,39] and [40,60] -> R=0, red.
+Distribution: (.30,.40,.20,.10),(.20,.45,.25,.10) -> C=90.
+ECI: P100,I75,K75,C100,T75 -> 85; material blocker -> nonqualifying.
+ODI: O=98,B=90 -> D=+8, ODI=8; D=-8 -> same ODI, opposite direction.
+NHI: 100,75,75,95 -> 86.25; VCI independent.
+PSV: PD100,CD60,FH95,HI100 -> 86.75.
+FP: opening 100, credit 5 -> 100; review record retains clipping 5.
+FP: opening 40, established debit 10, credit 5 -> 35, intervention.
+VCI: W100,K80,S45 -> coverage80, determined56.25, bounds45-65.
+VCI: W100,K0,S0 -> no determined score, coverage0, bounds0-100.
+VCI: W=0 -> N/A. Missing is never automatically compliant.
+No-Fade: miss review -> overdue alert; no automatic state reset.
+Finality: L2 + PO reversion request -> blocked legal-state edit.
+Interface: repeat identical event -> same receipt, no second action.
+
+H.3 Validation decision record
+
+After calculations and adversarial scenarios are tested, record the
+test dataset/version, expected and actual outputs, pass/fail and
+discrepancies, assessor and independence, unresolved limitations,
+corrective actions, next rolling checkpoint and authorization status.
+Separate successful internal logic tests from external legal review,
+operational security assessment, capacity validation and measured
+field effectiveness. No profile is deemed validated solely by
+completion of a checklist; authorize scope and maturity explicitly.
+
+
+ANNEX I. GLOSSARY AND DESIGN-SOURCE REGISTER
+
+BR       Binding Range
+CAP      Convergence Acceleration Protocol
+CB       Confidence Band (declared selection likelihood)
+CD       Convergence Depth (chosen comparable overlap metric)
+CDR      Constraint Disclosure Record
+CFL      Commitment Finality Lock
+CP       Convergence Progress
+CR       Compliance Registry
+ECI      Evidence Confidence Index
+FC       Foundational Commitment
+FH       Flexibility Health
+FP       Flexibility Point
+HI       Holding Integrity
+HPM      Historical Position Memory
+HR       Holding Record
+ICO      Inspection Coordination Office
+ITRP     Independent Technical Review Panel
+JRB      Joint Review Board
+LOI      Linked Obligation Instrument
+MU       Mutual Understanding
+NFL      No-Fade Ledger
+NHI      Negotiation Health Index
+NR       Negotiation Range
+ODI      Observation Distortion Index
+PD       Position Discipline
+PO       Position Officer
+PPR      Provisional Position Register
+PSV      Position Stability Vector
+PTE      Parallel-Track Exploration
+SCA      Side-Channel Arrangement
+SIF      Sichfasen stable specification identifier prefix
+SWG      Sectoral Working Group
+VCI      Verified Compliance Index
+VS       Verification Secretariat
+
+Design sources provided by the originator:
+- The Schrodinger's Cat Peace Architecture v1.0, supplied as
+  The_Schrodingers_Cat_Peace_Architecture.docx. Conceptual parent,
+  particularly the principles, governance, mechanisms, metrics,
+  operational protocols and failure-mode analyses.
+- Interim Trade Agreement Between Canada and the United States:
+  Verification Method, working draft v1.0, supplied as Pasted
+  markdown(20261217-114825).md. Immediate distilled concept.
+- Development decisions: the name Sichfasen; ten design improvements;
+  rolling-horizon governance with No-Fade instead of automatic
+  sunsets; modular hybridization with a shared future-facing interface.
+
+No external source is represented as an endorsement of Sichfasen.
+The original conceptual frameworks and this specification are
+hypotheses and design resources. Competent technical, statistical,
+administrative, legal and policy teams should test and refine the
+design. The initial numeric parameters were chosen to make the
+method implementable enough to evaluate and are not empirical claims.
+
+END OF SPECIFICATION | SICHFASEN v1.0

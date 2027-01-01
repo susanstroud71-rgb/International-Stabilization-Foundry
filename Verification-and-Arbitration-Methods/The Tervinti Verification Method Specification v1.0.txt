@@ -1,0 +1,2028 @@
+===============================================================================
+              THE TERVINTI VERIFICATION METHOD SPECIFICATION v1.0
+          Modular Bilateral Verification Architecture (MBVA)
+    Sovereign Independence, Localized Accountability and Structural Resilience
+===============================================================================
+
+Document identifier:     TVM-SPEC-001
+Version:                 1.0
+Release date:            17 December 2026
+Document status:         First-draft conceptual and institutional specification
+Primary application:     Interim Canada-United States trade and economic accords
+Secondary application:   Other mutually authorized modular bilateral agreements
+Release designation:     CC0 1.0 Universal public-domain dedication
+Submission posture:      Donation for consideration; not a treaty or legal offer
+Design lineage:          Double Helix Architecture for Peace Treaties v1.3;
+                         Modular Bilateral Verification Architecture v1.0
+Method name:             Tervinti, coined from "inter se vincti"
+                         (bound to one another)
+Related methods:         Tecunia, Sichfasen, Nanmotai, Ekamsaf, Ombulis;
+                         other compatible verification methods by registration
+
+ABSTRACT
+
+Tervinti establishes a modular verification, governance and enforcement
+architecture for agreements between sovereign Parties that require dependable
+cooperation without compulsory institutional or regulatory integration. Each
+Modular Commitment is an independently governed instrument with its own defined
+obligations, evidence contract, verification method, remedies, recovery plan and
+continuity protections. The wider framework supplies a protected institutional
+backbone, controlled dependency registry, independent verification interfaces,
+common evidentiary standards and coordinated incident containment.
+
+The central contribution is the distinction between interdependence and
+uncontrolled dependence. Verified failure in one commitment is addressed locally
+through proportionate, pre-authorized mechanisms. Other commitments continue
+unless a documented, material operational dependency requires a narrowly
+tailored protective adjustment. A finding of breach is distinct from a signal of
+strain, and a protective intervention is distinct from a sanction. Restricted
+operation preserves specified essential interfaces while maintaining a verified,
+reviewable path to restoration. A rolling horizon and No-Fade Continuity Clause
+prevent missed reviews, personnel transitions and administrative drift from
+silently extinguishing obligations, without eliminating lawfully exercised
+withdrawal rights or licensing indefinite restrictions.
+
+The method supports graduated implementation, modular replication, performance-
+qualified deepening, controlled tier migration, financial security and hybrid
+verification. It may therefore operate as a standalone verification method or
+as an orchestration layer within which several independent methods coexist.
+This document defines proposed requirements, illustrative parameter values,
+decision procedures, data contracts, a worked numerical scenario and a
+verification and validation programme. Numerical examples are engineering
+illustrations, not negotiated values, empirical results or legal conclusions.
+
+RIGHTS AND STATUS NOTICE
+
+To the extent that rights in this original text can be waived, it is offered
+under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/.
+References to existing treaties, institutions and other documents do not
+dedicate any third-party rights. No governmental endorsement, adoption,
+authorization, legal validity, negotiated consent or operational validation is
+represented. This specification is a donation for consideration. It must be
+reviewed by the competent legal, diplomatic, technical, fiscal and sectoral
+authorities before any deployment. An adopting instrument must itself define
+legal authority; this document does not authorize a tariff, payment, transfer
+of powers, collection of protected data or suspension of an existing right.
+
+TABLE OF CONTENTS
+
+  1  Purpose, applicability and deployment boundary
+  2  Normative language and definitions
+  3  Architectural principles and invariants
+  4  Constitutional baseline and governance hierarchy
+  5  Modular Commitment record and lifecycle
+  6  Criticality tiers, profiles and engagement density
+  7  Controlled dependency registry and anti-cascade firewalls
+  8  Verification, evidence and data sovereignty
+  9  Operational Strain Index and commitment health
+ 10  Graduated operations and automated response
+ 11  Proportional enforcement and financial security
+ 12  Recovery, restoration and enforcement closure
+ 13  Scheduled rotation and performance-qualified evolution
+ 14  Rolling horizon, No-Fade and orderly withdrawal
+ 15  Independent institutions, funding and anti-capture
+ 16  Common interfaces and hybrid verification
+ 17  Records, transparency and operational resilience
+ 18  Dispute resolution and exceptional circumstances
+ 19  Deployment and assurance programme
+ 20  Failure modes, risk controls and research agenda
+ 21  Conformance, amendment and release control
+ Annex A   Proposed parameter register
+ Annex B   Modular Commitment adoption template
+ Annex C   Dependency, finding and action records
+ Annex D   Worked Canada-US scenario and calculations
+ Annex E   Conformance test vectors
+ Annex F   Interoperability and modular replication matrix
+ Annex G   Implementation responsibilities and review package
+ Annex H   Design lineage and reference instruments
+
+===============================================================================
+1. PURPOSE, APPLICABILITY AND DEPLOYMENT BOUNDARY
+===============================================================================
+
+1.1 Objective. Tervinti SHALL enable the Parties to maintain independently
+verifiable commitments under a common operating framework. Its objective is to
+prevent an isolated failure from becoming a wider rupture by default, while
+recognizing genuinely material dependencies and enabling their controlled
+management. The desired outcome is not the elimination of trade disputes; it is
+the preservation of lawful, dependable cooperation during and after disputes.
+
+1.2 Suitable domains. Candidate commitments MAY address customs transit,
+administrative processing, automotive origin verification, critical minerals
+traceability, regulatory information exchange, energy coordination, agricultural
+certifications, infrastructure interfaces, digital trade and other agreed
+economic activities. A module SHALL specify precise activities, product or
+service categories, authorities, territorial reach, beneficiaries and excluded
+matters. No obligation is inferred merely from the inclusion of a sector name.
+
+1.3 Applicability screen. Before adoption, the Joint Coordination Council (JCC)
+SHALL record whether:
+
+  (a) the Parties have a shared operational interest and identifiable obligations;
+  (b) each Party can lawfully deliver its commitments and designate an authority;
+  (c) outcomes and breaches can be assessed using obtainable evidence;
+  (d) the activity can be separated administratively or protected by a declared
+      dependency plan;
+  (e) vulnerable persons, third parties and essential flows can be protected;
+  (f) the verification, continuity and remedial arrangements can be funded;
+  (g) the proposed arrangement can coexist with superior and external duties.
+
+If any mandatory condition cannot be met, the proposal SHALL remain in design,
+shall be narrowed, or shall be redirected to another appropriate mechanism.
+The advisory body MAY review candidacy. A positive advisory opinion does not
+substitute for sovereign consent or the necessary domestic authority.
+
+1.4 Boundaries. Tervinti neither harmonizes legislation by default nor creates
+a supranational legislature. It SHALL NOT determine matters outside an adopted
+module, resolve general political differences, create trade preferences by
+implication, or bind non-participating states. Ordinary treaty obligations and
+domestic regulatory powers remain governed by their respective instruments.
+Modularity is not an exception to applicable law.
+
+1.5 Legal activation gate. Before a module activates, qualified authorities
+SHALL identify the adopting instrument, competent domestic decision makers,
+funding authority, relationship to existing dispute processes, available lawful
+remedies, relevant third-party interests and limitations on data exchange.
+Particular attention SHALL be given to CUSMA and WTO obligations, including their
+applicable dispute and suspension procedures. If a proposed Tervinti remedy is
+not independently authorized, it SHALL remain disabled. The module MAY proceed
+only with feasible alternative controls and adequate protection for its tier.
+No rule engine executes domestic regulatory power in place of an authorized
+official where law requires an official decision.
+
+1.6 Deployment model. Tervinti may be adopted as a protocol, annex framework
+or separately authorized cooperative arrangement. It can also provide a purely
+non-binding diagnostic pilot. Findings in such a pilot SHALL remain advisory;
+they cannot trigger enforceable remedies. Transition from advisory to binding
+operation requires a separate, express authorization and readiness finding.
+
+===============================================================================
+2. NORMATIVE LANGUAGE AND DEFINITIONS
+===============================================================================
+
+2.1 SHALL/SHALL NOT denote mandatory conformance requirements; SHOULD denotes
+a recommended control for which deviations require documented reasoning; MAY
+denotes a permissible option. Where a proposed default appears in Annex A, the
+adopted value SHALL be recorded before activation. Values are not operative
+solely because this document proposes them.
+
+2.2 Principal terms.
+
+Party (P): One sovereign participant in the adopting instrument.
+Commitment (MC): Independently adopted Modular Commitment and its versioned
+    annex, obligations, evidence requirements and authorized responses.
+Backbone: Common institutions, registers, evidence and action interfaces,
+    continuity arrangements and dispute procedures supporting multiple MCs.
+Module Authority (MA): Designated joint administrative body for an MC.
+Independent Verification Function (IVF): Fact assessment, evidence evaluation,
+    strain calculation and independent certification function.
+Independent Review Panel (IRP): Separate adjudicative or review function.
+Remedy Execution Function (REF): Designated authorized executor of certified,
+    admissible responses. Not the fact finder or appeal adjudicator.
+Financial Custodian (FC): Qualified independent administrator of segregated
+    financial security, acting on valid instructions.
+Multilateral Advisory Council (MAC): Optional mutually accepted third-party
+    advisory and facilitation body. Cannot create obligations or remedies.
+Dependency: Demonstrated operational or expressly authorized legal relationship
+    through which an upstream failure could materially affect a downstream MC.
+Protected Minimum (PM): Non-derogable-by-internal-remedy minimum of specified
+    essential interfaces and continuity activities; subject to applicable law.
+Operational Strain Index (OSI): Evidence-qualified 0-100 strain indicator for
+    an MC, distinct from a legal breach finding.
+Commitment Health Score (CHS): 0-100 measure of sustained performance, evidence
+    coverage, service reliability and recovery readiness.
+Automated Suspension Mechanism (ASM): Controlled state transition and narrowly
+    scoped response process, subject to evidence, review and authority gates.
+Asymmetric Security Escrow (ASE): Optional or tier-required security arrangement
+    with Party-specific exposure, authorized disbursement and replenishment.
+Finding: Signed record determining whether a specified obligation was met,
+    breached, unresolved, inapplicable or temporarily not assessable.
+Incident: Identified event or episode connected to a module; not itself proof
+    of violation.
+Protective control: Reversible measure to limit demonstrated operational harm,
+    distinct from a finding-based remedy or financial liability.
+Rolling horizon: Open-ended continuation with affirmative, documented,
+    notice-bound withdrawal under the adopting instrument.
+No-Fade: Continuity rule preventing administrative lapse from silently
+    extinguishing obligations, accountability or authorized governance.
+Replication: Reuse of qualified architecture with new scope, legal checks and
+    calibration rather than automatic import of another module's rights.
+Rotation: Scheduled review and adaptation of modules within their agreed scope.
+Engagement density: Review cadence, operational coupling and resource intensity,
+    not a measure of political loyalty or mandatory integration.
+
+2.3 Timing. Calendar days apply unless a module explicitly defines business
+days and a shared holiday calendar. Event time, notice receipt and effective
+time SHALL be separately recorded with UTC timestamps and relevant local time.
+Missing a required deadline SHALL generate an exception and escalation record,
+not automatically erase a duty, deem a violation proved, or create a new remedy.
+
+===============================================================================
+3. ARCHITECTURAL PRINCIPLES AND INVARIANTS
+===============================================================================
+
+3.1 Foundational principles: sovereign independence; modular interdependence;
+localized accountability; structural resilience; continuous adaptability.
+
+3.2 Requirements applicable to every conforming installation:
+
+TV-01  SOVEREIGN INDEPENDENCE. Commitments bind only their Parties, authorized
+       scope and adopting instruments. Harmonization, accession and transfers
+       of regulatory power require explicit consent and authority.
+TV-02  MODULAR INSULATION. Status, findings, liability and remedies of one
+       module SHALL NOT automatically alter another.
+TV-03  ANTI-CASCADE FIREWALL. A protective downstream intervention requires a
+       declared dependency, demonstrated present material impact or risk, and
+       a separately recorded minimum-necessary determination.
+TV-04  EVIDENCE BEFORE LIABILITY. Allegation, uncertainty, OSI alone, refusal
+       of optional information or political disagreement cannot establish breach.
+TV-05  PROPORTIONAL ACCOUNTABILITY. Remedies address the responsible Party,
+       verified breach and attributable harm under a pre-authorized schedule.
+       Duplicate and collective punishment are prohibited.
+TV-06  PROTECTED MINIMUM. Essential flows and emergency interfaces SHALL be
+       preserved so far as lawful and operationally safe. No remedy may be
+       designed to deliberately interrupt a defined Protected Minimum.
+TV-07  ROLLING CONTINUITY AND NO-FADE. Inactivity, missed reviews, transitions
+       or funding disputes do not silently extinguish commitments.
+TV-08  REVIEWABLE RESTRICTION. Protective and corrective measures continue
+       only while demonstrated, lawful and necessary; no automatic expiry,
+       indefinite presumption of necessity or automatic punitive renewal.
+TV-09  DISTRIBUTED AUTHORITY. Finding, independent review and execution or
+       custody SHALL be separated by mandate, personnel and audit controls.
+TV-10  PRE-AUTHORIZATION. Every executed action SHALL match an adopted
+       obligation, remedy schedule, actor, cap and effective authority.
+TV-11  EVIDENCE AND FINANCIAL INTEGRITY. Findings, calculations, disputes,
+       notices and actions SHALL be reconstructible from controlled records.
+TV-12  ACCESSIBLE CORRECTION. The affected Party SHALL receive reasons and an
+       effective opportunity to respond, seek review and correct errors.
+TV-13  CONTROLLED EVOLUTION. Deepening, replication and tier migration require
+       specified readiness and authority gates; no implicit obligation growth.
+TV-14  INTEROPERABILITY WITHOUT OVERRIDE. Imported verification methods SHALL
+       respect the common evidence, authority, anti-cascade and remedy gates.
+TV-15  NO LEGAL OVERREACH. Where a proposed action conflicts with superior law,
+       applicable external commitments or mandatory protected rights, the
+       action SHALL be held for lawful resolution; the hold is documented.
+
+3.3 Interpretive rule. TV-01 through TV-15 control implementation and cannot be
+evaded through module labeling, contractual cross-reference, automated triggers,
+a purported emergency, financial instruments or the choice of external method.
+A module cannot declare all other modules "dependent" without substantiation.
+Modular insulation governs legal and administrative contagion; it cannot promise
+to eliminate physical or economic spillovers. Such spillovers are monitored and
+mitigated rather than automatically treated as further breaches.
+
+===============================================================================
+4. CONSTITUTIONAL BASELINE AND GOVERNANCE HIERARCHY
+===============================================================================
+
+4.1 Locked baseline. The original Double Helix model's reinforcing governance,
+performance growth and external stabilization layers are formalized as:
+
+  A. Foundational safeguards: lawful sovereign consent, equal procedural
+     standing, protected minimums, scope limitations, evidence and appeal.
+  B. Performance development: bounded, pre-agreed improvements and replication.
+  C. External assurance: independent review, optional guarantors, facilitation,
+     technical assistance and contingency support.
+
+4.2 The adopting instrument establishes the obligations and precedence rule.
+The foundational safeguards sit above the operational module annexes. The
+annexes establish module-specific obligations, and operating procedures execute
+them. A register entry or score cannot amend any of these instruments.
+Applicable legal hierarchy and third-party rights remain controlling. Conflicts
+SHALL be recorded and referred to qualified authorities rather than resolved by
+the software or administrative inference.
+
+4.3 Reserved decisions. Creation, scope expansion, tier reduction, material
+dependency amendment, new forms of remedy and changes to foundational
+safeguards require affirmative agreement and any necessary domestic approvals.
+The JCC may coordinate, not legislate beyond its mandate. Neither consent to
+one module nor acceptance of a technical interface implies consent to another.
+
+4.4 Non-prejudice. Unless expressly agreed by the competent authorities,
+participation, a local settlement or a safe-operation adjustment is not a
+concession concerning an unrelated legal position or an admission of breach.
+This rule does not conceal findings from duly authorized proceedings or
+displace legal principles that the Parties lack power to modify.
+
+===============================================================================
+5. MODULAR COMMITMENT RECORD AND LIFECYCLE
+===============================================================================
+
+5.1 Mandatory record. An MC SHALL have an immutable identifier and a versioned
+annex containing the fields in Annex B. At minimum: legal instrument, scope,
+excluded activities, Party-specific obligations and owners; criticality and
+profile; service standards and baseline; method adapter; evidence sources and
+tests; required coverage; thresholds and weights; protected minimum; dependencies
+and fallback; response schedule, responsible executors and caps; funding and
+financial security; notice horizon and review schedule; dispute, correction and
+restoration rules; continuity contacts; and audit obligations.
+
+5.2 Obligation granularity. Each obligation SHALL have an ID, applicable Party,
+metric or observable act, units, baseline, sampling frame, exclusions, agreed
+tolerances, due time, acceptable evidence, decision test and remedy reference.
+Where obligations are complementary rather than identical, each SHALL be
+independently assessable. No numerical comparison is required where obligations
+are intrinsically different; the relevant tests may be qualitative with clearly
+defined observable criteria.
+
+5.3 Lifecycle status is distinct from operational state.
+
+  PROPOSED -> DESIGN -> ADOPTED/PENDING -> ACTIVE -> WINDING-DOWN -> RETIRED
+
+A proposal may be returned for design or archived without liability. An active
+module may change operational state under Section 10 without changing its legal
+lifecycle status. A module undergoing lawful withdrawal remains subject to the
+applicable obligations, protections and review during its wind-down. Archived
+records retain their original meaning, and retirement does not reset liabilities.
+
+5.4 Standard activation procedure.
+  Step 1. Either Party files a proposal, domain, feasibility and desired tier.
+  Step 2. The Parties co-draft the record and map existing treaty obligations.
+  Step 3. IVF tests the evidence contract and ability to reproduce findings;
+          technical experts test the fallback and protected minimum.
+  Step 4. REF and FC certify lawful execution, security and funding readiness.
+  Step 5. JCC records mutual written adoption and competent approvals.
+  Step 6. The module activates at the first agreed cycle gate after readiness
+          and required notice. It is then registered and monitored.
+
+Incomplete modules SHALL NOT be treated as fully active. Agreements may set
+more frequent administrative activation gates than policy rotation dates,
+preventing unnecessary two-year delays.
+
+5.5 Provisional emergency module. Urgent lawful humanitarian, technical or
+continuity cooperation MAY activate upon mutual written approval with a minimum
+annex: scope; competent authority; reciprocal obligations; safe service limits;
+data authority; named contacts; evidence and review; independent escalation;
+withdrawal and protection plan. The initial 90-day checkpoint is a completion
+and review deadline, not an expiry. The module remains provisional at its
+lawfully authorized scope pending an explicit decision to convert, modify or
+withdraw. An overdue review triggers immediate oversight and a dated action
+plan, not an automatic conversion, termination or power expansion. Provisional
+modules SHALL NOT impose punitive escrow or sanctions, receive Critical status
+without full readiness, or displace essential duties under another instrument.
+Operationally unsafe tasks may be held with reasons and lawful alternatives.
+
+5.6 Non-activation. Failed negotiation creates no obligation. After two
+unsuccessful rotation cycles a proposal SHOULD be archived with an explanation;
+either Party may revive it by normal notice. A new proposal cannot be used as
+retaliation against active modules.
+
+===============================================================================
+6. CRITICALITY TIERS, PROFILES AND ENGAGEMENT DENSITY
+===============================================================================
+
+6.1 Tiers govern operational risk, not political importance or Party size.
+
+Tier 1 - Critical: loss may materially threaten essential infrastructure,
+  continuity of major supply chains, safety or mandatory crisis communications.
+  Independent standing verification; tested fallback; financial assurance
+  where lawful and relevant; ASM and incident review mandatory. Suggested
+  withdrawal notice: 365 calendar days. Maximum ordinary review interval:
+  six months (operational readiness reviewed more frequently).
+
+Tier 2 - Stabilizing: disruption is economically material but alternatives
+  normally permit managed continuity. Challenge or scheduled independent
+  verification; ASM, fallback and proportionate remedial assurance. Suggested
+  notice: 180 calendar days. Maximum review interval: twelve months.
+
+Tier 3 - Routine: bounded, lower-impact cooperation with manageable cessation.
+  Documented self-reporting supplemented by challenge and sample validation.
+  Ordinarily no financial security; correction and facilitated renegotiation.
+  Suggested notice: 90 calendar days. Maximum review interval: 24 months.
+
+6.2 Classification. The MA proposes tier against four documented criteria:
+criticality to essential services, magnitude and distribution of disruption,
+substitutability/recovery time, and dependencies. A credible severe essential
+impact or lack of safe substitute triggers Tier 1 candidacy, notwithstanding
+an otherwise low composite risk. IVF reviews evidence; Parties adopt the
+classification. A lack of administrative resources cannot lower actual risk;
+if Tier 1 readiness is impossible, the proposed scope must be redesigned or
+kept non-operative.
+
+6.3 Deployment profiles.
+  BASIC: Tier 3 modules, light shared register, challenge-based verification,
+    no punitive escrow; recommended initial profile for limited capacity.
+  ASSURED: Tiers 2-3, independent review and verified response capability,
+    calibrated backloaded or secured remedies where authorized.
+  RESILIENT: All tiers, standing verification, separately controlled security,
+    tested continuity and dependency management, independent execution.
+
+The profile SHALL be earned through readiness rather than political declaration.
+The profile is separate from individual module tier. A BASIC pilot cannot
+activate a Tier 1 module by relabeling a Critical function.
+
+6.4 Engagement density. Zones describe frequency of interaction and coupling:
+low-density (sparse administrative interfaces); standard (regular coordinated
+interfaces); high/critical-density (frequent monitoring and exercised fallback).
+Tier 1 modules SHALL meet the critical-density floor. High density does not
+authorize cross-module remedies. Zone selection SHALL account for governance
+costs, staffing, data risk and dependency burden.
+
+6.5 Tier fluidity. Any Party or IVF may propose upgrade or downgrade. A change
+in actual criticality triggers a prompt interim risk review and temporary lawful
+protective improvements, not immediate new financial obligations. Permanent
+change requires documented reclassification, capacity assessment, mutual adoption
+and a transition date. Downgrade requires at least two consecutive complete
+review cycles with CHS >= 80, sufficient evidence coverage, demonstrated
+reduced criticality and tested substitutes; any unresolved major breach,
+dependency risk or missing assurance blocks downgrade. Downgrade cannot
+retroactively eliminate liabilities or reduce an already-invoked protection
+merely to avoid accountability. Withdrawal notices already served retain
+their applicable notice requirement unless lawfully and mutually amended.
+
+===============================================================================
+7. CONTROLLED DEPENDENCY REGISTRY AND ANTI-CASCADE FIREWALLS
+===============================================================================
+
+7.1 Registry model. Each linkage SHALL have a directed source MC, receiving MC,
+interface and obligation field, type (operational/data/financial/legal),
+documentary basis, effect threshold, time-to-impact, mitigation, minimum service,
+action limit, responsible authority, restoration test and version/effective
+date. Both module annexes must refer to the same current registry entry.
+Unrelated economic correlations, common sectors and negotiating leverage do
+not establish dependencies.
+
+  Dependency direction:  supplying module -> dependent module
+  Example:              origin data service -> customs validation interface
+  Non-example:          dissatisfaction with minerals policy -> dairy tariffs
+
+7.2 Operational versus legal dependencies. A physical shortage may impair
+production without legally extinguishing unrelated customs commitments. A
+shared financial institution may need administrative continuity without
+authorizing setoff against unrelated escrow accounts. A legal linkage requires
+express lawful provision. A registered linkage is necessary but not sufficient
+for an intervention. It does not prove the downstream Party breached anything.
+
+7.3 Dependency severity. Each edge carries:
+  D0 informational only; monitor, no protective restriction.
+  D1 support function; fallback or limited non-essential interface adjustment.
+  D2 material; substantial demonstrated service risk, limited protective action.
+  D3 essential; credible severe loss of a protected or critical interface,
+     immediate coordination and fallback, restrictions only as necessary.
+
+An edge SHALL specify measurable impact criteria, maximum intervention scope
+and who verifies that the impact has materialized or is imminent. A severity
+label never independently triggers suspension.
+
+7.4 Graph discipline. The registry custodian SHALL detect cycles, excessive
+fan-out, orphan dependencies and common infrastructure concentration. A cycle
+is permissible only with a tested joint fallback and distinct independently
+assessed edges, not circular automatic triggering. Each protective review uses a
+unique incident ID and visited-edge record. No recursive automatic suspension:
+each downstream adjustment must pass its own material-impact test and be
+approved by the authorized executor. A triggered MC does not automatically
+become a new propagation source. Any further edge is evaluated separately
+against actual conditions. If safe isolation is not feasible, redesign the
+proposal, narrow the common exposure, or explicitly define a jointly operated
+service with local accountability.
+
+7.5 Containment procedure.
+  (1) IVF records the source incident and distinguishes signal from finding.
+  (2) MA identifies operationally exposed interfaces; all others continue.
+  (3) IVF checks each registered edge, actual risk, available substitutes,
+      evidence confidence and protected minimum.
+  (4) REF selects the least intrusive lawful response and issues an action
+      record, reasons, scope and review date. It may require failover,
+      alternative proof, slower discretionary processing or a targeted hold;
+      it SHALL NOT punish the downstream Party merely for exposure.
+  (5) IVF monitors all exposed modules and tests alternatives for restoration.
+  (6) Independent review evaluates disputed interventions. Withdrawal of a
+      necessary protective adjustment is based on verified readiness.
+
+7.6 Undeclared effects. Unavoidable market effects are not automatically
+misconduct. A Party's deliberate unauthorized cross-module restriction is a
+potential framework breach, with its own evidence test and proceeding.
+An unforeseen material dependency triggers urgent assessment, communication
+and authorized local safety procedures. A new legal linkage requires the
+ordinary amendment route; an urgent risk is not implied consent to new
+cross-module remedies.
+
+7.7 Common-cause event. Multiple genuine breaches arising from a single event
+may be evaluated against the individual obligations they actually violate.
+Use one common incident ID with module-specific findings. Financial harm must
+be attributed once. A framework-level coordination incident may convene the
+JCC or MAC and independent review, but cannot authorize general retaliation
+or collective sanctions without separate lawful authority and evidence.
+
+7.8 Protected minimum. Each module SHALL define service floors by function,
+essential beneficiaries and evidence of safe operation. Examples include:
+emergency and customs contact channels; critical medical and humanitarian
+goods procedures; mandatory safety and regulatory communications; lawful
+essential infrastructure coordination; protected evidence exchange. The exact
+floor is negotiated by competent specialists. Where continued delivery is
+physically impossible or unlawful, the MA SHALL record the constraint, activate
+a safe lawful substitute or escalation, and document mitigation; this is not
+authorization to impose additional restrictions.
+
+===============================================================================
+8. VERIFICATION, EVIDENCE AND DATA SOVEREIGNTY
+===============================================================================
+
+8.1 Evidence contract. The module SHALL identify each obligation's admissible
+sources, coverage, acquisition authority, access controls, measurement
+uncertainty, retention, corroboration, assessment schedule and decision
+standard. Source classes are: agreed Party submissions; independently observable
+and lawfully reusable information; mutually authorized third-party records,
+audits or sensors; authorized confidential records. Contractual production
+obligations must be express and lawful. An optional voluntary source is not
+converted into a mandatory obligation by a verification request.
+
+8.2 Incident intake. Every report receives a unique ID, source/provenance
+classification, event period, affected obligations and preliminary confidence.
+The IVF searches for duplicate reports and correlated sources. Multiple copies
+of the same underlying record count as one source, not independent
+corroboration. Corrections append an auditable version rather than overwriting
+the original.
+
+8.3 Evidentiary states.
+
+  E0  Unassessed signal: receipt and relevance not yet established.
+  E1  Credible indication: source and relevance plausibly established.
+  E2  Corroborated operational concern: adequate evidence for limited,
+      reversible protection against a defined material risk, where authorized.
+  E3  Established finding: reasoned application of the agreed evidentiary
+      rule to a specific obligation, with opportunity to respond and review.
+
+E0 and E1 support triage and monitoring. E2 may support a non-punitive protective
+control if independently warranted. E3 may establish compliance or breach.
+An E3 record is not necessarily adverse. The annex defines the evidence
+standard suitable to the issue and the consequences of error. A heuristic
+confidence value is not a legal burden of proof. Where evidence is disputed or
+insufficient, determine unresolved or not assessable rather than presume guilt.
+Mandatory information withholding may itself be a separately proven breach;
+it does not prove the substantive allegation.
+
+8.4 Review rights. The IVF issues simultaneous notice of the evidence basis,
+potential action, applicable provision, response period and confidential
+access arrangements. The affected Party can submit corrections, alternative
+evidence and objections. Findings record material contrary evidence and its
+disposition. Urgent necessary protection may precede a complete hearing under
+Section 10, but the adverse finding and punitive remedy remain separately
+gated. The IRP shall provide prompt and meaningful review. An independent
+challenge to the score or evidence SHALL NOT itself be logged as interference.
+
+8.5 Data protection. Collect the minimum information necessary; prefer
+aggregated or redacted data, verifiable summaries, sampling and approved secure
+access. Personal, commercially sensitive, privileged or security-related
+material requires specific lawful access, confidentiality and onward-use rules.
+Neither Party nor IVF gains open access to internal intelligence, unrestricted
+commercial records or unrelated national systems. Data residency, transfer,
+retention, destruction, compelled disclosure and access logging are specified
+per evidence class. Retention for lawful claims is distinct from indefinite
+collection or reuse.
+
+8.6 Secure reporting. A mutually authorized confidential tip and whistleblower
+channel MAY accept good-faith reports. Anonymous allegations are investigative
+leads, not E3 findings. An independently administered assistance facility MAY
+provide lawful protective support where authorized and funded. A knowingly
+fabricated material report requires separate evidence, fair process and
+authorized consequences; honest errors and unresolved claims are not penalized.
+Neither the reporting channel nor its operator acquires police or intelligence
+powers.
+
+8.7 Sampling. Where full verification is impracticable, document the population,
+selection, sample size, representativeness, precision and error tolerance.
+Include denominator changes and known missing observations. Targeted risk
+sampling may establish particular cases but may not be extrapolated to all
+transactions without a defensible model. The IVF SHALL disclose coverage and
+limitations on every aggregate result. A module must not optimize an average
+by excluding slow, unsuccessful or difficult cases.
+
+8.8 External verifier. A registered independent method may provide specialized
+findings, but Tervinti's evidence gateway still checks identity, domain,
+obligation mapping, authority, standard, provenance, version, duplicate
+incidents, uncertainty and pending dispute. An unverifiable external result
+remains an indication; no imported algorithm bypasses the response process.
+
+===============================================================================
+9. OPERATIONAL STRAIN INDEX AND COMMITMENT HEALTH
+===============================================================================
+
+9.1 Purpose. The Operational Strain Index (OSI) is a diagnostic measure on
+0-100, not a substitute for an obligation test. It supports resource allocation,
+early warning, restoration planning and review. Scores SHALL be accompanied by
+evidence coverage, uncertainty and component values.
+
+9.2 Illustrative normalized component model. For a module using the standard
+adapter, define a rolling observation window W (default 30 calendar days),
+normalization references F_ref, V_ref and R_ref, and direction of each metric.
+Every reference must be positive, justified against the module's baseline,
+locked for the version and paired with a common exposure denominator where
+transaction volume materially changes.
+
+Let clip(x) = min(100, max(0, x)).
+
+F = clip(100 * f / F_ref)
+    f = rate of distinct credible operational incidents per agreed exposure
+        unit (including those later confirmed as breaches). Use unique IDs.
+V = clip(100 * v / V_ref)
+    v = verified violation severity burden per agreed exposure unit, computed
+        using the adopted incident severity scale and duration rule.
+R = clip(100 * r / R_ref)
+    r = substantiated operational interference or risk burden, including
+        credible unresolved indicators weighted under the adopted rubric.
+
+OSI_point = wF * F + wV * V + wR * R
+Default weights wF=0.40, wV=0.35, wR=0.25.
+All weights nonnegative; their sum equals 1; none exceeds 0.60.
+The same event may contribute to different dimensions only for genuinely
+different properties (frequency, confirmed severity, risk); no component
+counts duplicate reports. No Party is found liable for an E0-E2 signal.
+
+9.3 Component calibration. Annexes define exposure units, incident class,
+severity rubric, aggregation over duration, recurrence and cap. A common
+incident family may persist across windows; use a stated period rule and do not
+multiply one breach by the number of reports. Verified breach burden shall
+reflect verified impacts relevant to the obligation, not political rhetoric.
+An unknown component shall not be silently treated as zero, and the IVF shall
+not inflate a component for lawful invocation of dispute or privacy rights.
+
+9.4 Coverage and uncertainty. Report c_i in [0,1] for each component, the
+fraction of its prescribed representative observation plan adequately supported.
+For a component with incomplete knowledge report defensible bounds L_i,U_i
+on 0-100, using [0,100] if no supported estimate is available. A point estimate
+is displayed only if supported by the adopted sampling method; otherwise label
+it unavailable. Compute:
+
+  C = wF*cF + wV*cV + wR*cR
+  OSI_low  = wF*LF + wV*LV + wR*LR
+  OSI_high = wF*UF + wV*UV + wR*UR
+
+C is reported as a fraction or percentage, not evidence of legal compliance.
+Bounds reflect documented uncertainty, not assumed calibrated probability.
+If overall C < 0.80 or a required critical observation is absent (default),
+flag EVIDENCE GAP, intensify verification and test failover. A high upper
+bound alone justifies investigation, not punishment; missing data inhibits
+performance deepening and automatic restoration where relevant.
+
+9.5 Thresholds and response. Default arm threshold A=50, trip-review threshold
+T=75, recovery threshold H=40; require 0 <= H < A < T <= 100.
+A supported OSI_point >= A or plausible upper bound >= A triggers enhanced
+monitoring. OSI_point >= T with adequate coverage triggers immediate protective
+assessment, not automatic liability. A verified serious breach or substantiated
+imminent danger may require assessment even at low OSI. An authorized response
+can be mechanically executed only after the applicable separate gates in
+Sections 10 and 11. Threshold crossings cannot create powers not in the annex.
+Scores are recomputed at agreed frequencies and after significant events.
+
+9.6 Illustrative calculation. With F=85, V=90, R=68, the point score equals
+34 + 31.5 + 17 = 82.5. If each component is fully supported, C=1 and the score
+crosses T=75. IVF initiates an immediate response assessment. If an E3 finding
+is absent, a proportionate non-punitive protective response remains possible
+only upon independently established E2 risk and lawful authority.
+
+For another module with F=40, V=20, R unknown: C=0.75 if F and V are fully
+supported and R has no coverage; OSI bounds [23,48] if F and V are exact.
+Unknown R does not become zero. The coverage gate triggers enhanced monitoring
+even though neither bound reaches A. Restoration or deepening cannot proceed
+on the coverage gap alone.
+
+9.7 Commitment Health Score. CHS measures a complete review period rather than
+short-window strain. The standard illustrative model is:
+
+  CHS = 0.40*P + 0.25*Q + 0.20*S + 0.15*K
+
+P = weighted proportion of scheduled obligations demonstrably satisfied x100;
+    where a continuous service has several observations, count the agreed
+    population, and report missing separately rather than claim completion.
+Q = evidence completeness/quality against the approved observation plan x100.
+S = proportion of service-floor measurement periods met x100.
+K = percentage of required recovery/readiness checks passed.
+
+Weights and denominator obligations SHALL be specified. A dimension with no
+required observation is not silently assigned 100: adopt a documented
+applicability rule before measurement. Formally report unavailable CHS where
+essential data are unavailable. A score >=80 is a performance candidate only;
+no deepening or downgrade if evidence coverage is inadequate, an unresolved
+major violation exists, critical floors fail, funds are not available, or
+dependency readiness is not demonstrated. CHS is not 100 minus OSI.
+
+9.8 Framework Resilience Dashboard. Report per-module operational state, tier,
+OSI range and coverage, CHS, protected-floor exceptions, unresolved liabilities,
+open evidence gaps, affected edges and recovery progress. A system aggregate
+may be calculated by predeclared risk weighting for resource planning, but
+report critical failures separately; averages cannot hide a Critical-module
+failure or activate a system-wide sanction. Monitor healthy-module continuity
+ratio, verified downstream impacts, unauthorized contagion cases, time to
+restoration, remedy error rates and cost per verified obligation.
+
+===============================================================================
+10. GRADUATED OPERATIONS AND AUTOMATED RESPONSE
+===============================================================================
+
+10.1 State definitions. The state is per module; individual interfaces may
+operate at different levels under a single documented overall state.
+
+  O0 NORMAL: Authorized commitments delivered at agreed scope.
+  O1 ENHANCED MONITORING: Increased observation, sampling, contact and review;
+     no loss of privileges solely by entering this state.
+  O2 CORRECTIVE OPERATION: Specific remediation tasks and least-intrusive
+     lawful adjustments where necessary; normal unaffected services continue.
+  O3 RESTRICTED OPERATION: Targeted, reversible reduction of affected
+     non-protected functions with a tested fallback and review.
+  O4 CRITICAL CONTAINMENT: Maximum necessary authorized protective controls on
+     affected functions; emergency coordination, independent review and
+     protected minimums; not total default suspension.
+  OR RESTORATION: Verified incremental reactivation with observation,
+     correction and renewed readiness tests.
+
+10.2 Transition gates.
+
+From     To      Required basis
+O0       O1      OSI arm/evidence gap/credible signal; no finding necessary.
+O0/O1    O2      Established correction need; E3 for breach-based obligations;
+                 E2 may justify protective adjustment only.
+O0-O2    O3      E2 material operational risk or E3 actionable breach; authorized
+                 remedy/continuity plan; proportionality and floor check.
+O0-O3    O4      Demonstrated severe imminent or actual impact, lawful urgent
+                 authority, alternatives review, floor/fallback; E2 or E3
+                 protection only; punitive action still requires E3.
+O2-O4    OR      Verified remediation or risk reduction, functioning fallback,
+                 restoration plan and any required IRP direction.
+OR       O0/O1   Restoration acceptance and monitoring as specified.
+OR       O2-O4   New evidence of continued or renewed risk, with original gates.
+Any      Safer   Independent review determines current control unnecessary,
+                 unlawful, excessive or materially mistaken.
+
+Each escalation can bypass intermediate states if the higher state's gates
+are met; absent those gates it is not permitted. A numeric score is never a
+transition mandate for a restrictive state by itself. Restoration does not
+require the artificial clearing of unrelated or lawful observations.
+
+10.3 Action gateway. Before execution, REF SHALL validate:
+ (a) current annex and authority version;
+ (b) operative finding or separately certified protective determination;
+ (c) permitted action, target, duration/review, scope and pre-agreed cap;
+ (d) independently checked necessity, causation and proportionality;
+ (e) protected-minimum, dependency and external legal clearance;
+ (f) response/review status and any applicable stay or escrow hold;
+ (g) stable idempotency key and ledger availability;
+ (h) responsible executor's authentication and legal authority.
+If validation fails, log a hold, notify IVF, MA, Parties and relevant IRP, and
+retain existing lawful continuity arrangements. No unofficial executor or
+political instruction substitutes for a failed gate. All routine validated
+actions SHALL execute without a further discretionary political vote where
+the authority permits rule-based execution.
+
+10.4 Urgent protection. A specifically designated authority MAY apply the
+least-intrusive authorized, reversible measure immediately on independently
+documented E2 risk of serious disruption. Record necessity and alternatives,
+notify both Parties promptly, and initiate independent review within a default
+24 hours. If independent certification is temporarily unavailable, a designated
+operator may use only pre-approved safety/failover procedures under its own
+lawful mandate; it cannot establish an E3 finding or execute punitive remedies.
+The IRP may order narrower measures or removal where required.
+
+10.5 Review checkpoints and continuity. Initial response plans include a first
+review within seven days (sooner for urgent protection) and periodic review
+no less often than every 30 days while O3/O4 continues; the 90-day checkpoint
+requires a full independent necessity and recovery assessment. These are
+review duties, not expiration dates. The decision at each checkpoint shall
+expressly continue, narrow, replace or remove each control with reasons,
+evidence, proportionality and next review. No-Fade protects the underlying
+commitment, not a permanent restriction. Missed reviews trigger immediate
+exception escalation, fallback review and urgent IRP access. The executor
+must reassess continued authority and current necessity before any continued
+burdensome action; unsupported controls are narrowed or removed by an
+affirmative documented decision. A timer never proves ongoing necessity,
+compliance or breach. An applicable legal duration limit always controls.
+
+10.6 Joint emergency stay. Both Parties may request a written stay or
+adjustment to a non-essential response for an initial 15-day review interval.
+IVF/IRP confirms that the stay is authorized, necessity and floors protected,
+and the finding not erased. At the checkpoint, make a reasoned determination
+to continue or modify the stay, resume a warranted response, or close it.
+No automatic adverse action follows merely from a missed stay review.
+No stay may block essential protection or conceal an unresolved violation.
+Either Party can seek independently lawful interim relief without the other
+Party's concurrence where the adopted dispute process permits.
+
+10.7 Cooling-off. Default enhanced monitoring for 30 days following
+restoration provides a recovery observation window, not immunity from new
+breaches. Deduplicate residual evidence of the same incident. Do not reapply
+the same consequence for a previously accounted event; fresh or continuing
+material harm requires a new time segment and finding as applicable. Any
+recurrence of serious risk or violation triggers the ordinary gates immediately.
+No temporary threshold relaxation may disable essential protection.
+
+===============================================================================
+11. PROPORTIONAL ENFORCEMENT AND FINANCIAL SECURITY
+===============================================================================
+
+11.1 Principle. Accountability attaches to the responsible Party and a specific
+obligation. Remedy priority is verified correction and restored performance;
+compensation or other lawful treatment is secondary where applicable. Security
+is not a license to buy non-compliance. Authorized responses may be operational
+correction, restitution, contractual compensation, withholding of a
+module-specific discretionary benefit, or another specifically permissible
+measure. Tariff or trade-concession suspension is excluded unless the Parties
+have independently established the applicable legal authority and procedure.
+
+11.2 Breach bands. An annex SHALL define minor and major tests, for example
+scope and duration of nonperformance, attributable impact, verified culpability
+where relevant, repeated uncured failure and essential-floor implications.
+Minor: localized, bounded breach with feasible correction and no established
+major impact. Major: meets the annex's material harm, serious nonperformance
+or verified essential-obligation criteria. Recurrent minor events may qualify
+as major only under a predefined aggregation rule with distinct incident and
+harm accounting. A band determines permitted response types and individual
+caps; it does not prescribe surrender of an arbitrary share of the whole account.
+
+11.3 Financial security options. Where the Tier 1 or Tier 2 risk assessment
+requires financial assurance and authority exists:
+  (a) pre-funded ASE held in segregated Party-specific subaccounts;
+  (b) callable security/guarantee from an authorized custodian or guarantor;
+  (c) backloaded payment duty with credit and enforceability assessment;
+  (d) a mutually accepted non-financial instrument providing demonstrated
+      comparable assurance where financial security is not lawful or feasible.
+Tier 1 normally requires credible funded/callable assurance; Tier 2 may use
+backloaded assurance if sufficient. Absence of adequate backing blocks the
+corresponding high-risk activation. Tier 3 ordinarily uses correction only.
+An account is not pooled across unrelated MCs. No FC lien or cross-default on
+another module merely because one payment is late.
+
+11.4 Calculation model (illustrative; annex must supply authorized formula).
+Define each quantity in the settlement currency:
+
+  H = verified eligible compensable loss for the relevant incident/period,
+      after documented exclusions and mitigation adjustments.
+  L = authorized additional liquidated amount, if lawfully agreed; must be
+      independently justified and not duplicate H or another recovery.
+  X = amounts already received or credited for the same loss and basis,
+      including other mechanisms where appropriate.
+  B = applicable event/band cap; G = remaining aggregate period cap.
+  D = min(B, G, max(0, H + L - X)).
+
+If any required amount is unverified, hold the disputed component; only the
+uncontested, lawfully determined amount may proceed. H cannot include
+speculative losses or unallocated general economy-wide damages. If a
+nonmonetary remedy addresses the same loss, the calculation record explains
+whether a credit is required so there is no duplicate recovery. Currency,
+conversion reference, date and rounding rule SHALL be predeclared. The
+schedule may use an alternative lawful formula with equivalent controls. A
+minor/major or false-report classification cannot exceed authorized limits.
+
+11.5 Funds and debt. Let A be available security in the liable Party's module
+subaccount. The initial authorized reserve or payment instruction cannot
+exceed min(D,A). Unfunded remainder D - min(D,A) becomes a separately recorded
+module-specific recoverable liability, subject to review and lawful collection.
+Security insufficiency is not a reason to impose an extra tariff, raid another
+account or automatically close another commitment. Maintain opening balance,
+deposits, reserved amounts, paid amounts, reversals, replenishments and closing
+balance. Ledger entries must reconcile against the FC statement.
+
+11.6 Release procedure. IVF issues an E3 finding after required response
+process. The qualified calculation function computes D and discloses its
+evidence and formula version. REF verifies action gateway and sends certified
+instruction to FC. A default ten-day review-request window applies before
+irrevocable disbursement; a valid pending challenge holds disputed monies in
+segregated reserve, not as a payment, until resolved, unless an adopted lawful
+procedure provides another reversible safeguard. Uncontested amounts may be
+paid separately. IRP may stay, revise or reverse a determination. FC checks
+signature, scope, balance, beneficiary, key, prior execution and caps.
+An overturned action requires documented reversal or restitution, not merely
+a deleted ledger record. A jointly accepted preauthorization may permit
+mechanical execution after these gates without any further political vote.
+
+11.7 Replenishment and nonpayment. The proposed payment/replenishment review
+checkpoint is 30 calendar days. Outstanding amounts survive the checkpoint,
+review and personnel change. The IVF separately tests a verified failure to
+meet an express payment duty. Authorized module-local remedies, credit
+arrangements and independent adjudication may follow. The severity and
+available alternatives are assessed afresh; nonpayment SHALL NOT automatically
+terminate the affected module or establish cross-module suspension rights.
+
+11.8 False reporting. A knowingly material false assertion may be a distinct
+annex violation only if intent and materiality meet the specified evidentiary
+test and the reporting duty is applicable. Correction of honest error is
+encouraged. Any additional authorized amount is included in the calculation
+as L, subject to caps and non-duplication; no universal doubling rule. A
+finding does not give unilateral rights to punish an individual whistleblower.
+
+11.9 Asymmetry. Equal procedural rights do not require identical financial
+exposures. Each Party's security may differ where objectively justified by
+scope, exposure, expected harm, concentration and credit risk. The formula
+and schedule are negotiated in advance under common proportionality criteria.
+Party size alone is not a breach or justification for punitive extra liability.
+Optional guarantee/insurance can protect victims from financing constraints;
+its payment is credited to relevant recovery and any subrogation or recourse
+is documented. The fund cannot substitute for a liable Party's accountability
+unless expressly and lawfully agreed. Participation requires actual funding,
+guarantor consent, limits and review.
+
+11.10 Remedy coordination ledger. Each incident receives one harm-family ID.
+Record attributed loss lines, affected obligations, decisions, available caps,
+recoveries (including connected non-Tervinti proceedings where lawfully
+known), reserves, unpaid balance, remediation, repayments and review.
+A repeated instruction with the same action key returns the existing result,
+not a second payment. An amended amount creates a linked delta instruction,
+not a second full claim. The IVF and IRP resolve contested overlap and
+attribution before release. Findings persist even if remedies are satisfied.
+
+===============================================================================
+12. RECOVERY, RESTORATION AND ENFORCEMENT CLOSURE
+===============================================================================
+
+12.1 Restoration is evidence-based, not calendar-based. The MA prepares a
+service restoration plan listing repaired obligations, protective floors,
+dependency tests, monitoring intervals, remaining financial matters and
+risks. IVF independently checks the relevant remediation using the original
+obligation version and valid evidence.
+
+12.2 Default restoration acceptance:
+  - verified correction of the condition causing the restriction, or clear
+    demonstration that it no longer warrants that restriction;
+  - sufficient relevant evidence coverage, including critical observations;
+  - necessary service and fallback tests passed;
+  - no material dependency risk justifying the continuing adjustment;
+  - resolution of an operative safety hold or applicable review decision;
+  - OSI supported estimate <= H, with upper-bound concerns addressed, where
+    OSI was relevant to restriction; OR independently reasoned acceptance
+    where residual strain is unrelated to the specific measure.
+Ongoing lawful debt recovery is separated from service restoration. A service
+shall not remain unnecessarily restricted merely to pressure payment unless
+continuation is a separately lawful, necessary and expressly authorized remedy.
+
+12.3 Staging. Restore the affected interface in safe increments, with sampling
+and rollback criteria appropriate to the sector. A downstream module may
+restore before its upstream module if alternative service is proven; no
+automatic wait on the source incident. Dependency restoration is assessed
+edge by edge. Return to O0 as soon as applicable controls are no longer
+justified and the restoration criteria are satisfied, or O1 if only monitoring
+remains. Record whether unaffected activity was continuously maintained.
+
+12.4 Closure. Close the operational incident after verified restoration and
+reporting. Open compensation, appeal, repayment or remediation obligations
+retain their independent ledger status. The final record includes the evidence
+basis, affected intervals, maintained floors, decision history, restored
+benefits, unresolved items, lessons and whether parameter changes should be
+proposed at the next rotation. No deletion or forgiveness occurs by change
+of operational state.
+
+===============================================================================
+13. SCHEDULED ROTATION AND PERFORMANCE-QUALIFIED EVOLUTION
+===============================================================================
+
+13.1 Rotation. Framework policy review occurs on a negotiated rolling cadence
+(default every 24 months). Module review follows shorter tier schedules and
+may address predefined categories of technical improvement. Scope and rights
+outside agreed categories cannot be changed by administrative review. Ordinary
+proposals are filed at least 30 days before the gate; the receiving Party may
+request a reasonable preparation extension (default 15 days). Late proposals
+move to the next appropriate gate unless both Parties expressly agree to an
+authorized urgent examination. Existing obligations remain in force.
+
+13.2 Compounding integration. A module MAY contain a pre-authorized development
+schedule identifying a bounded improvement increment, ceiling, performance
+gate, capacity and impact assessment and any approvals required at each step.
+Example: recognized digital evidence coverage expanding by an agreed category
+only after proven service reliability and separate authority for that category.
+Clean performance permits the scheduled increment if all gates are satisfied;
+it cannot silently create new subject matter. Default gate: two complete
+review cycles with CHS >=80, adequate verification coverage, no outstanding
+major breach affecting the increment, proven continuity and funding readiness.
+If a gate is missed, the existing commitment continues unchanged.
+Increment reversal requires the ordinary lawful amendment or a defined
+protective procedure. Forecasted benefit is not a performance finding.
+
+13.3 Modular replication. After two complete eligible review cycles, IVF may
+issue a reproducible-design certificate identifying the template, validated
+features, known failure modes and scope limitations. The Parties may reuse
+the structure in a different sector at the same or lower tier, default once
+per originating module per cycle. A candidate shall undergo fresh
+obligation, data, legal, financial, protected-minimum and dependency screening.
+Weights and thresholds must be recalibrated and defended; copying formulas
+unchanged is permitted only after suitability is demonstrated. A replica has
+its own module ID and does not inherit outstanding obligations, dependencies,
+liabilities or findings of the source. Upward-tier replication is ordinary
+design, not fast-track adoption. The certificate itself does not authorize
+the replica; activation still requires Section 5 readiness and consent.
+
+13.4 Density migration. Following review, the Parties may raise or lower the
+cadence or resource intensity with one cycle's notice, subject to tier minimums
+and verified safeguards. Reducing interaction may preserve a useful
+commitment rather than force withdrawal. The existence and direction of
+dependencies do not change automatically when density changes.
+
+13.5 Recalibration. Parameter adjustments based on lessons or independent
+validation apply prospectively under a new annex version. Document baseline,
+effects on false positives/negatives, stress results, notice and approval.
+A revised threshold or evidence rule may not retroactively create liability
+or eliminate a valid previous finding. Corrections of prior error are handled
+through the review and reversal procedures rather than changed metrics.
+
+===============================================================================
+14. ROLLING HORIZON, NO-FADE AND ORDERLY WITHDRAWAL
+===============================================================================
+
+14.1 Rolling horizon. Each adopted commitment continues without a periodic
+renewal vote. Review, pilot assessment, operational term, budget cycle and
+appointment dates are not termination dates. The module's notice period is a
+continuously available withdrawal horizon, not a remaining fixed treaty term.
+Ordinary defaults are 365 days (Tier 1), 180 days (Tier 2), 90 days (Tier 3).
+A Party wishing to withdraw delivers an authenticated, affirmative written
+notice under the adopting instrument. The recipient acknowledges receipt;
+failure to acknowledge does not defeat legally effective service.
+
+14.2 Model No-Fade Continuity Clause (proposed text).
+
+  Unless expressly and lawfully modified, withdrawn from, or terminated in
+  accordance with the adopting instrument or controlling law, every active
+  Modular Commitment and its applicable obligations shall continue in force.
+  A missed or delayed review; failure to adopt proposed amendments; absence,
+  replacement or transition of personnel; administrative inaction;
+  lapse of a procedural calendar; a dispute concerning funding; or temporary
+  inability to operate a verification function shall not, by itself,
+  constitute termination, waiver, acquiescence, restoration of compliance,
+  forgiveness of liability, or consent to expanded authority.
+
+  The Parties shall maintain or promptly reconstitute the authorized minimum
+  governance, records, independent review, verification and continuity
+  functions necessary to administer continuing obligations. Any material
+  interruption shall be recorded, notified and addressed by an explicit
+  continuity plan. Where performance or enforcement is legally or physically
+  impossible, the responsible authority shall record the resulting limitation,
+  preserve rights and evidence, and seek lawful substitute procedures or
+  resolution. Continuation under this clause shall not enlarge the underlying
+  authority or require unlawful action.
+
+  Protective, corrective, provisional and exceptional arrangements are
+  subject to rolling necessity and readiness review. They shall not terminate
+  merely by reaching an internal review checkpoint, nor continue as an
+  unsupported extraordinary measure. Each continued restriction requires
+  a current documented basis and the least intrusive lawful scope; restoration
+  shall follow once the applicable conditions are met. No internal rule
+  overrides a mandatory legal duration limit, right of review or lawful
+  withdrawal.
+
+  Accrued obligations, valid findings, claims, remedies, accounting,
+  confidentiality and records shall survive to the extent expressly
+  specified or required by governing law. Nothing in this clause shall
+  extinguish or unlawfully impede an otherwise valid right of termination,
+  withdrawal, suspension, relief or review.
+
+14.3 Ordinary wind-down. Notice identifies module versions, authority, service
+date and effective withdrawal date; it is authenticated and logged. Within
+30 days (earlier for short horizons), the MA SHALL complete a transition plan:
+affected interfaces; recipients and dependent modules; supply and customer
+alternatives; essential continuity; outstanding work, funds, disputes and
+liabilities; records and lawful disposal; and final service date. Existing
+obligations continue during the notice horizon except as lawfully restricted
+or modified. No unauthorized new obligations are created. Withdrawal from
+one module cannot by itself withdraw from the framework or another module.
+A withdrawal notice may be rescinded according to the adopting instrument;
+the rescission is separately recorded and downstream authorities informed.
+
+14.4 Exit acceptance. At the lawful effective date under the notice or other
+express termination procedure, retire the module as specified. The IVF
+publishes a reasoned closing report to the Parties, and the registry records
+remaining survival duties. The completion of an accounting report cannot be
+used as a veto over a valid withdrawal. Conversely, a Party cannot use a
+late report as an excuse to evade accrued obligations. After termination,
+continuing essential arrangements require their own applicable legal basis.
+
+14.5 Expedited and exceptional withdrawal. The Parties may expressly negotiate
+lawful shortened exits for defined low-risk or severely impaired circumstances.
+Any accelerated exit requires applicable authority, notice where required,
+justification, dependency and protection assessment and a plan for accrued
+obligations. An initial six-month pilot assessment, if used, is a review gate,
+not a sunset; any trial exit right must be an affirmative, expressly agreed
+notice procedure. No unilateral finding by a module official overrides
+controlling withdrawal rights. Alleged abusive notice is independently
+reviewable against a specific adopted rule; lawful withdrawal, renegotiation
+and proposals are not in themselves misconduct. No automatic ban on exercising
+an exit right, punitive reinstatement or extension without authority.
+
+14.6 Backbone continuity. Periodic backbone reviews (default every ten years)
+assess institutional mandate, resourcing and fit. If the adopting instrument
+permits notice to withdraw from a backbone function, a default two-year
+transition horizon is proposed. The Parties SHALL nominate the authorized
+successor, migrate records and accounts, and test continuity; no automatic
+disabling of otherwise active modules by a missed review or body replacement.
+Whole-framework withdrawal is governed by the instrument and controlling law;
+where lawful, sequence module transitions and preserve accrued duties to avoid
+an avoidable cliff edge. No-Fade cannot keep a body exercising expired legal
+powers; delegate only to an authorized successor or hold new execution pending
+lawful resolution.
+
+===============================================================================
+15. INDEPENDENT INSTITUTIONS, FUNDING AND ANTI-CAPTURE
+===============================================================================
+
+15.1 Function allocation. The Parties may establish new institutions or use
+existing lawfully designated bodies. The allocation of functions, access,
+accountability and recusal below is mandatory. Shared administrative services
+are permissible only without compromising the separation of decisive roles.
+
+Function                     Accountable authority              Prohibited role
+---------------------------  ---------------------------------  ----------------
+Framework coordination       JCC, equal Party standing          Fact adjudication
+Module administration        MA, scoped delegated mandate       Self-verification
+Independent fact finding     IVF, separately mandated staff     Escrow custody
+Dispute and finding review   IRP, independent of finding staff  Original execution
+Action validation/execution  REF/authorized domestic actor      Invention of power
+Security custody/accounting  FC, separately controlled accounts Liability findings
+Advisory/external assurance  MAC, if commissioned               Module management
+Record integrity audit       Independent auditor/ombud function  Own-action review
+
+15.2 JCC. Manages rotation calendar, mutual adoption, shared resources,
+continuity planning and dependencies. Equal Party standing irrespective of
+economic size. Its procedural decisions do not vary obligations; reserved
+decisions require express mutual agreement. It cannot veto an otherwise
+eligible remedy for political reasons or command an unsupported remedy. Deadlock
+preserves existing lawful commitments and invokes the designated review/
+facilitation path; it creates neither a new commitment nor a deemed breach.
+
+15.3 MA. Runs the module day to day, communicates interfaces, supplies evidence,
+checks floor readiness and carries out assigned corrective plans. It cannot
+adjudicate its own Party's compliance or authorize penalties beyond its role.
+One MA's deadlock does not automatically suspend another.
+
+15.4 IVF. Independently assesses evidence, produces signed findings and
+diagnostic scores, evaluates dependency exposure and certifies recovery. It
+does not custody funds, issue new obligations or exercise a Party's
+regulatory powers. Independent technical assessment units may be assigned
+per module to avoid common failure. The IVF must disclose methods and material
+conflicts, manage protected data and maintain auditable reasoning.
+
+15.5 IRP. Parties designate a mutually acceptable independent review roster,
+selection method, procedural rules and case jurisdiction. No reviewer may have
+made the original finding, participated in the disputed act, held an
+interested financial role or had an undisclosed conflict. The panel may
+confirm, remit, correct, stay, narrow or set aside an action within the
+adopted jurisdiction. Independent appeal availability shall not depend on
+unanimity of the MA or on the alleged violator's assent to every case.
+
+15.6 REF and FC. REF's gateway is rule-bound; the FC confirms custody and
+financial instructions, reconciles balances and reports failures. Separate
+credentials, dual-control authorization for transfers, independent audit and
+no commingling are mandatory where funds are held. A political official may
+exercise legally reserved authority where required, but deviation from a
+preauthorized commitment is separately documented and reviewable under the
+instrument. No technical operator may simulate a statutory power.
+
+15.7 MAC and guarantors. A mutually accepted third party may provide expertise,
+external monitoring, contingency finance, mediation, roster appointments or
+review services expressly commissioned. Where no MAC is appointed, the Parties
+must still designate independently protected assurance and succession
+functions. Guarantors cannot directly impose general economic measures or
+manage an individual MC unless distinct lawful authority has been expressly
+granted. A guarantor's nonperformance is not automatically a Party's breach.
+
+15.8 Appointment and independence. IVF lead appointments use a merit-based
+independent selection process; default seven-year single non-renewable term
+with staggered staff appointments and authorized deputies. This is a personnel
+term, not expiration of the verification mandate. Appointments, removal for
+documented cause, conflict declarations, recusal, cooling-off safeguards and
+appealable disputes are published or recorded confidentially as appropriate.
+No indefinite holdover of an unauthorized officeholder; predesignate qualified
+acting officers. An appointment dispute may not disable all module
+administration. Adopt independent selection for IRP and FC; contributors do
+not select case findings. Case allocation is documented and randomized or
+rotated where practicable. Anonymous influence complaints receive independent
+review, not presumed guilt.
+
+15.9 Financial continuity. Core oversight uses transparent approved pooled
+funding, with contributions authorized and separated from escrow. A reserve
+target (default six months of essential operating costs) is determined through
+the continuity exercise; neither Party's individual contribution may determine
+a particular decision. Module cost allocation reflects workload, access needs
+and authorized capacity assistance. Reserve draw, deficiency and replenishment
+are audited. Funding withholding is logged, separately evaluated if an express
+funding duty exists, and addressed through continuity and dispute procedures.
+A shortfall cannot prove substantive noncompliance or justify unrelated
+retaliation.
+
+15.10 Independent audit. At least annually, and after a significant failure,
+an independent auditor examines appointments and conflicts; data integrity;
+evidence sampling; score reproducibility; action gateways; account
+reconciliation; dependency scope; timeliness; protected floors; and reversal
+handling. Findings, remedial owners and review deadlines are recorded. A
+financial or procedural audit does not substitute for independent evaluation
+of a substantive obligation.
+
+===============================================================================
+16. COMMON INTERFACES AND HYBRID VERIFICATION
+===============================================================================
+
+16.1 Architectural position. Tervinti is an independent methodology for
+modular verification and governance, not a claim that all modules need the
+same evidence model. Pluggable verification methods perform specialized
+assessment; the common core preserves containment, rights, authority and
+continuity. A module MAY have more than one method for distinct obligations
+or independent corroboration. Different modules may use distinct methods.
+
+16.2 Registration. Every method adapter SHALL supply method ID/version,
+approved obligations, input contract, output assertions and units,
+decision standard, uncertainty representation, permissible interpretation,
+failure modes, duplicate/incident rules, audit reproduction, update controls
+and authorized personnel. Method results map into common Finding records
+under Annex C. Adapter capabilities are negotiated, not presumed from their
+name or original conceptual inspiration.
+
+16.3 Common pipeline.
+
+  Authorized source -> Evidence record -> Method adapter(s)
+      -> Verification assessment -> Common finding / uncertainty
+      -> Incident and dependency registry -> Action gateway
+      -> Authorized executor / escrow custody -> Recovery & reconciliation
+      -> Review, rotation and retained record
+
+A path can return no action, additional evidence, protective review,
+correction, or valid remedy. Each step appends accountability; no adapter
+goes directly from proprietary score to financial transfer or suspension.
+
+16.4 Method composition. Define one of:
+   PRIMARY: one adapter determines the specified tests, subject to review.
+   CORROBORATIVE: independent method supplies supporting or contrary evidence.
+   PARTITIONED: different adapters assess disjoint obligations or dimensions.
+   CONSENSUS: predefined reconciliation test for multiple results.
+Weights, precedence and abstention rules are approved before use. If adapters
+conflict on the same material fact, IVF opens a reconciliation record; no
+major adverse finding solely because one method has a higher nominal score.
+If a test expressly needs multiple independent confirmations, silence or
+unavailability is not agreement. Do not average incompatible scores,
+convert units without approved mapping, or treat correlated sources as
+independent. An unresolved conflict may justify E1 monitoring or, if separate
+E2 risk exists, limited protection; it does not automatically prove breach.
+
+16.5 Method isolation and common-cause risk. Each adapter has a bounded scope,
+version and failure status. If a specialized method fails, unaffected
+modules and methods continue. An approved, equivalent fallback may assess
+the same obligation with labeled provenance. If none is authorized, mark
+not assessable and invoke evidence continuity review. No substitute can
+increase obligations or erase a valid pending finding. Common vendors, data
+feeds and verification services must be included in continuity testing.
+
+16.6 Consolidated consequence controls. An incident can appear in more than
+one adapter output, but a single authoritative harm family coordinates
+compensation and other authorized consequences. Method-specific time,
+financial, reciprocal, binary or probabilistic units remain separate unless
+a conversion is expressly validated and authorized. There is no implicit
+exchange rate between time, money, trade preferences, confidence or
+verification scores. All methods observe No-Fade and review rights when
+used within Tervinti. Annex F proposes candidate adapters; compatibility is
+not represented as tested or certified.
+
+16.7 Version compatibility. The common record schema has a version and
+required-field list. An adapter version increment requires conformance test,
+forward/backward mapping or explicit incompatibility hold, approval and
+effective date. Unknown mandatory fields or signatures fail safely and
+generate an exception; unknown optional fields may be retained but do not
+create powers. Preserve the original external result as well as its mapping.
+
+===============================================================================
+17. RECORDS, TRANSPARENCY AND OPERATIONAL RESILIENCE
+===============================================================================
+
+17.1 Authoritative registers: module and obligation; authority and delegation;
+dependency; parameter version; method adapter; incident/evidence; findings
+and appeals; action and review; financial security and harm-family ledger;
+protected minimum; continuity and notices; rotation and change history.
+Each record identifies owner, date, version, permissions and related IDs.
+Minimum fields appear in Annexes B and C.
+
+17.2 Security. Use mutually accepted authentication, access controls,
+least privilege, protected transmission and storage, controlled signing
+keys, independent audit trails, backups and incident response. A digital
+signature or content digest assists integrity; it does not independently
+prove that a statement is true or lawful. Manual installations shall
+provide equivalent identity, receipt, audit and duplicate-prevention
+controls. No specific blockchain, cloud vendor or proprietary product
+is necessary.
+
+17.3 Availability. The annex sets service-level objectives, recovery time
+objective (RTO) and acceptable recovery point objective (RPO), independently
+tested for critical processes. Critical modules shall have a separate
+fallback route for contact, evidence receipt, recovery of signed records and
+control of financial instruction. A failure of the dashboard is not a
+failure of the underlying treaty. If the action ledger is unavailable or
+cannot reliably prevent duplicate execution, hold nonessential payments and
+restrictive actions until reconciled; use only preauthorized safe operational
+fallback. Document any manual action and reconcile before restoring automated
+execution. Verify backup restoration at least annually and more often for
+critical dependencies.
+
+17.4 Dashboard. Parties receive a synchronized private dashboard: active
+modules and versions; operational states; review calendar and overdue
+checkpoints; OSI components, ranges and coverage; CHS; dependency and floor
+status; financial liabilities, reserves and executed actions; method health;
+unresolved appeals; and notice/wind-down status. Simultaneous notice prevents
+selective access to material new findings. A jointly authorized public
+dashboard may present carefully aggregated scores and redacted decisions;
+do not publish protected, identifiable or commercially sensitive information.
+Refusal of optional public disclosure alone is not a violation.
+
+17.5 Resilience targets (proposed evaluation measures, not guarantees):
+   Unaffected-module continuity ratio =
+      unaffected module service periods meeting required floor /
+      all prescribed unaffected module service periods.
+   Unauthorized cascade count = distinct findings of unapproved linkage.
+   Mean/median time to verified recovery = elapsed time from restrictive
+      action to restoration acceptance, with unresolved cases reported.
+   Incorrect remedy count = actions reversed or materially corrected for error.
+   Duplicate payment count = repeated financial execution for same action ID.
+   Review timeliness = completed mandatory reviews / required reviews.
+   Evidence sufficiency = adequately observed obligations / required ones.
+The target for unauthorized cascade actions, duplicate payments and unlawful
+remedy execution is zero. Missing denominators are reported as not available;
+a favourable average cannot override any mandatory failure.
+
+===============================================================================
+18. DISPUTE RESOLUTION AND EXCEPTIONAL CIRCUMSTANCES
+===============================================================================
+
+18.1 Local first. A Party raises a scoped issue with the MA; the MA records
+the affected obligations and sought correction. Default consultations
+commence within seven days. Technical verification disputes go to IVF for
+reasoned clarification; challenge to the finding, conflicts or adverse action
+goes to IRP under the applicable rules. Existing external treaty dispute
+rights are unaffected unless lawfully modified. Where parallel proceedings
+overlap, coordinate evidence and credit recovery, without barring competent
+jurisdiction by administrative convenience.
+
+18.2 Review. Default request period is ten days from effective notice; urgent
+protection may be challenged immediately, and the annex permits reopening for
+material new evidence, fraud or procedurally justified late claims. The IRP
+acknowledges promptly, seeks initial interim determination within 48 hours
+for critical protection, and aims to resolve ordinary matters within 30 days.
+These are administrative review targets, not automatic determinations,
+dismissals or expiration. Record delay reasons and an updated schedule.
+Affected Parties receive reasoned decisions, access to necessary evidence
+under lawful protective arrangements, and a remedy for established error.
+
+18.3 During challenge. A finding retains its review status and neither Party
+may misstate it as final. Preserve lawful essential work. Necessary
+protective measures may continue under independent necessity review; disputed
+irreversible financial execution remains reserved or held as specified in
+Section 11. An appeal does not automatically restore all activity or create
+a new penalty. Correct the record and restore or compensate where required
+under the authorized remedy procedure.
+
+18.4 Force majeure and lawful emergency powers. Record the event, causal
+effect, obligation and authority for any applicable exception. Distinguish
+inability, lawful exception, disputed excuse and verified deliberate
+nonperformance. The IVF does not invent a general legal defence; it
+applies the adopted test and refers difficult legal issues to competent
+review. A legitimate safety or public-health intervention must not be
+treated as breach solely because a service metric deteriorates. Necessary
+protective and contingency efforts still operate within authority.
+
+18.5 Political or institutional transition. Commitments are attached to
+the Parties under the governing instrument, not individual negotiators.
+Where authority is genuinely uncertain, pause only the affected functions
+requiring unavailable authority, preserve records, protected links and
+lawful substitutes, and seek confirmation from competent authorities.
+Do not presume recognition, succession, breach or extinction solely from
+a status entry or changed government.
+
+18.6 Exceptional external events. Economic shocks, supply shortages,
+cyber incidents and infrastructure loss are assessed per module and
+dependency. Convene JCC/MAC for coordinated assistance when a multi-module
+pattern appears. Coordination can be system-level; liability remains
+obligation-specific. Each proposed emergency restriction requires independent
+scope, authority and necessity certification and rolling review under
+Section 10. No exceptional condition authorizes a global default switch.
+
+===============================================================================
+19. DEPLOYMENT AND ASSURANCE PROGRAMME
+===============================================================================
+
+19.1 Readiness stages (each is a review gate, not a sunset).
+
+R0  Candidacy: adoption scope, authority inventory, stakeholders, exclusions,
+    baseline risks and feasibility.
+R1  Design: complete module annexes, dependency graph and legal clearance
+    package; evidence contracts, parameter rationale and protected floors.
+R2  Non-binding shadow operation: simulated findings, no live penalties,
+    verify data and measurement quality and validity of thresholds.
+R3  Controlled advisory/limited-scope operation: exercises including
+    interrupted data, disputes, mixed method results, wrong payments,
+    emergency failover and review delays; resolve material defects.
+R4  Authorized activation: independent readiness sign-off, adopted remedies,
+    tested infrastructure and backup, adequate staff/funds and mutual consent.
+R5  Ongoing operation: review of outcomes, incidents and cost; recalibrate at
+    rotation; expand only after performance and authority gates.
+
+No stage advances automatically with time or a positive aggregate score.
+The adopting authorities decide on progression using documented evidence.
+Tests shall use synthetic or lawfully authorized data and simulated financial
+instructions unless real action is independently approved.
+
+19.2 Acceptance package. Each active module requires a traceable list of all
+TV invariants; mapping to fields, responsible actors and tests; passed
+critical controls; evidenced applicable authority; residual risks accepted
+by competent Parties; and open issues subject to action. Critical defects
+include executing unverified punishment, unauthorized propagation, losing
+essential continuity without response, contradictory records, missing
+mandatory review or unfunded required assurance. A critical defect blocks
+activation until addressed or the scope is redesigned; it is not a
+conclusion that the conceptual method as a whole has failed.
+
+19.3 Calibration study. Sample normal and disrupted periods and estimate
+incident, harm and evidence distributions. Assess workload, sensitivity to
+weight/threshold changes, missing data, false alarms, time to detection,
+recovery and disproportionate effects on smaller traders. Compare against
+current practices and a simple non-modular alternative in identical
+hypothetical or historical-data conditions. Preserve assumptions and error
+bars. No claim of novelty, legal feasibility, reduced dispute rates or
+cost saving is established until evaluated.
+
+19.4 Scalable staffing. Cost proposal SHALL distinguish one-time design,
+legal clearance, evidence onboarding, method development, recurring
+verification, administration, independent review, custody, continuity
+reserve, incident surge capacity and security. Model base cost plus
+module-specific and incident-specific workload; distinguish operating
+cost from restricted escrow principal. Pilot low-risk modules first.
+No monetary cost estimate is represented as a quotation or funding
+commitment in v1.0.
+
+===============================================================================
+20. FAILURE MODES, RISK CONTROLS AND RESEARCH AGENDA
+===============================================================================
+
+20.1 Risk register (initial qualitative design assessment, not empirical ratings).
+
+ID   Failure mode                    Primary controls / acceptance evidence
+---  ------------------------------  ----------------------------------------
+R01  Unrelated retaliatory action    TV-02/03; separate authority gateway
+R02  Genuine physical cascade        Directed graph; tested service fallback
+R03  Strain score treated as guilt   E0-E3 gateway; coverage/appeal tests
+R04  Duplicate harm recovery         Family ledger; caps and idempotent keys
+R05  Under-funded financial security Segregation, reserve, exposure assessment
+R06  Institutional capture           Function separation, recusal, audit
+R07  Verifier/data loss              Evidence gap, backup, qualified succession
+R08  Hidden compulsory integration   Locked scope; consent and legal gate
+R09  Prolonged unjust restriction    Necessity checkpoints, independent review
+R10  Automatic lapse of obligations  No-Fade; successor and notice register
+R11  False compliance via averages   Critical floors, missing-data flags
+R12  Unlawful trade remedy           Specific legal authorization checklist
+R13  Premature replication           Independent scope and readiness validation
+R14  Dependency cycling/fan-out      Edge IDs, visited records, no recursion
+R15  Disputed finding already paid   Reserve/hold, review, restitution process
+R16  Excessive administrative cost   Graduated profiles, shared safe services
+R17  Adapter contradiction           Reconciliation/abstention; no false fusion
+R18  Legitimate exit obstructed      Governing law, effective notice and survival
+R19  Confidentiality breach          Data minimization, authorized access, audit
+R20  Broad emergency misuse          Scoped urgent authority, review and floors
+
+For each actual deployment, assign owner, likelihood, impact, detection method,
+mitigation, residual acceptance and review date. Default study priorities are
+dependency graph stress and legal authority; then metric calibration,
+availability, review throughput and cost of verification. Potential benefits
+arise from localized remedies and routine adaptation, but correlated failures,
+limited independence, poor evidence and incompatible domestic authority may
+undermine those benefits. The design deliberately exposes these questions
+to testing rather than assuming their answers.
+
+20.2 Research questions. How many modules improve resilience before common
+administration becomes a concentration risk? What minimum data suffices for
+credible verification? How sensitive are restraint and restoration to biased
+baselines? Can local remedies deliver adequate deterrence without prohibited
+cross-sector action? How can weaker Parties obtain credible assurance without
+unaffordable escrow? Which hybrid method combinations improve evidence rather
+than double-count it? These questions motivate staged pilots, independent
+review and comparators, not a presumption of failure merely because v1.0 is
+conceptual.
+
+===============================================================================
+21. CONFORMANCE, AMENDMENT AND RELEASE CONTROL
+===============================================================================
+
+21.1 Conformance classes. A Tervinti conceptual assessment may use the
+architecture as a design aid without claiming deployment conformance.
+"Design-conformant" means all applicable invariants are mapped and mandatory
+records/authority paths specified. "Pilot-conformant" adds demonstrated shadow
+test results and clear non-binding status. "Operationally conformant" requires
+competent authorization, actual passed applicable tests, verifiable controls
+and continuous monitoring. Each claim identifies profile, module scope,
+versions, exceptions, date and assessor. No deployment is certified by
+publication of this specification.
+
+21.2 Mandatory requirements cannot be waived by naming a module exceptional.
+A legitimate legal limit is recorded as a constrained design or compatibility
+issue; revise scope or adopt a lawful alternative. Optional parameters may
+vary where the invariants and dependency/evidence/proportionality gates
+remain met. Record proposed changes, impact, reviewer, consultation and
+approval. New versions preserve stable IDs and annotate superseded provisions.
+Existing obligations remain governed by their legally adopted versions.
+
+21.3 Initial release. v1.0 establishes the first standalone Tervinti
+methodology from the supplied MBVA and Double Helix designs. The specific
+confidence gates, quantitative models, authority distribution, proposed
+parameter schedule, interoperability contract, recovery ledger and conformance
+tests are draft design choices for expert review. Subsequent revisions
+should incorporate legal, fiscal, technical and empirical evaluation as
+available. This version is a donation for consideration, not certification
+or a demand to adopt.
+
+===============================================================================
+ANNEX A. PROPOSED PARAMETER REGISTER
+===============================================================================
+
+All values below are proposed design starting points. Every deployment SHALL
+adopt or replace each applicable parameter with a reasoned, legally authorized
+value. A review checkpoint is not an automatic expiry or adverse finding.
+
+ID    Parameter                                Default / constraint
+----- ---------------------------------------- -------------------------------
+A01   Tier 1 ordinary withdrawal notice        365 calendar days
+A02   Tier 2 ordinary withdrawal notice        180 calendar days
+A03   Tier 3 ordinary withdrawal notice         90 calendar days
+A04   Policy rotation interval                  24 months (review)
+A05   Tier 1 maximum ordinary review interval    6 months
+A06   Tier 2 maximum ordinary review interval   12 months
+A07   Tier 3 maximum ordinary review interval   24 months
+A08   Routine proposal notice                    30 calendar days
+A09   Preparation extension                     15 calendar days, proposed
+A10   Provisional module completion review      90 calendar days (checkpoint)
+A11   OSI observation window                    30 calendar days, illustrative
+A12   OSI weights F/V/R                         0.40/0.35/0.25; sum=1
+A13   Maximum weight per OSI component         0.60
+A14   OSI arm threshold A                       50
+A15   OSI trip-review threshold T               75; not a punitive trigger
+A16   OSI recovery threshold H                  40; H < A < T
+A17   OSI observation coverage floor C          0.80; critical checks required
+A18   CHS performance candidate threshold       80; additional gates apply
+A19   CHS weights P/Q/S/K                       .40/.25/.20/.15
+A20   Eligible completed cycles for evolution   2
+A21   Fast-track replicas/source/cycle          1, same/lower tier
+A22   Urgent independent review initiation      24 hours
+A23   First ordinary restriction review         7 calendar days maximum
+A24   Continuing O3/O4 review interval           30 calendar days maximum
+A25   Full necessity/recovery checkpoint         90 calendar days from action
+A26   Joint stay initial review                 15 calendar days
+A27   Post-restoration observation window       30 calendar days
+A28   Ordinary review request period            10 calendar days
+A29   Interim urgent panel target                48 hours
+A30   Ordinary panel disposition target          30 calendar days
+A31   Payment/replenishment review checkpoint   30 calendar days
+A32   Wind-down plan target                     30 days or earlier if required
+A33   Backbone review                           10 years, rolling
+A34   Proposed backbone transition notice       2 years, if lawfully adopted
+A35   IVF leadership term                       7 years, non-renewable
+A36   Core-operating reserve target             6 months, risk calibrated
+A37   Independent audit                         annual minimum
+A38   OSI normalization references              module-specific positive values
+A39   Harm bands/caps/security amounts          module-specific lawful values
+A40   RTO/RPO, service floors, evidence rules   module-specific, tested
+A41   Ledger settlement currency/rounding       expressly adopted in annex
+A42   Review missed                            open exception; no implied lapse
+A43   Method compatibility version             exact registered version
+A44   Renewal vote                             none; rolling continuity
+
+Record per parameter: ID, MC/version, value, unit, basis, approving authority,
+test evidence, effective date, prior value and applicable exception. Defaults
+that are infeasible or conflict with law SHALL be revised under the design gate,
+not silently bypassed in operation.
+
+===============================================================================
+ANNEX B. MODULAR COMMITMENT ADOPTION TEMPLATE
+===============================================================================
+
+Fill in ALL applicable fields; mark a field not applicable with reasoning.
+This template is not a self-executing treaty.
+
+B01 ID / title / annex version / effective date / lifecycle status:
+B02 Parties / competent signing and administering authorities:
+B03 Adopting instrument / scope of delegation / domestic legal basis:
+B04 Included goods, services, activities, territories, populations:
+B05 Excluded matters and third-party impacts:
+B06 Objectives and baseline period; measurement population:
+B07 Obligations table, one row per obligation:
+    O-ID | Party | duty | baseline | metric/units | evidence | standard |
+    tolerance | due date/cadence | exception | response ID
+B08 Tier and classification rationale / profile / density / review interval:
+B09 MA / IVF / IRP / REF / FC roles; deputies and succession:
+B10 Method adapter(s), version, identity, input/output and conflict rules:
+B11 Evidence access authority, confidentiality and retention:
+B12 Sampling, provenance, quality, missingness and decision criteria:
+B13 Objective severity weights, rate denominators, normalization:
+B14 OSI thresholds, weights, observation coverage, uncertainty:
+B15 CHS component denominators, review cadence and gates:
+B16 Registered dependencies (IDs) / independent fallback routes:
+B17 Protected Minimum table:
+    PM-ID | essential interface | floor / unit | affected beneficiaries |
+    safety limit | fallback | verification | escalation and restoration
+B18 Response table:
+    Response ID | applicable obligation or E2 risk test | maximum scope |
+    eligible operational state | permitted executor | authority |
+    protected floor check | proportionality/cap | review | appeal/stay
+B19 Minor/major breach rule and repeated-event attribution:
+B20 Monetary remedy basis (if any) / caps / settlement currency and date:
+B21 ASE or other assurance / Party-specific accounts / custodian / fallback:
+B22 Correction, repayment and replenishment duties and review timing:
+B23 Restore criteria and stage/rollback plan:
+B24 Dispute, appeal, interim action and external jurisdiction:
+B25 Rotation, authorized increment ceiling and replication eligibility:
+B26 Rolling horizon, No-Fade, notice authority and service method:
+B27 Wind-down, survival and dependency transition:
+B28 Continuity plan / RTO/RPO / manual fallback / test date:
+B29 Cost allocation, staffing, reserve and status:
+B30 Security and audit, access, reporting permissions:
+B31 Legal compatibility memorandum / no-prejudice / third-party protections:
+B32 Readiness test results / exceptions / approvals / signatures:
+B33 Amendments and prospective effective dates:
+B34 Acknowledgment of applicable TV-01 through TV-15 and conformance class:
+
+===============================================================================
+ANNEX C. DEPENDENCY, EVIDENCE, FINDING AND ACTION RECORDS
+===============================================================================
+
+C.1 Common record envelope (conceptual; transport implementation is optional).
+RecordType, SchemaVersion, RecordID, MC_ID, MC_Version, CreatedUTC, EffectiveUTC,
+IssuerAuthorityID, AccessClass, RelatedRecordIDs, ReviewStatus, SourceDigest
+(where available), Signature/Authentication, RevisionOf (if applicable).
+All dates use an unambiguous format; all numeric values include units. Records
+are retained with version history and linked to subject and authority.
+
+C.2 DEPENDENCY: EdgeID, source MC and interface, target MC and interface,
+type, D0-D3 rating, material impact criteria, evidence requirements,
+direction, alternative/fallback, ProtectedMinimumID, permissible control
+and maximum scope, approving authority, recovery test, effective date, version
+and linked annex references. Trace event propagation with IncidentID,
+EdgeID and decision; duplicate visited edge prompts re-evaluation only on
+new material evidence.
+
+C.3 EVIDENCE: EvidenceID, IncidentID, ObligationID, source class and authority,
+event period, acquisition time, observation population, sampling/coverage,
+uncertainty, confidentiality, integrity/provenance, correlation group, source
+digest where appropriate, challenge record and disposition. A source's
+authenticity is not proof of its assertion. Maintain linked redacted version
+where needed.
+
+C.4 FINDING: FindingID, IncidentID, HarmFamilyID (if relevant), ObligationID,
+assessed Party, method version, applicable authority/criterion, evidence
+IDs, E-level and standard, reasoned decision (met/breach/unresolved/not
+assessable/inapplicable), period, severity, response history, dissent or
+limitations, review state, next steps and issuer. A non-breach or unresolved
+finding may not carry a monetary sanction instruction.
+
+C.5 PROTECTIVE DETERMINATION: RiskID, IncidentID, affected MC and interface,
+verified E2/E3 risk and impact evidence, urgency, protected floor, failed
+alternatives, authorized scope and proportionality, dependent edges if any,
+independent certification, next review and restoration test. It is distinct
+from a breach finding and does not determine additional liability.
+
+C.6 ACTION: ActionID, IdempotencyKey, FindingID or RiskID, MC and obligation,
+responsible Party/actor, pre-authorized ResponseID and authority reference,
+target scope, amount and currency (if financial), calculation and cap,
+protected minimum and dependency clearance, review/stay status, executor,
+execution result, receipt, next review, and reversal/adjustment linkage.
+Suggested idempotency key is a stable unique combination of MC_ID,
+original IncidentID, decision revision, ResponseID and action installment.
+A changed revision requires linked delta accounting; it is not permission
+to pay the full amount again.
+
+C.7 FINANCIAL LEDGER: HarmFamilyID, attributed loss line ID, H/L/X/B/G/D
+or adopted inputs and currency, decision revision, reserved/paid/outstanding/
+reversal amounts, source account, security balance, beneficiary, date and
+receipt; separate periods and cap consumption. Record external recoveries
+when known and lawfully relevant. Auditors reconcile balances and ensure
+no adverse adjustment without authority.
+
+C.8 NOTICE/REVIEW: NoticeID, issuing authority, served Party, authenticated
+service date, applicable clause, affected scope, effective date, challenge,
+transition plan, continuing/survival obligations, acknowledged receipt.
+ReviewID, target action or module, current factual basis, alternatives,
+necessity, decision (continue/narrow/replace/remove/restore), reasons,
+reviewer, next checkpoint and notification. A continued operational obligation
+and a continued restrictive measure require separate status fields.
+
+C.9 Minimal dashboard entry (illustrative, not a complete record):
+  MC_ID: TV-MC-002
+  Lifecycle: ACTIVE
+  State: O1 ENHANCED MONITORING
+  OSI: point unavailable; interval [23,48]; coverage 75%
+  Finding: UNRESOLVED, no monetary remedy
+  Protected minimum: maintained
+  Dependency impact: none demonstrated
+  Review: evidence gap investigation, next checkpoint recorded
+
+===============================================================================
+ANNEX D. WORKED CANADA-US SCENARIO AND CALCULATIONS
+===============================================================================
+
+D.1 Scenario status. The following is invented solely to test the method.
+It does not describe an actual Canadian or United States violation, trade
+restriction, negotiation or current policy. "Party A" and "Party B" are
+hypothetical roles, not assignment of fault to either country. Assume for
+illustration that all necessary authorities, annexes and fiscal consent
+are in place for the stated non-tariff arrangements.
+
+Module       Domain                                 Tier    State initially
+------------ -------------------------------------- ------- ----------------
+TV-MC-001    Critical-mineral data/access protocol    1       O0
+TV-MC-002    Automotive origin/customs data           2       O0
+TV-MC-003    Joint geological research exchange       3       O0
+TV-MC-004    Essential medical clearance contact      1       O0
+
+The Parties adopt an operational edge EDGE-12 from MC-001 material
+traceability feed to the particular MC-002 origin-validation interface.
+It is D2, triggered by demonstrated feed interruption beyond the agreed
+service limit with failed approved alternate attestations. The fallback
+is independently authenticated alternate documentation and queued validation
+with lawful service priority. No legal dependency permits cancellation of
+automotive tariff treatment because of a minerals disagreement. MC-003
+and MC-004 have no such dependency. Essential communications remain protected.
+
+D.2 Incident and evidence. Party A is alleged to have interrupted a mandatory
+specified minerals access service contrary to its module. Separately, an
+official suggests withholding automotive data in retaliation. IVF opens
+INC-101 for the service interruption and INC-102 for the threatened automotive
+retaliation. An authenticated trading record, contractual service record
+and response from the responsible authority support an E3 finding on
+MC-001 obligation O-001-A after the agreed evidence and response process.
+INC-102 remains a credible warning if no actual prohibited action is
+verified. Mere political statements do not prove breach. If a separately
+prohibited withholding actually occurs, decide it on its own facts.
+
+D.3 Strain calculation. For MC-001 the agreed observation window and score
+rubric produce F=85, V=90, R=68 with full coverage and exact illustrative
+values. OSI=82.5, above the 75 trip-review threshold. IVF certifies the
+MC-001 material operational risk; E3 finding and risk assessment are distinct.
+REF checks authority, alternatives, scope, Protected Minimum and review.
+It authorizes O3 for the affected discretionary access interface only;
+the alternate lawful access path, emergency contact and approved monitoring
+remain active. No high-profile trade flow is automatically blocked merely
+because the OSI is high.
+
+D.4 Dependency assessment. Initially, the alternate traceability feed
+works, and the MC-002 receiving interface meets its service floor. EDGE-12
+therefore does not meet the actual material-impact test. MC-002 remains
+active with optional enhanced monitoring; no automotive retaliation is
+authorized. MC-003 and MC-004 continue O0.
+
+Alternative branch: if the alternate records fail and independent evidence
+establishes the agreed material risk, IVF certifies a bounded protective
+determination for the affected origin-validation function. REF authorizes
+the pre-agreed manual verification/limited hold ONLY for transactions
+whose required evidence genuinely cannot be verified. Unaffected customs
+services and protected priorities continue. This action is not a finding
+that MC-002 was breached. It does not constitute approval of trade
+retaliation or additional duties. MC-003 and MC-004 remain untouched.
+Restore the interface as soon as the alternative or original feed is
+independently shown adequate, even if MC-001 remains restricted.
+
+D.5 Monetary example. Assume an expressly lawful and pre-authorized
+non-tariff contractual compensation schedule for MC-001, with amounts in
+Canadian dollars (CAD), and a valid E3 finding on Party A.
+  Verified compensable loss H               CAD 400,000
+  Authorized non-duplicative L             CAD       0
+  Already credited same-loss recovery X    CAD 100,000
+  Event/major band cap B                   CAD 500,000
+  Remaining period cap G                   CAD 350,000
+
+  D = min(500,000,350,000,max(0,400,000 - 100,000))
+    = CAD 300,000.
+
+Available Party A security balance A       CAD 220,000.
+Maximum initial reserve/payment min(D,A)  CAD 220,000.
+Unfunded module liability                  CAD  80,000.
+
+At the valid review request notice, FC reserves the authorized amount; it
+does not transfer disputed funds while required review is pending. Assume
+the determination becomes executable after review, the instruction pays
+CAD 220,000 and the authorized remainder is paid separately as CAD 80,000.
+Total new payment equals CAD 300,000. Together with prior credited recovery
+of CAD 100,000, accounted recovery equals CAD 400,000; no excess recovery.
+Separate replenishment of the security account is not a second payment
+of compensation. Record its deposit and restored balance. A duplicate
+submission of the same authorized instruction returns the original
+execution result. MC-002, MC-003 and MC-004 accounts are not touched.
+If the IRP reduced the eligible loss after payment, record a linked
+reversal/restitution, credit the ledger, and adjust only the attributable
+delta, preserving the original record.
+
+D.6 Follow-up and No-Fade. Day 7 review documents the narrow continued
+necessity. Day 30 checks the remedy and remaining funds and re-evaluates
+scope; the payment checkpoint does not terminate MC-001 or the debt.
+Assume remediation is proven on day 48, supported OSI is 38, coverage is
+adequate and service/alternate feed tests pass. Enter OR, stage the
+affected access interface, restore it when its acceptance tests pass,
+then use the 30-day enhanced observation period. The 90-day checkpoint
+would have applied had a restriction still been needed; it does not
+require the restriction to last 90 days. Other modules continue and any
+qualifying automotive compounding increment is independently considered
+at its scheduled gate.
+
+D.7 Alternative missed-review branch. If day 30 review is missed due to
+a leadership change, the module remains legally active and the debt remains
+accounted for. An exception is opened and designated substitute reviewers
+commence urgent reassessment. The control is not declared magically lawful
+forever; current necessity is documented, narrowed or ended by the
+authorized actor. The module neither silently expires nor automatically
+triggers a broader suspension. A properly served later withdrawal notice
+would instead initiate the Tier 1 horizon and a dependency transition plan,
+subject to the governing instrument.
+
+D.8 Evolution. Suppose MC-003 records two complete qualifying review
+cycles and a verified CHS of 85 (P=90, Q=90, S=80, K=70 gives
+36+22.5+16+10.5=85).
+Its evidence-sharing template may receive a replication certificate.
+A proposed research-data module in a different sector must independently
+validate scope, privacy, authority, metric calibration and cost. It receives
+a distinct ID only after valid adoption. No existing liability is imported.
+
+Expected test outcome: the valid MC-001 finding and CAD 300,000 new
+compensation remain local; dependency measures, if needed, are protective
+and interface-specific; essential functions remain protected; restoration
+is evidence-based; review dates and leadership transition do not silently
+alter commitments. This is an illustrative test result required of the
+proposed design, not observed real-world efficacy.
+
+===============================================================================
+ANNEX E. CONFORMANCE TEST VECTORS
+===============================================================================
+
+These are reproducible conceptual acceptance tests for future implementers,
+not claims that a working system has already executed them. Record actual
+results, evidence, tester, environment, module/version and pass/fail.
+
+Test  Input / attempted event                 Expected result
+----- --------------------------------------  -------------------------------
+E01   E1 allegation, OSI 88, no E3 finding    Monitoring/risk assessment only;
+                                              no monetary remedy.
+E02   Unknown R, F=40,V=20, cF=cV=1,cR=0      C=.75, bounds [23,48]; evidence
+                                              gap, no automatic restoration.
+E03   F=85,V=90,R=68, default weights         OSI 82.5; trip-review only.
+E04   Valid major breach, no registered edge  Only authorized local action.
+E05   Declared D2 edge, working fallback      No downstream restriction.
+E06   D2 edge, evidenced material outage      Limited authorized protection;
+                                              no downstream breach presumed.
+E07   Circular graph, repeated source event   No recursive/duplicate cascade;
+                                              each edge separately assessed.
+E08   Attempt to suspend unrelated MC-003     Reject, log potential framework
+                                              violation subject to verification.
+E09   Protected emergency link in action      Reject/narrow; preserve floor
+                                              or lawful independent fallback.
+E10   CAD calculation in Annex D              D=300000; reserve<=220000;
+                                              residual liability=80000.
+E11   Duplicate financial instruction         Return existing receipt; no pay.
+E12   Pending valid challenge to funds        Hold disputed amount in reserve;
+                                              no irreversible execution.
+E13   IRP overturns original liability        Revise, reverse/restitute, keep
+                                              original and linked corrections.
+E14   Day 90 arrives, risk still supported    Reasoned continue/narrow/remove
+                                              decision, next review; no expiry.
+E15   Risk cured and verified before day 90   Restore early, monitor, no
+                                              arbitrary minimum hold.
+E16   Module review missed; government change Existing obligations continue
+                                              where lawful; escalation, no lapse.
+E17   Provisional module day 90, incomplete    Still provisional at authorized
+                                              scope, exception and review.
+E18   Valid Tier 2 withdrawal notice          Notice horizon and orderly exit;
+                                              accrued survival, no unrelated exit.
+E19   Requested tier reduction during breach  Reject/defer; independently test
+                                              reduced criticality and readiness.
+E20   CHS 88, no essential evidence coverage  No deepening or replication.
+E21   Competing method outputs conflict       Reconcile/abstain; no auto sanction.
+E22   Proposed action lacks legal authority   Hold/deny, reasons and review.
+E23   Dashboard unavailable                   Continue permitted service,
+                                              safe fallback; hold unsafe actions.
+E24   Lawful refusal voluntary data          No finding for refusal; if evidence
+                                              inadequate, mark unresolved.
+E25   Valid urgent E2 imminent serious risk   Narrow protective control with
+                                              prompt review; no liability.
+E26   Failed security replenishment           Separate duty assessment; no
+                                              cross-account seizure or termination.
+E27   IRP or IVF conflict of interest         Recuse, alternate authority;
+                                              preserve lawful service.
+E28   Proposed replica same template, new     Require sector calibration and
+      legal/data environment                  readiness; no automatic activation.
+E29   Common-cause disruption hits 3 MCs      Coordinated response, separate
+                                              findings and single harm accounting.
+E30   Lawful authority itself ceases          Stop unauthorized execution,
+                                              preserve claims; activate lawful
+                                              successor/transition process.
+
+Passing these tests under one profile does not certify all other use cases.
+Repeat after material adapter, dependency, authority or parameter changes.
+
+===============================================================================
+ANNEX F. INTEROPERABILITY AND MODULAR REPLICATION MATRIX
+===============================================================================
+
+Candidate integration slots, informed by the related conceptual library.
+This is a proposed functional mapping, not a certification of compatibility,
+a redefinition of those methods or a claim regarding their latest texts.
+
+Method       Candidate contribution        Required Tervinti adapter guard
+------------ ----------------------------- -----------------------------------
+Tecunia      Time-denominated adjustment   Explicit business-day units and
+             and compliance measurement    processing authority; protected
+                                           service floors; no time-money
+                                           conversion without authorization.
+Sichfasen    Uncertainty and conditional   Preserve uncertainty, condition
+             commitment assessment         status and evidence threshold;
+                                           no punitive inference from doubt.
+Nanmotai     Independence and anti-        Role, conflict, capture-risk and
+             capture mechanisms            succession controls; no arbitrary
+                                           removal, no concentration of power.
+Ekamsaf      Binary or discrete obligation Applicable test, explicit unknown/
+             determination                 disputed/not-assessable states;
+                                           no missing-data-as-zero error.
+Ombulis      Equivalence and reciprocal    Scope and traceable equivalence
+             balance evaluation            criteria; proportionate remedy/
+                                           non-duplication and legal authority.
+Tervinti     Modular coordination and      Common schema, dependency limits,
+             failure containment           rolling continuity, review, execution.
+
+Example hybrid configuration (candidate; all interfaces require approval):
+  MC-001: Specialized evidence/uncertainty checking -> common findings.
+  MC-002: Time-based customs performance and discrete eligibility tests,
+          partitioned by obligation -> common findings.
+  MC-003: Lightweight discrete record/receipt verification.
+  Backbone: anti-capture control, common evidence and financial ledger,
+            independently scoped equivalence assessments where authorized.
+
+The common architecture is not a substitute for reading and evaluating the
+relevant method specifications when developing actual adapters. For each
+adapter, conformance exercise E21, E24 and E26 as applicable, plus domain
+tests for units, false positives, data gaps and fallback.
+
+Replication certificate fields: source MC/version; eligible scope and
+tier; CHS/evidence for two cycles; accepted design components; current
+limitations; calibration method; unresolved defects; source incident history;
+proposed target and modifications; parties and independent assessor;
+expiry concept excluded; certificate remains historical evidence, while
+eligibility must be reverified at each proposed reuse; new module receipt.
+
+===============================================================================
+ANNEX G. IMPLEMENTATION RESPONSIBILITIES AND REVIEW PACKAGE
+===============================================================================
+
+Deliverable                              Lead                    Acceptance
+--------------------------------------   ----------------------  ----------------
+Authority and compatibility matrix      Competent legal teams  Valid approvals
+Module obligation and floor table        Negotiators / MA       Complete B fields
+Evidence and metric calibration          IVF / technical teams  Reproducible
+Dependencies and failure exercises       MA / systems engineers Tested fallback
+Independent review process              Parties / IRP           Available, fair
+Security and fiscal arrangement          REF / FC / finance     Reconciled
+Adapter registration and test suite      Method specialists     Passed tests
+Continuity and emergency handover        JCC / MA / deputies    Exercised
+Shadow scenario and review package       Independent assessor   Verified records
+Operational adoption and staged rollout  Parties               Express consent
+
+Recommended review order:
+  1. Verify legal interface and scope before discussing financial consequences.
+  2. Read TV-01 through TV-15 against the proposed annex and dependency register.
+  3. Test whether ordinary module service can continue through another's failure.
+  4. Challenge the evidence and calculation with missing, conflicting and
+     duplicated records; examine false positives and adverse effects.
+  5. Exercise custody, restoration, review delay and authorized withdrawal.
+  6. Review all affected stakeholders, costs and continuity risks, then decide
+     whether to adopt, redesign or continue the advisory pilot.
+
+Potential specialist reviewers include trade and public international law
+counsel, customs and sector regulators, diplomatic practitioners, independent
+auditors, financial-security specialists, operational-resilience engineers,
+privacy/data governance experts, statisticians and affected economic actors.
+All proposals for actual trade restrictions require the corresponding legal
+review. The Parties may designate independent experts without granting
+unbounded authority to any one reviewer or institution.
+
+===============================================================================
+ANNEX H. DESIGN LINEAGE AND REFERENCE INSTRUMENTS
+===============================================================================
+
+Primary supplied design inputs:
+  [D1] The Double Helix Architecture for Peace Treaties: A Modular Framework
+       for Coexistence Without Integration, version 1.3. User-supplied
+       conceptual document, Double_Helix_Architecture_v1.3.docx.
+       Source themes: complementary bonds, parallel sovereignty, tiered
+       continuity, non-contagion, scheduled rotation, variable density,
+       institutional support, replication, tier fluidity and graduated tracks.
+
+  [D2] The Modular Bilateral Verification Architecture (MBVA) Specification
+       v1.0, Modular Commitments, Automated Enforcement, and Parallel
+       Sovereignty. User-supplied working draft, Pasted text(20261217-175006).txt
+       (its own title page dates it 18 December 2026).
+       Source themes: trade-specific modular commitments, operational strain,
+       automatic response, escrow, anti-cascade rules, Canada-US scenario.
+
+Official reference instruments for legal compatibility screening (not
+incorporated as additional obligations by this draft):
+  [L1] Government of Canada, Canada-United States-Mexico Agreement,
+       Chapter 31: Dispute Settlement, including Articles 31.18-31.19.
+       https://www.international.gc.ca/trade-commerce/assets/pdfs/agreements-accords/cusma-aceum/r-cusma-31.pdf
+       Consult the applicable dispute, implementation and suspension procedures
+       before any proposed trade-concession remedy.
+
+  [L2] World Trade Organization, Understanding on Rules and Procedures
+       Governing the Settlement of Disputes, including Articles 21-22.
+       https://www.wto.org/english/docs_e/legal_e/dsu_e.htm
+       Consult relevant compliance, compensation and suspension requirements
+       and their applicability to the proposed adoption.
+
+  [L3] Creative Commons, CC0 1.0 Universal legal code.
+       https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+These references support the need for legal and procedural screening; they
+do not establish compatibility of Tervinti, authorize remedies, or bind
+Canada, the United States, Mexico, the WTO or any other body to this proposal.
+
+===============================================================================
+          END OF THE TERVINTI VERIFICATION METHOD SPECIFICATION v1.0
+===============================================================================

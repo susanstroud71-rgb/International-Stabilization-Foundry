@@ -1,0 +1,1327 @@
+THE TECUNIA VERIFICATION METHOD SPECIFICATION v1.0
+Time-as-Currency Verification, Corrective Performance and Continuous Trade Facilitation
+
+Publication date: 17 December 2026
+Version: 1.0 | Initial design baseline
+Document type: Standalone institutional and operational specification
+Reference deployment: Interim trade arrangement between Canada and the United States
+Adaptability: Bilateral and plurilateral arrangements, subject to negotiated accession schedules
+Status: Conceptual specification for consideration, negotiation, independent review and controlled pilot testing; not an executed agreement, legal determination, or operational authorization.
+Rights dedication: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication, to the extent applicable to the original material in this document. Supplied for consideration and without restriction on its reuse, adaptation or further development. https://creativecommons.org/publicdomain/zero/1.0/
+
+======================================================================
+CONTENTS
+======================================================================
+
+  0. Executive summary and design invariants
+  1. Purpose, scope and applicability
+  2. Terminology, units and accounting conventions
+  3. Institutional architecture and independence
+  4. Baseline establishment and performance measurement
+  5. Time allocation, credits and debits
+  6. Ledger of Time and subledger mechanics
+  7. Verification and certification cycle
+  8. Authorized applications of Time Units
+  9. Caps, proportionality and queue protection
+ 10. Restoration and redemption
+ 11. Essential-goods, rights and safety firewall
+ 12. Emergencies, exceptional circumstances and continuity
+ 13. Challenges, time escrow and appeals
+ 14. Publication, transparency and information governance
+ 15. Audit, assurance and anti-gaming controls
+ 16. Integration with other trade instruments
+ 17. Continuous review, rolling horizon and No-Fade
+ 18. Withdrawal, succession and transitional settlement
+ 19. Implementation, pilot and acceptance gates
+ 20. Performance assessment and adaptive governance
+ 21. Worked scenarios
+ 22. Limitations and open design questions
+ Annex A. Model initial applicability schedule
+ Annex B. Initial scoring and calibration schedule
+ Annex C. Ledger data model and transaction controls
+ Annex D. Baseline and audit templates
+ Annex E. Operational decision tree and service application controls
+ Annex F. Threat, failure and control register
+ Annex G. Conformance test catalogue
+ Annex H. Model treaty incorporation language
+ Annex I. Legal compatibility review checklist and primary sources
+ Annex J. Implementation responsibilities, parameter register and glossary
+
+======================================================================
+0. EXECUTIVE SUMMARY AND DESIGN INVARIANTS
+======================================================================
+
+0.1 Executive summary
+
+Tecunia (the Tecunia Verification Method, or TVM) is a continuous, non-monetary system for recording, verifying, correcting and rewarding performance under an agreed trade verification arrangement. It treats administrative time as a common unit of account rather than relying exclusively upon financial penalties, tariffs, reciprocal trade restrictions or political escalation. Each participating Party maintains an independently verifiable ledger of Time Units (TUs), reflecting eligible facilitation credits, certified performance liabilities, and the discharge of those liabilities through verified restoration.
+
+The method is founded upon a distinction between sovereign compliance and trader eligibility. Governments, not individual traders, incur obligations arising from systemic administrative failures attributable to their authorities. Traders may benefit from lawful, additional facilitation pathways, but shall not be made responsible for a governmental debit. The basic service standards, lawful access and substantive regulatory protections owed to traders shall continue regardless of a Party's balance. The time instrument therefore creates a measurable obligation to improve public administration; it does not create a right to manufacture customs delays.
+
+Tecunia retains the original time-as-currency concept while extending its possible uses. A credit may authorize additional facilitation capacity, accelerated administrative services, pre-clearance cooperation or an approved service-time improvement. A debit may require corrective agency effort, faster backlog clearance, verification services, or another calibrated time-denominated performance obligation. An optional adjustment to an additional, discretionary expedited pathway may be considered only under the stringent legal, capacity and proportionality conditions in Sections 8 and 9. No TU purchases a waiver of a substantive regulatory requirement, a guaranteed release of goods, a market-access preference inconsistent with applicable law, a financial entitlement, or immunity from accountability.
+
+The method's institutions include a Joint Time Commission (JTC), designated National Time Registrars, an independent verification roster, a technical secretariat and an appellate panel roster. The JTC adopts operational schedules, while independent officers can certify contested or stalled transactions on the basis of previously adopted rules. A structured evidence process supports reproducible assessments, public aggregate reporting and confidential review. The system employs queue-level, direction-specific and agency-specific attribution; independent credit and liability accounts; protection against duplicate recovery; a capped activation schedule; and a reserve for certified liabilities exceeding the permitted active burden.
+
+The method is designed for an interim Canada-United States arrangement without automatic expiry. A continually advancing twenty-four-month horizon supports planning and periodic review but does not govern the survival of obligations. A No-Fade rule protects certified liabilities, earned credits, pending proceedings and commitments from automatic reset, strategic expiration or administrative disappearance. An orderly right of withdrawal is preserved, with separate settlement of pre-withdrawal obligations. The mechanism may also be transferred into a successor agreement, subject to continuity and anti-duplication protections.
+
+0.2 Design invariants
+
+The following invariants are controlling principles. Implementations shall demonstrate conformity with each invariant before live use. For the purposes of this specification, SHALL and SHALL NOT denote normative requirements, SHOULD denotes a recommended practice subject to documented justification, and MAY denotes expressly permitted discretion. Normative wording describes the proposed design, not obligations already accepted by any government.
+
+TVM-01 (Common denomination): All recognized ledger amounts shall be denominated in TUs, using common conversion, rounding and calibration rules. A TU is not a monetary unit.
+
+TVM-02 (Evidence before liability): No final credit or debit shall arise solely from an allegation, automated score, political declaration or unverifiable assertion.
+
+TVM-03 (Attribution): The ledger shall distinguish the Party owing a corrective obligation, the responsible authority, the affected service, and the eligible beneficiary of facilitation.
+
+TVM-04 (No manufactured delay): No adjustment shall authorize intentional idling, unnecessary examination, withholding of a completed decision, or delay beyond applicable legal or baseline service obligations.
+
+TVM-05 (Safety and rights first): Time adjustments shall not lower substantive safety, security, customs, sanitary, environmental, labour, due-process or other mandatory protections.
+
+TVM-06 (Proportionality and protection): An adjustment shall be bounded, attributable, reversible where practicable, operationally feasible and compatible with essential-goods protections and third-party rights.
+
+TVM-07 (Ledger integrity): Records shall be append-only in their logical history, reconciled, auditable, versioned and protected against duplicate posting. Corrections shall be traceable compensating transactions.
+
+TVM-08 (No destructive netting): Ordinary facilitation credits shall not extinguish unrelated certified liabilities. Event-level and account-level records shall survive net-balance reporting.
+
+TVM-09 (No-Fade): Obligations shall not be erased solely because of elapsed time, fiscal-year closure, political transition, delayed review or a nominal planning horizon.
+
+TVM-10 (Independent review): Neither Party may unilaterally certify disputed claims or exercise an indefinite veto over evidence-based determinations under pre-agreed rules.
+
+TVM-11 (Corrective off-ramp): Every certified liability shall have a practicable route to discharge through verified corrective performance, settlement or successful challenge.
+
+TVM-12 (Continuity and sovereignty): Review, renegotiation and orderly withdrawal shall not create a debt-erasure device or prevent the lawful exercise of sovereign withdrawal rights.
+
+TVM-13 (No duplicate recovery): Where one underlying event engages multiple instruments, overlapping benefits, costs and remedies shall be identified, coordinated and prevented from being recovered twice.
+
+TVM-14 (Baseline integrity): A Party shall not artificially worsen, fragment, redefine or selectively report a baseline in order to earn credits or avoid liability.
+
+TVM-15 (Capacity realism): No activation may promise unavailable service capacity, use unsafe overtime, undermine ordinary queues or impose impossible turnaround requirements.
+
+TVM-16 (Institutional continuity): Ledger reconstruction, evidence custody, emergency operations and outstanding adjudication shall remain viable through system outages and institutional transitions.
+
+======================================================================
+1. PURPOSE, SCOPE AND APPLICABILITY
+======================================================================
+
+1.1 Purpose
+
+The purposes of Tecunia are to identify measurable administrative failures; encourage sustained compliance, truthful reporting and cooperation; create proportionate corrective obligations short of tariff retaliation; provide an independently auditable record of performance; and convert acknowledged administrative shortcomings into demonstrable service improvements. The method shall neither determine the merits of trade policy outside its agreed scope nor purport to replace treaty dispute settlement.
+
+1.2 Parties and adoption
+
+In the reference deployment the Parties are Canada and the United States, acting through duly authorized institutions. Their participation, covered commitments, authority designations and financing arrangements require mutual adoption through a legally appropriate instrument. References to agencies in this document are illustrative. The architecture does not assume that a particular agency has statutory power to deliver every service contemplated by Tecunia.
+
+The Parties shall adopt a signed or otherwise legally authorized Master Applicability Schedule (MAS) before commencing live certification. The MAS shall identify each eligible commitment and service, responsible authority, direction of trade or service delivery, eligible case population, performance standard, exclusions, reporting source, calibration factor, permitted remedy modalities, protective reserve and legal authority. A service lacking these particulars shall remain in observation mode.
+
+1.3 Covered functions
+
+Eligible functions may include customs release administration, advance processing, pre-arrival data exchange, administrative components of sanitary or phytosanitary certification, licensing and quota administration, permit issuance, advance rulings, trade-related document interoperability, enquiry handling, and specified verification or dispute support tasks. Only the portions of those processes for which a clear, lawful, measurable obligation exists may enter the ledger.
+
+An administrative service may be included independently of the underlying policy it implements. For example, a committed deadline for acknowledging a complete application may be covered without treating approval of that application as an entitlement. No TU shall override a lawful refusal, inspection decision, risk assessment, quota allocation rule or statutory appeal route.
+
+1.4 Exclusions
+
+Matters outside the MAS, private commercial delivery times, market prices, transport delays not attributable to a covered public service, private document errors, legislative changes outside an agreed commitment, intelligence or national-security determinations outside the permitted review remit, and adjudicative outcomes themselves are excluded. Documented emergency and legitimate risk-control intervals are treated under Sections 4, 11 and 12, not assumed to constitute violations. No open-ended obligation to accelerate every government function is created.
+
+1.5 Extension to further participants
+
+Accession of another Party requires agreement on legal participation, voting rules, neutral appointments, cost and capacity allocation, cross-border data permissions, directional subledgers and protections for non-participating states. A bilateral Party shall not be permitted to draw credits against a non-consenting third state's capacity. Expansion shall not dilute the adjudicative independence or legacy obligations of existing ledgers. Multilateral operational rules shall be adopted separately rather than treating all participant pairs as interchangeable.
+
+======================================================================
+2. TERMINOLOGY, UNITS AND ACCOUNTING CONVENTIONS
+======================================================================
+
+2.1 Core definitions
+
+Administrative time: Time expended or saved in the lawful administration of a covered service. It excludes private commercial delay except as an observed impact relevant to proportionality.
+
+Baseline: The approved ordinary service reference for a defined population, measured both as a performance distribution and, where applicable, a committed service deadline. It is not permission to delay completed work until a deadline.
+
+Business day: A calendar day on which the authority responsible for the covered service ordinarily conducts the relevant administrative business, excluding applicable holidays unless that service operates continuously. Each schedule shall identify the local time zone, holiday calendar and handling of continuous services.
+
+Time Unit (TU): A standardized business-day equivalent of administrative performance used to account for credits and liabilities. For the v1.0 capacity reference, one TU corresponds to eight standardized eligible administrative resource-hours. This is an accounting reference, not an employment-day requirement or a monetary valuation.
+
+Service-time application: An independently calibrated translation of TUs into a measurable processing-time improvement for a declared eligible workload cohort, or into other approved service deliverables. One day of queue acceleration is NOT automatically equivalent to one TU across every service, case or volume.
+
+Credit: A certified, non-transferable entitlement of a Party to request allocation of additional, lawful facilitation resources under a designated scope and capacity schedule. Credits are earned by verified events, not purchased.
+
+Debit: A certified time-denominated liability owed by the accountable Party, attributable to a defined service or cross-cutting obligation. A debit represents a corrective obligation, not a permission to delay traders.
+
+Restoration: Verified work or outcomes, specifically accepted as corrective discharge of a debit. Restoration credits are distinct from ordinary facilitation credits and do not constitute spendable reward credits.
+
+Queue: A uniquely identified covered administrative service and workload cohort, including responsible authority, trade direction, process stage, risk classification and applicable service calendar.
+
+Affected Party: The participating Party whose eligible trade or agreed reciprocal service is materially affected by the event. This need not be the Party operating the responsible agency.
+
+Eligible beneficiary: One or more traders or institutions eligible, on lawful and objective conditions, to receive a service benefit. A State-level credit shall not be sufficient to determine individual trader eligibility.
+
+Activation: A certified and scheduled conversion of an outstanding ledger amount into a permissible, specific operational action. Activation alone does not constitute discharge or credit expenditure.
+
+Overflow reserve: The portion of an independently certified debit liability that is not activated because a capacity, safety, proportionality or legal constraint is binding. It is not an additional penalty and does not authorize compounding.
+
+Escrow: An isolated, non-spendable record of a disputed amount or quarantined transaction pending resolution.
+
+Ordinary service: The service available to eligible persons under applicable law and the approved ordinary service tier, without reliance upon Tecunia credits.
+
+Additional service: Demonstrably incremental, optional facilitation or capacity above ordinary service that does not divert resources in a manner that worsens ordinary service.
+
+2.2 Denominations and precision
+
+Ledger transactions shall be recorded in decimal TUs to two places, using integer hundredths internally (1 TU = 100 centi-TUs). Intermediate work calculations may retain greater precision. Round final eligible capacity equivalents downward to the nearest centi-TU to avoid overclaiming discharge. Published scoring values are exact to their stipulated precision. Time intervals used in monitoring shall preserve source resolution. No balance shall drift because of floating-point arithmetic.
+
+The eight-hour reference is a design choice for initial calibration. Staff hours may occur in parallel, across lawful shifts, or through documented shared resources; automated work shall be measured using validated incremental resource or service-output equivalence rather than treating each machine clock hour as one staff hour. The JTC may approve alternative common reference values prospectively following review. Previously certified values shall not be retroactively diluted by a change in unit definition.
+
+2.3 Capacity and output equivalence
+
+For a capacity-based action:
+
+  Q_capacity = H_eligible / H_ref
+
+where H_ref = 8 standardized hours per TU and H_eligible is the verified, incremental, qualifying resource-hours attributable to the approved deliverable. Ordinary legally required work or routine staffing alone is insufficient evidence of restoration.
+
+For an output-based service-time action:
+
+  Q_output = K_q * (Delta / U_q) * (N / N_ref)
+
+where K_q is the schedule's TU price for a reference improvement, U_q is the declared reference time unit (e.g. one service business day or one hour for a continuous queue), Delta is the verified eligible reduction in the approved service metric, N is the eligible reference workload actually served, and N_ref is the declared reference workload size. The approved metric, workload and conversion shall be fixed before activation. Heterogeneous cohorts shall be stratified; indiscriminate averaging across risk classes is prohibited.
+
+K_q shall be estimated from a documented pilot or service capacity assessment, including the resource burden, normal process variation and impact on other queues. The conversion is a conventional settlement measure, not a claim that elapsed time and staff effort are physically interchangeable. A schedule may restrict a service to capacity-based actions where output equivalence is unreliable. An action shall elect ONE recognized valuation route in advance. The same work or outcome shall not be claimed under both formulas. Both routes require objective evidence of completed deliverables and protective guardrails.
+
+2.4 Sign convention
+
+Credit and debit transaction amounts are always nonnegative magnitudes. An informational net balance is computed as outstanding credits minus outstanding debit liability. Positive values therefore indicate a credit-rich informational position and negative values indicate greater outstanding debit liability. The net balance does not control legal entitlement, activation or cancellation. Only the independent accounts and transaction types in Section 6 govern settlement.
+
+======================================================================
+3. INSTITUTIONAL ARCHITECTURE AND INDEPENDENCE
+======================================================================
+
+3.1 Joint Time Commission (JTC)
+
+A standing binational body shall oversee application of the method. Each Party appoints an equal number of commissioners; a proposed reference design is three per Party. A jointly appointed neutral chair shall serve a fixed, renewable two-year term with transparent independence and conflict-of-interest requirements. The chair facilitates, manages scheduling and refers unresolved matters to the prescribed process, but does not alone impose new obligations, amend the MAS or certify contested claims.
+
+The JTC shall adopt and publish the MAS and parameter schedules; approve lawful remedy classes and capacity envelopes; supervise technical and periodic audit processes; maintain roster appointments; approve restoration plan frameworks; oversee continuity; and prepare annual and enhanced performance reviews. Policy amendments, new scopes and prospective parameter changes require affirmative agreement of both national delegations. Administrative decisions under adopted rules may be delegated to the secretariat. An inability to agree a policy change leaves the existing rule in force, subject to legal and protective suspensions.
+
+3.2 Designated authorities and National Time Registrars
+
+Each Party shall designate a National Time Registrar (NTR) with a clearly defined legal mandate and named alternates. A customs authority such as the Canada Border Services Agency or U.S. Customs and Border Protection may serve as a primary operational participant in relevant queues, with trade and other competent authorities responsible for their respective functions. Policy coordination may be assigned to the appropriate trade ministries or offices. Each schedule designates the legally competent process owner.
+
+The NTR maintains the national service inventory, validates logs, reports events within prescribed deadlines, submits evidence, coordinates corrective action with process owners, maintains continuity copies, and identifies the person accountable for every scheduled activation. Each Party remains responsible for the conformity of its designated authorities even where a contractor performs technical functions. The NTR may not adjudicate its own contested liability.
+
+3.3 Joint Secretariat and Ledger Custodian
+
+The Parties shall maintain a joint technical secretariat (JTS), with logically separated submission, review, certification and settlement permissions. The JTS shall administer the ledger, reconcile signed national submissions, apply deterministic scoring rules to proposed transactions, check duplicate events, assign case identifiers, notify affected Parties, monitor deadlines, and refer cases for independent review. A decision that changes a Party's entitlement or liability requires a recognized certification authority. The JTS shall not independently create new discretionary scoring rules.
+
+A joint ledger custodian shall maintain the canonical event log, replicated to national archives. Certification records shall carry the necessary verification signatures and rule version. A conflict between replicas freezes affected disputed transactions, not ordinary trade processing.
+
+3.4 Independent verification officers
+
+The Parties shall jointly establish an independent Verification Officer (VO) roster based upon expertise in public administration, customs operations, statistics, trade rules, audit or related disciplines. Officers shall disclose professional, financial and institutional conflicts; have no involvement in the events reviewed; protect confidential data; and undergo rotation. Remuneration arrangements shall not depend on outcomes, debit totals or credit awards.
+
+The JTS shall assign cases using a pre-agreed auditable rotation with conflict screening. A Party may challenge the assignment on specified conflict grounds within three business days. A roster replacement shall be selected by the same objective rule. Failure to nominate individual officers for a dispute shall not prevent assignment from the standing roster.
+
+A VO may require relevant evidence within the lawful access framework, determine factual attribution, certify amounts pursuant to existing rules, refer legal questions to the appeal process, and require a corrected record. An officer may not expand the substantive commitment being verified. Written determinations shall state evidence, rule version, attribution, calculation and remedy limits. The roster protocol shall include a pre-agreed external appointing mechanism for vacancies, specified by the Parties before live operation. In the event no valid independent adjudicator is available, disputed adjustments remain in escrow while the appointment mechanism is invoked.
+
+3.5 Appeals panels
+
+Appeals shall be heard by a three-member binational panel: one roster member selected under the agreed rule for each Party and one independent chair. Appointment shall not require a second unanimous decision on each case. Panels shall be independent of the first-instance officer and implement an agreed fallback appointment procedure. A panel decision is reasoned and binding within the method's scope, subject to rights expressly preserved by the parent legal instrument. Panels cannot extinguish a trader's independent statutory or treaty rights.
+
+3.6 Technical and stakeholder consultation
+
+A technical advisory group may include service owners, risk-management specialists, statisticians, cybersecurity staff, legal advisers and non-voting independent experts. A separate consultation channel shall receive input from small and medium enterprises, commercial carriers, labour, Indigenous and regional interests where relevant, and essential-goods stakeholders. Consultation does not give private participants the power to certify sovereign liabilities or inspect competitors' protected data. Stakeholder feedback shall inform baseline reviews, burden assessments and safeguard design.
+
+3.7 Resourcing
+
+Before live operation each Party shall commit sufficient authorized staff, secure systems, independent review funding, ordinary queue capacity and a defined additional-service envelope. Ordinary public funding and negotiated cost-sharing may support the administration of the mechanism, but no TU shall be converted into an invoice or intergovernmental monetary penalty. If resources are insufficient, activations shall be staged or substituted; certification and preservation of liability shall continue where lawful.
+
+======================================================================
+4. BASELINE ESTABLISHMENT AND PERFORMANCE MEASUREMENT
+======================================================================
+
+4.1 Baseline establishment
+
+For each queue the MAS shall specify at least: service identifier and accountable owner; scope and legal obligation; eligible cohort and processing stage; ordinary deadline or target; applicable statutory or treaty limits; ordinary and additional service calendars; event start and end definitions; legitimate pause conditions; case-mix strata; observation period; minimum sample; source-system integrity requirements; and protected throughput and quality indicators. Each schedule shall distinguish a baseline performance distribution from a binding deadline.
+
+The recommended initial observation window is the preceding twelve representative months, with at least one full seasonal cycle if available. Where only shorter or poor-quality data exist, a minimum ninety-day shadow observation period and independent uncertainty assessment are recommended; the affected queue shall not incur performance-based debits until its measurement basis is accepted. Exceptional incidents and temporary changes shall be disclosed rather than silently removed.
+
+4.2 Service-clock rules
+
+For a particular eligible case, define:
+
+  T_gross = elapsed time from documented receipt to lawful completion
+  T_active = elapsed service-calendar time between agreed clock start
+             and completion, minus only verified permitted pause intervals
+
+Clock start generally occurs when a sufficiently complete submission is accepted or the specified statutory trigger occurs. The receiving authority shall promptly identify incompleteness and may not defer acknowledging a submission to improve its score. Permitted pauses shall have a documented source, start, end, reason, authorization and scope. Applicant-requested pauses and necessary external information waits may qualify under an adopted rule; ordinary workload backlogs, staff shortages and unauthorized internal referrals generally do not.
+
+A risk-control pause shall be based upon lawful substantive need, not on the Party's Tecunia balance. If the agency controls the timing of a required step, its own delay shall not automatically become an excluded external wait. Unjustified closure, reopening or cancellation shall not restart the clock. Pending cases are tracked and overdue open cases count once their deadline has been breached; they shall not disappear from the denominator.
+
+4.3 Indicators and comparability
+
+For each period the JTS shall calculate at least: eligible cases received, completed, overdue and pending; deadline-cohort on-time percentage; median and 90th-percentile active elapsed time for completed cases; overdue age distribution for pending cases; gross elapsed time; approved pause proportions; rejection and rework rates; baseline throughput; and source completeness. Additional quality and safety indicators shall be selected by queue.
+
+For deadline-based measures:
+
+  P_on = 100 * N_on_time / N_due
+
+N_due counts eligible cases whose agreed deadline matures in the measurement period, including cases completed early, pending overdue cases and cases completed late. N_on_time counts cases lawfully completed by that deadline. Each case enters its deadline cohort once. A reopened case is linked to the original case and reviewed for misclassification. The event ledger separately captures the date a breach becomes observable and avoids duplicate charging in later periods.
+
+Completed-case speed alone cannot establish compliance because excluding unresolved cases may distort performance. Report the case-mix-stratified distribution by queue and material workload or risk categories. Low-volume strata shall be pooled only under a published, justified rule with comparable risk and workload. In the initial schedule, performance awards and systemic percentage triggers require at least 100 comparable eligible due cases in a quarter (or an independently accepted alternative); for smaller populations, verify individual events or use a pre-agreed longer observation window.
+
+4.4 Baseline anti-inflation
+
+A baseline shall not be unilaterally changed, reset or relaxed for ledger purposes. A deterioration arising from ordinary staffing choices, deliberate procedural complexity or altered case coding shall not automatically justify a worse baseline. Service owner proposals for adjustments shall include historical time series, workload and policy changes, independently checked cost and capacity information, method comparisons, and an assessment of any effect on outstanding obligations.
+
+Sustained, safe improvements from automation and cooperation shall be evaluated for ratcheting into an improved baseline. Once adopted, durable improvements shall not be silently withdrawn. Credits shall not be earned simply for withdrawing and restoring a previously committed service level. A material change in law, legitimate risk or process scope may require a revised baseline, but changes are prospective, independently documented and subject to the same No-Fade ledger rules.
+
+4.5 Annual review and interim changes
+
+The JTC shall review baselines at least annually. Emergency or structural changes may be considered sooner when documented. A missed review shall not worsen an existing baseline automatically. For an unresolved comparability defect, the JTC or independent VO shall mark the affected measurement category as provisional, pause new automated certification for that defect and preserve earlier independently certified amounts. The JTC shall adopt a correction or reasoned interim measurement protocol. No measurements shall be fabricated to fill unavailable data.
+
+======================================================================
+5. TIME ALLOCATION, CREDITS AND DEBITS
+======================================================================
+
+5.1 General scoring principle
+
+Credits reward verified good standing, improvement and cooperation. Debits establish a proportionate obligation to correct a verified failure of an adopted commitment. The initial scoring schedule in Annex B preserves the original concept's recognizable TU amounts while distinguishing an individual missed deadline from correlated incidents, preventing runaway volume effects and excluding lawful conduct. The amounts are initial negotiating and pilot parameters, not empirical estimates of commercial loss. Positive quantities shall be used for both credits and debits, with the transaction type determining their effect.
+
+There shall be no debit for a failure to meet a merely aspirational target unless the MAS makes that target an accountable commitment and specifies the associated trigger. An allegation that an authority adopted an undesirable policy is not, by itself, a Tecunia event.
+
+5.2 Credit categories
+
+C01 Clean quarterly audit: 5 TUs to the designated Party's eligible reward account following an independent audit with no material findings in the assessed scope. The award is once per Party per quarter, not five for each queue. A scope deemed unauditable for missing evidence is ineligible.
+
+C02 Sustained performance: 3 TUs for at least 95% on-time performance against an accountable baseline, with approved minimum coverage, acceptable quality and no relevant unresolved material failure. Award once per qualifying queue per quarter, subject to the aggregate reward budget and anti-duplication rules. Achievement of a statutory requirement remains mandatory irrespective of rewards.
+
+C03 Expedited data-sharing or pre-clearance cooperation: 2 TUs per distinct accepted milestone yielding a reproducible incremental facilitation benefit under an approved cooperation plan.
+
+C04 Voluntary disclosure: 1 TU for a material self-reported shortfall before external detection, where complete initial facts and a corrective commitment are independently verified. The underlying debit is assessed normally. The credit shall not be payable for a manufactured violation, repeated intentional misconduct, false disclosure, or the same occurrence more than once. Its activation may be restricted to eligible facilitation distinct from the failed service to avoid rewarding harmful conduct.
+
+C05 Joint pilot: 2 TUs per Party for a separately verified contribution to a successful joint pilot that meets adopted acceptance criteria, including neutral access and no degradation of the ordinary service.
+
+C06 Additional performance improvement: an optional, calibrated award for incremental, safe improvement beyond an adhered-to baseline, where neither C02, C03 nor C05 has already rewarded the same service increment. The initial live value is zero until the MAS adopts a tested formula.
+
+Awards C01 and C02 shall not be combined for the same underlying audit result alone: C02 must be supported by distinct queue-level data and verified on-time performance. C03 and C05 shall not be double-posted for the same milestone. A single underlying event may contain separable components if the certifier expressly explains why they are not duplicate awards.
+
+5.3 Debit categories
+
+D01 Isolated missed accountable deadline: 1 TU per eligible and distinct attributable late case. Routine process-clock pauses or lawful emergency exclusions do not trigger this debit. Group related cases under Section 5.4.
+
+D02 Documentation or required reporting failure: 2 TUs per distinct materially deficient report or bounded incident. A trivial formatting defect corrected before its deadline without impairing verification does not qualify. Failure to supply the same report repeatedly shall be grouped rather than automatically recharged daily.
+
+D03 Failure to cooperate with a lawful verification request: 3 TUs per distinct confirmed instance of material refusal or unjustified non-response after notice and a reasonable opportunity to comply. A lawful claim of confidentiality or privilege, asserted in good faith under Section 14, is not refusal; the officer shall seek a protected evidence route.
+
+D04 Systemic administrative failure: 5 TUs base amount per correlated incident affecting more than 5% of the eligible trade/service cohort, or another separately adopted materiality trigger supported by reliable exposure data, accompanied by a mandatory remediation plan. Annex B specifies severity bands. The denominator shall be the identified eligible cohort; the JTC shall not alternate silently between case counts and trade value. Where value or volume is material, present those metrics as separate impact indicators.
+
+D05 Intentional falsification, deliberate obstruction or other proven bad-faith conduct: 10 TUs base amount per incident and immediate ministerial referral. Bad faith requires an affirmative finding of intent supported by clear and convincing evidence. A mistake, model anomaly or good-faith legal disagreement is not bad faith.
+
+D06 Misapplication of an activated adjustment: 2 TUs per materially attributable implementation incident, after verification of the approved activation and its actual treatment.
+
+D07 Failure to perform a certified restoration or reporting checkpoint: 2 TUs per distinct, overdue plan milestone without an accepted justification, after notice and before any additional plan sanction. An unsuccessful good-faith outcome alone is not misconduct; the original liability remains outstanding and the plan shall be revised.
+
+5.4 Incident correlation and severity
+
+Events shall be classified by a root-cause identifier and a bounded service or reporting window. Multiple late cases produced by a single outage, queue collapse or documented common cause shall ordinarily be one systemic incident rather than separate full D01 postings plus D04. Individual case impacts shall remain in the evidence register even where grouped. A 30-day correlation window is the initial default for related incidents; officers may join or split windows only with reasons. A continuing unresolved incident does not automatically create a fresh fine every month; continued exposure is reported, restoration checkpoints enforced, and distinct new failures assessed under adopted rules.
+
+For groups of one to five attributable late cases without systemic failure, the group amount is one TU per late case. For larger common-cause groups that do not meet D04, the amount shall remain capped at 5 TUs in the initial calibration unless a schedule adopts a validated alternative. For qualifying systemic events use the D04 severity schedule and do not add overlapping D01 charges. A separate D02 reporting failure may be scored alongside a performance incident only if it is a genuinely distinct breached obligation and harm, not the mere absence of data that establishes the performance incident. An intentional falsification component may be classified D05 in lieu of an overlapping D02 or D03 debit.
+
+5.5 Recurrence multiplier
+
+A second distinct certified occurrence of the same materially equivalent violation class, in the same responsible authority and service or cross-cutting obligation, within twelve months after notification of the first final finding, may receive a 2.00 multiplier. The later event must begin after that notification and a reasonable opportunity for remediation. If those conditions are absent, multiply by 1.00. Multiple prior events do not compound the multiplier. The maximum multiplier is initially 2.00.
+
+The repeat basis survives fiscal closure and any change of official or accounting system. Event history remains reviewable for at least twenty-four months from final certification, and longer where required to preserve unresolved matters or audit obligations. The twelve-month repeat window shall be applied as designed; No-Fade does not transform a limited repeat window into an indefinite multiplier. Proven D05 findings may trigger recurring-conduct review but shall not be multiplied automatically in more than one scoring step.
+
+5.6 Transaction intensity, credit issuance and anti-incentive controls
+
+Let b_e denote a base amount, s_e an adopted severity multiplier, and r_e the eligible repeat multiplier. Then:
+
+  D_e = min(D_event_max, b_e * s_e * r_e)
+
+The default certified per-incident cap D_event_max is 30 TUs for ordinary events, with an exception only for a higher expressly adopted incident class following due process. Severity for D04 is shown in Annex B; s_e = 1.00 for other initial categories. The cap applies at a bounded event level, not an annual or aggregate outstanding balance level. Artificial splitting of a root cause to evade the event cap is prohibited. A cap constrains time-accounting liability without preventing an appropriate non-Tecunia remedy under the parent instrument.
+
+Before each quarter the JTC shall adopt a supported credit issuance envelope for each Party, service, and legally eligible delivery direction. Valid claims are provisionally registered even where the envelope is exhausted. Claims meeting published award criteria are certified into committed, capacity-backed credits only within their envelope; qualifying overflow reward claims are recorded as pending allocation rights and must receive priority consideration under future capacity schedules, not fabricated or extinguished. No public claim of available expedited capacity may be made beyond actual committed capacity. If projected credit demand exceeds capacity, revise prospective award schedules, enlarge lawful incremental capacity, or agree an equivalent permitted delivery route. Existing earned credits remain protected by No-Fade.
+
+No Party shall create failures to earn disclosure or restoration credits, retain unnecessarily slow baselines to generate apparent improvements, defer adverse data to a later accounting period, or obtain credits from throughput gained by compromising safety or other queues. Such a finding may reverse affected awards and, if independently established, trigger D05 or other applicable charges.
+
+======================================================================
+6. LEDGER OF TIME AND SUBLEDGER MECHANICS
+======================================================================
+
+6.1 Architecture
+
+The Ledger of Time is the canonical transaction history and reconciliation service, backed by replicated signed records. It is not a transferable currency marketplace, bank account, cryptoasset, or requirement to deploy a blockchain. The authoritative scope is a Party and queue or cross-cutting commitment, plus direction, liable authority and delivery authority where applicable. A national summary shall always be derivable from these subledgers. The JTC shall approve a distinct scope for obligations not associated with a single queue, such as cross-border data reporting.
+
+6.2 Independent buckets
+
+For each subledger let:
+
+  C = unredeemed, certified facilitation credits
+  D = outstanding, finally certified debit liabilities
+  A = subset of D allocated to approved but incomplete restoration actions
+  V = D - A, unallocated certified debit balance (reserve)
+  S = portion of C reserved against incomplete credit activations
+  F = C - S, free credit balance
+  E_C = disputed or provisional credit claims in escrow
+  E_D = disputed or provisional debit claims in escrow
+  W = verified eligible reward claims pending capacity-backed certification
+
+All amounts shall be nonnegative. A and V are disjoint states of D, not additional liabilities. S is part of C, not a separate award. Provisional claims and pending allocation rights are not included in the certified net position. Escrow and pending allocation rights remain visible separately to authorized users.
+
+The informational net position for subledger q is:
+
+  B_q = C_q - D_q
+
+The nationally aggregated B is the sum of B_q, with all component accounts still disclosed. A Party may simultaneously have 10 TUs of facilitation credit and 12 TUs of debit liability. Its informational balance is -2 TUs; its liability remains 12 TUs, and its facilitation entitlement remains 10 TUs, subject to authorized activation rules. Ordinary credits never cancel debits via arithmetic netting.
+
+6.3 Recognized transaction types
+
+01 CREDIT_AWARD: Increase C by the finally certified award.
+02 DEBIT_CERTIFY: Increase D and its unallocated portion V.
+03 CREDIT_RESERVE: Increase S and reduce F by the approved allocation, without changing C.
+04 CREDIT_DELIVER: Reduce S and C by verified delivered amount; release any unused reservation under type 05.
+05 CREDIT_RELEASE: Reduce S and restore F by the unused reservation; C is unchanged.
+06 DEBIT_ACTIVATE: Increase A and reduce V by approved action allocation; D is unchanged.
+07 RESTORE_VERIFY: Reduce D and A (or directly reduce V if a lawful prior-approved completion was unallocated due to a recording error) by the independently verified discharge, without increasing C.
+08 DEBIT_RELEASE: Reduce A and restore V for a cancelled, failed or incomplete action; D is unchanged.
+09 ESCROW_OPEN / ESCROW_RESOLVE: Record provisional contested amounts and move them into certified or rejected status upon a final determination; no double posting.
+10 WAIVER_OR_SETTLEMENT: Reduce specified D, with express authority, reasons, consent or final ruling and anti-duplication accounting.
+11 CORRECTION: Post a compensating adjustment to the original entry, supported by the applicable correction or appeal finding.
+12 REASSIGN_SCOPE: Move an identified F or V between specifically authorized comparable scopes subject to attribution, legal and capacity constraints; total C and D shall be conserved.
+13 PENDING_REWARD_OPEN / CONVERT / REJECT: Preserve qualifying reward claims outside the capacity-backed C account and record conversion, or reasoned rejection if certification requirements are not met.
+14 ADJUSTMENT_HOLD / RELEASE: Mark a protected operational action temporarily non-executable; do not erase rights or obligations.
+15 SUCCESSION_TRANSFER: Transfer outstanding amounts and references to a successor system under an approved reconciliation map, ensuring the old system cannot activate them again.
+16 HISTORICAL_CLOSE: Mark a fully discharged or reversed event closed for operational purposes without deleting the audit history.
+
+6.4 Posting and invariants
+
+At each certified posting:
+
+  C_new = C_old + awards - delivered - valid credit reversals
+  D_new = D_old + debits - restoration - settlements - valid debit reversals
+
+Scope transfers are zero-sum across scopes within the same Party; succession is accounted for by a closed transfer record. The custodian shall enforce 0 <= S <= C and 0 <= A <= D, and reject any posting that would create a negative certified bucket. A delivery or restoration that exceeds its authorized reservation shall be rejected or referred for a new determination. If a reversal affects an already delivered credit, record an explicit recovery/offset case under Section 13 without falsifying historical deliveries. Discharge is idempotent: the same evidence identifier and allocation may never reduce an account twice.
+
+6.5 Ordering and liability vintage
+
+Each entry shall carry its effective date and causal reference. Certified debit liabilities shall be allocated to actions using risk, severity, essential-function need and age. Where priorities are otherwise equal, use oldest certified liability first. Dormant or overflow balances shall be reviewed at least quarterly for feasible corrective routes. Parties may agree an alternative order where it better addresses the originating cause; the reason shall be documented. No interest, compounding, automatic decay or monetary conversion shall attach to a TU.
+
+6.6 Accounting periods and No-Fade
+
+Monthly, quarterly and fiscal-year closure shall produce signed snapshots, reconciliations and a carryforward register. No balance is zeroed simply because of that closure. Accrued credits, debits, pending claims, disputes, restoration plans and valid activation reservations survive subject only to expressly authorized settlement, successful appeal, completion, lawful reversal or successor transfer. Published repeat-window limits remain applicable.
+
+6.7 Limits of fungibility
+
+The common TU denomination allows accounting and negotiated conversion, but not unrestricted trading of scope. A credited national authority may request lawful application of credits for eligible beneficiaries in a receiving jurisdiction only where that service schedule authorizes the direction and capacity. A debit shall ordinarily remain associated with the authority and service that caused it. Cross-scope reassignment requires a verified causal corrective relationship or a mutually approved and independently checked equivalent action, and shall not harm an unrelated sector. No Party may sell, pledge, distribute as a private asset, or demand cash consideration for TUs.
+
+======================================================================
+7. VERIFICATION AND CERTIFICATION CYCLE
+======================================================================
+
+7.1 Detection and intake
+
+Sources may include timestamped agency records, verified service monitors, quarterly audit results, trader complaints, inter-agency notifications and self-disclosures. An automated anomaly is a candidate event only. The NTR or JTS shall register the candidate no later than five calendar days after discovery of a reportable occurrence, subject to documented continuity exceptions. The event record shall include source, timing, commitment identifier, queue, exposure, provisional classification, and relevant evidence or a lawful explanation for its restricted availability.
+
+Traders and their representatives may submit complaints without first obtaining diplomatic approval. The JTS shall acknowledge, deduplicate and screen such submissions, protect identities where lawful, and refer ordinary trader remedies to competent authorities. A complaint shall not itself alter the trader's service eligibility or create a TU.
+
+7.2 Notice and response
+
+The JTS shall notify the relevant NTRs promptly upon receiving a prima facie sufficiently specified submission, ordinarily within two business days. Notice shall identify the event, proposed rule and calculation, material evidence, response deadline and confidentiality restrictions. The Party concerned shall have ten business days to provide a response, objections, contextual evidence and any corrective measures. One reasoned extension of up to five business days may be granted for complex evidence or genuine access constraints. Failure to respond is not automatic proof of the underlying allegation; the case shall continue on the available record, and a separate D03 determination requires its own elements.
+
+7.3 Determination
+
+Uncontested matters supported by complete evidence may be certified by the pre-delegated administrative mechanism, with recorded concurrence of both Registrars or another adopted independent routine validation procedure. If either Registrar contests a material element, or if the administrative mechanism is unable to certify within five business days of the close of response, the JTS shall refer the matter to a VO. No Party obtains a veto by failing to acknowledge a valid referral.
+
+The VO shall determine factual attribution and scoring within fifteen business days after accepting a complete referral. A reasoned extension of up to ten business days is permitted where necessary for fairness or technical completeness. The determination shall distinguish agreed, contested and excluded components; apply the greater-weight-of-reliable-evidence standard for ordinary factual findings; apply the heightened D05 standard where relevant; and specify any measurement uncertainty. Remedy activation requires finality under the appeal rules.
+
+7.4 Transition to operationally final status
+
+A first-instance determination shall be served on both NTRs and interested complaint participants in the manner permitted by confidentiality rules. Unless appealed within ten business days, the determination becomes final for ledger purposes after the appeal window. An appeal shall move only disputed amounts to escrow. Severable uncontested components may be posted independently. No double entry shall exist between provisional and certified accounts.
+
+7.5 Scheduling and application
+
+The JTC's approved capacity schedule and the JTS shall govern allocation. A final certified balance shall be evaluated for an authorized activation by the next monthly scheduling cut-off, normally the first business day of the following month if the operational lead time, capacity and safeguards permit. Where additional notice is needed, record a dated schedule rather than implementing a surprise change. No service benefit or restriction shall apply retroactively to completed cases.
+
+An activation order shall identify its source ledger amount, obligated delivery authority, target service and cohort, qualifying conditions, authorized valuation route, amount, time period, capacity proof, protection checks, measurement plan, suspension thresholds and reconciliation date. Each order shall receive confirmation of lawful feasibility from the competent delivery authority, review by the JTS, and independent resolution of unjustified refusal under pre-agreed rules.
+
+7.6 Verification of delivery and discharge
+
+The delivery authority shall submit performance evidence within ten business days of the end of the authorized action period or achievement of the specified milestone. The JTS checks calculation and completeness; uncontested eligible delivery is certified under Section 7.3; contested delivery is referred to a VO. Only the certified eligible portion may consume credit or restore debit. Undelivered reservations shall be released or rescheduled according to the approved rule, with no loss attributable solely to capacity failure.
+
+7.7 Quarterly comprehensive reconciliation
+
+The JTC shall conduct quarterly Time Audits, verifying that ledger transactions, ordinary service protections, promised service outcomes and restoration commitments correspond to actual recorded operations. Audits shall test both countries using comparable sampling and independently examine outliers. Misapplication is assessed under D06, if attributable and proved. Findings shall be published in aggregate and addressed in the next capacity or restoration cycle. Reviews shall not require waiting for the annual review.
+
+======================================================================
+8. AUTHORIZED APPLICATIONS OF TIME UNITS
+======================================================================
+
+8.1 General distinction
+
+The TU is a common accounting denomination; an authorized action is a specific application of that denomination. No ledger amount takes effect by mechanically adding or subtracting its numerical value from every transaction deadline. The applicable conversion, queue eligibility, service volume, capacity and remedy class shall determine the actual service effect. In a legal conflict, safeguard or capacity constraint, the action shall be substituted or held; the underlying liability shall remain within the ledger subject to review.
+
+8.2 Class T1: Additional facilitation capacity (credit)
+
+A credit-holding Party may request an approved allocation of additional lawful administrative service capacity for a defined service cohort. Examples include additional document review appointments, incremental processing shifts conducted under applicable labour rules, shared pre-arrival support or additional enquiry capacity. Eligible access shall follow established criteria, including objectively justified trust and risk status where applicable. The benefit shall not depend solely upon a trader's nationality. If a direction-specific reward cannot be delivered lawfully without unjustified discrimination, substitute a mutually beneficial capacity measure or retain the credit pending an approved alternative.
+
+Only incremental eligible resource-hours or equivalent independently validated service improvement may be counted. An authority may not move ordinary staff away from another queue, create a backlog there and describe the relocation as additional capacity.
+
+8.3 Class T2: Direct service acceleration (credit)
+
+A credit may fund an agreed improvement in turnaround for an eligible cohort above the protected ordinary service. An output-based activation requires an approved cohort volume, target metric, reference workload, conversion coefficient, safe capacity envelope and verifiable service outcome. Where a benchmark is five business days, a reduction to four days may consume a calibrated number of TUs based on the declared service workload, not necessarily one TU. Processing may be much faster where safely achievable; no rule shall require a completed case to wait until a numerical floor is reached.
+
+8.4 Class T3: Reciprocal facilitation cooperation (credit or separate approved debit restoration)
+
+Authorized contributions to interoperable pre-arrival data, shared scheduling, joint training, document simplification or trusted-trader compatibility may generate qualifying credit events or discharge a distinct identified debit if designated as restoration in advance. The same contribution may not perform both functions. A milestone must specify an accountable output, acceptance evidence, responsible authority, lawful data handling and measured or documented facilitation relevance.
+
+8.5 Class T4: Agency administrative time obligation (debit restoration)
+
+A responsible authority shall provide eligible incremental remediation capacity directed to the originating failure. Examples include deploying funded supplemental administrative teams, validating erroneous data, repairing a reporting workflow, reprocessing a correction backlog without depriving ordinary service, and completing independently audited control improvements. TU discharge shall be computed under the elected capacity or output route and limited to accepted deliverables. Routine baseline work, merely opening a project, issuing a press release, or attending unrelated meetings is insufficient.
+
+8.6 Class T5: Mandatory backlog acceleration and process improvement (debit restoration)
+
+The accountable authority may be required under an approved plan to accelerate elimination of overdue cases, improve process reliability or restore an adopted service level. The plan shall include a realistic target, workforce capacity, protected throughput and evidence of lasting improvement. The authority shall not be rewarded with an expanded ordinary deadline for its failure. A corrective performance obligation shall not force unsafe throughput, unwarranted approvals or evasion of substantive controls.
+
+8.7 Class T6: Directed verification contribution (debit restoration)
+
+Where reporting, data integrity or procedural accountability is the originating failure, an authority may perform independent audit assistance, records reconciliation, evidence recovery, officer-supported review or agreed verification system repair. The control owner shall certify independence of results; work performed merely to defend a disputed claim is not automatically redeemable. A TU shall not purchase favorable findings. Legal costs and adjudicators' time shall not be privately controlled through a debit.
+
+8.8 Class T7: Suspension of a discretionary acceleration privilege (optional protective response)
+
+An additional Tecunia-sponsored service pathway may be paused prospectively if the pathway itself is compromised by verified noncompliance or its capacity, integrity or legal prerequisites no longer hold. This action shall operate only above protected ordinary services and shall restore eligible cases to no worse than their ordinary lawful service position. The suspension shall be narrowly scoped, reasoned, time-limited, notified and reviewable, with individualized lawful trader eligibility preserved wherever possible.
+
+A negative national balance alone is insufficient grounds to suspend an individual trader's established lawful fast-lane access. A pause shall not discharge debit or consume a credit simply by causing time to pass, and a trader shall not be made to wait unnecessarily. A reserved but unused credit remains owed. If the underlying pathway can be operated lawfully and reliably for unaffected eligible users, those users shall remain protected. Class T7 shall be disabled in the initial pilot unless separately authorized after legal and impact review.
+
+8.9 Class T8: Time escrow (procedural instrument)
+
+Escrow preserves disputed credits, debits and reserved actions while an authorized dispute is reviewed. The amounts cannot be applied while contested, and an unresolved case does not permit the withholding of ordinary service. Time escrow is accounting preservation, not an obligation for goods to remain physically held.
+
+8.10 Class T9: Controlled processing-target adjustment (supplemental option)
+
+Tecunia may recognize reversible changes to a target within a truly additional voluntary service schedule, only after independent legal clearance, measured capacity proof and explicit adoption in the MAS. An adjusted target shall remain no slower than the ordinary lawful service tier. It shall not extend any statutory maximum, service entitlement or separately committed expedited deadline; it shall not be treated as an instruction to postpone ready decisions. Such adjustment is reserved for capacity management within the additional tier, not deliberate punishment by general delay. If the legal and operational prerequisites cannot be demonstrated, the class remains disabled and agency remediation or verified facilitation shall be used instead.
+
+8.11 Prohibited instruments
+
+Prohibited actions include artificial holding periods, quotas on lawful release, systematic delay of goods on origin alone, relaxation of safety checks in return for credits, retaliation against complainants, new monetary fees or penalties computed from TUs, preferential release irrespective of lawful risk rules, automatic extension of an ordinary queue baseline, and forcing a regulator to approve an application because a time entitlement exists. No national debt may be collected directly from a trader or employee.
+
+======================================================================
+9. CAPS, PROPORTIONALITY AND QUEUE PROTECTION
+======================================================================
+
+9.1 Separate caps
+
+Tecunia distinguishes four separate constraints: the per-incident certification cap in Section 5; the prospective reward issuance envelope; the operational capacity cap on simultaneously active allocations; and service protection limits on each individual action. An operational cap shall not extinguish a finally certified liability. The overflow reserve is the unallocated portion of liability beyond feasible active capacity; it does not itself accelerate, delay or bill any trader.
+
+9.2 Approved workload and safe capacity
+
+Each participating delivery authority shall set its incremental capacity using documented staffing, lawful working hours, system throughput, normal demand, risk mix, existing performance commitments and a reserve for ordinary operations. The pilot starting point is a maximum of 10 TUs per affected scope per month, with an aggregate authority limit determined in the capacity schedule. A credit activation and a debit restoration activation compete for the same capacity if backed by the same resource; neither may be allocated twice. The actual ceiling shall be the lesser of the initial planning cap and verified safe capacity.
+
+For an approved activation x in scope q:
+
+  x <= amount eligible and unreserved
+  x <= applicable per-scope remaining authorized capacity
+  x <= remaining shared authority capacity
+  x <= amount consistent with ordinary queue and legal safeguards
+
+A certified debit may remain in V until an appropriate action can be assigned. At each subsequent monthly cycle the JTS shall report the outstanding active and overflow amounts, their vintages, blocked reason and next proposed checkpoint.
+
+9.3 Performance protection thresholds
+
+The original concept's 50% acceleration limit is retained only as an initial planning constraint on ambitious output-based targets, not a minimum duration for completing work. The initial scheduled target improvement for Class T2 shall not exceed 50% of the ordinary reference interval absent specific independent capacity validation and legal approval. A ready lawful decision may always be delivered earlier. The original 200% ceiling on total processing time is not adopted for ordinary queues, because even a nominal upper bound could permit deliberate delays or violate pre-existing obligations. Class T7/T9 adjustments may never exceed the protected ordinary tier, and their duration shall initially be no more than one month per authorization. A repeat requires a fresh impact and necessity finding.
+
+The MAS shall define no-material-degradation tolerances for ordinary service, backlog, safety and quality before activation. An absolute legal deadline breach caused by an activation shall not be acceptable regardless of statistical tolerances. As an initial monitoring rule, flag an ordinary on-time-rate deterioration of more than two percentage points or an ordinary 90th-percentile active-time deterioration exceeding 10% relative to a case-mix-adjusted reference, if the change plausibly relates to the activation. The flag triggers immediate investigation and protective action rather than an automatic finding of culpability. An attributable material safety or rights harm triggers immediate suspension without waiting for statistical significance or a quarter-end review.
+
+9.4 Economic and distributional proportionality
+
+Before activation, assess the expected and plausible adverse effects by queue, affected businesses, product perishability, time sensitivity, seasonality, border community exposure, integrated supply chains, small and medium enterprise burden, and available alternatives. Results shall be expressed in observed time outcomes, workload and qualitative or appropriate quantitative impact indicators. If a monetary impact estimate is collected for evaluation, it remains an impact metric, not a TU exchange rate.
+
+No Party shall pursue a time adjustment when a materially less disruptive corrective modality can achieve the same verified objective. Assess actual outcome after activation, not merely the formal symmetry of the scoring table. Bilaterally identical TU rules may have different real burdens in different operating environments; calibration and capacity schedules shall address those differences transparently.
+
+9.5 Overflow and prolonged liabilities
+
+An unallocated reserve remains payable through verified corrective performance. Quarterly reserve review shall determine whether the responsible authority has an achievable plan, lawful resources, and suitable milestones. A material reserve without a feasible plan for two consecutive quarters requires senior administrative review and an agreed substitution proposal. Persistent refusal, unsafe burden or a systemic inability to discharge shall trigger ministerial review and possible recourse under the parent agreement. No indefinite degradation of service, unbounded daily penalties, compulsory cash settlement or automatic forfeiture may result from inability to discharge. Authorized settlements shall be reasoned, public in aggregate and protective of the accountable purpose.
+
+======================================================================
+10. RESTORATION AND REDEMPTION
+======================================================================
+
+10.1 Corrective plan
+
+A Party with an outstanding debit shall be offered a practicable restoration route. Where a systemic, intentional or repeated failure is certified, the responsible authority shall propose a corrective plan within twenty business days of final certification. Smaller liabilities may use a standing schedule of proportionate actions. A plan shall identify causes, affected scope, responsible officials, corrective tasks, target outcomes, time and capacity valuation, dependencies, protection checks, evidence, milestones and completion date. Neither the liable authority nor the complaining Party may alone declare discharge.
+
+The JTC shall approve plans by the adopted rules; where agreement is blocked, a VO may determine conformity with an existing restoration template and refer unresolved policy or legal matters to the panel. Infeasible or unrealistic requirements shall be substituted under Section 9.5, not ordered simply because an abstract ledger balance exists.
+
+10.2 Measured restorative work
+
+An accepted restorative action shall reduce D by the eligible verified amount under its elected valuation route, subject to its authorized allocation and the outstanding vintage. Eligible hours shall be supported by staffing or system records, independently attested task completion and a documented relationship to the originating failure. Verified outcome improvements shall be compared with the approved reference, adjusted by the pre-agreed method for workload and case mix. A reduction may be partial. Unperformed tasks, clock time alone and promises shall not extinguish obligations.
+
+10.3 Corrective completion supplement
+
+Completion of a JTC-approved comprehensive remediation plan may discharge up to 50% of the remaining liability associated with that plan, where an independent officer finds that the root cause was corrected, agreed controls function as intended and performance has returned to the committed level. This is a separate, discretionary outcome-based settlement supplement, not automatic reward credit or double valuation of the hours already counted under Section 10.2. The plan must have prospectively identified the supplement's conditions and maximum value; approve only a residual proportionate to distinct verified durable outcomes. Cap the amount at the residual liability, and document why any original corrective purpose is achieved.
+
+10.4 Training and cooperation
+
+An approved targeted training or technology-sharing session may discharge up to 1 TU for accepted deliverables of a standard eight-hour-equivalent qualifying engagement, or a separately calibrated outcome value. Several short segments may be aggregated only as one declared milestone without duplication. Mere attendance, routine orientation, ceremony or unrelated technical presentations do not qualify. The original draft's idea of one TU per verified session is preserved as an eligibility cap for a reference engagement, rather than treating any session length as a full day.
+
+10.5 Sustained clean performance
+
+Two consecutive complete clean quarters in the affected scope following validated remediation may discharge a remaining low-severity liability through a certified outcome settlement where all mandatory controls function, quality and reporting are acceptable, no material repeat violation remains unresolved, and the residual is not attributable to outstanding intentional misconduct. A clean quarter requires sufficient evidence; an unobserved or under-sampled period does not qualify. For serious or systematic cases, clean performance is a necessary input to a reasoned settlement but shall not automatically cancel the entire D04/D05 liability. The officer shall establish that the residual purpose of liability is satisfied and record a transparent decision.
+
+10.6 Earn-back and step-back coordination
+
+Restoration milestones may be staged: initial acknowledgment and containment, correction of the root cause, independently verified operation, sustained performance, and final discharge. Service benefits may be reinstated following independently verified fulfillment of the original lawful eligibility criteria, regardless of whether every unrelated debt is discharged. Where a separate proportional enforcement mechanism applies, step-back or earn-back may reflect accepted Tecunia outcomes only through the adopted coordination rule and without counting the same corrective action twice.
+
+10.7 Reopening, failure and fairness
+
+If a purportedly completed milestone is later shown to be fraudulent or materially incorrect, a reasoned correction shall reinstate only the unsupported discharged amount and preserve the audit chain; a distinct D05 finding may be assessed where its elements are proved. Ordinary recurrence after legitimate closure shall be treated as a new event, not retroactive invalidation absent evidence. Good-faith unsuccessful restoration shall release incomplete reservations back to V and lead to plan revision; no amount shall be considered discharged solely because a planned date passed.
+
+======================================================================
+11. ESSENTIAL-GOODS, RIGHTS AND SAFETY FIREWALL
+======================================================================
+
+11.1 Mandatory protections
+
+No Tecunia action shall interfere with lawful access to emergency medical goods, life-sustaining supplies, time-critical food or feed, disaster response equipment, public health measures, critical infrastructure repair, or other designated protected functions. The initial list shall be set by the competent authorities in the MAS and expanded where a protected need is demonstrated. Essential-goods status shall be determined under transparent, administrable product and end-use criteria; emergency eligibility may be provisionally recognized and reviewed. Perishability, urgent clinical or public safety need, and interruption of a critical supply chain shall govern operational protective decisions where classification alone is inadequate.
+
+The firewall protects ordinary service for all goods; the special essential-services route imposes additional precautions. It does not eliminate lawful sanitary, phytosanitary, safety, security or other necessary checks. It does not confer automatic release rights.
+
+11.2 Treatment of violations involving protected functions
+
+Verifiable administrative violations involving protected goods may be recorded and scored pursuant to the MAS. Direct deprivation of their facilitation services, diversion of protected capacity, or a delayed processing instrument is prohibited. Use agency-focused corrective performance, directed verification and independent ministerial escalation, where indicated. Where remedial work would conflict with a protected service, schedule a substitute or preserve the liability in the reserve. No emergency exemption creates an unreviewed right to falsify records or obstruct lawful oversight.
+
+11.3 Non-discrimination and third-party protection
+
+Service eligibility shall be objective, transparent and consistent with applicable treaty and domestic requirements, including legitimate risk, completeness, published service conditions and authorized operator status where applicable. A sovereign credit position shall not be substituted for those requirements. Benefits may be delivered through mutually approved infrastructure, process reform or capacity improvements available to otherwise eligible users when country-specific treatment would be unlawful. Non-participating countries, businesses and consumers shall not be exposed to intentional degradation of their ordinary service to finance a bilateral benefit.
+
+11.4 Individual recourse and immediate protective orders
+
+Any affected trader may request correction of an improper action through the designated contact and relevant existing remedies. The competent process owner shall immediately address credible risks of imminent essential-goods delay, safety harm or deprivation of a legal right. A temporary protective order may suspend the affected Tecunia action pending review, with notification to both NTRs and a documented decision within two business days where practicable. The VO or panel may recommend or order action within its adopted remedial authority, but cannot override a lawful substantive regulator determination. Protection shall not require the trader to await interstate dispute settlement.
+
+11.5 Workforce and process integrity
+
+Restoration and acceleration shall respect applicable employment, health and safety, staffing and cybersecurity requirements. A service target shall not encourage an employee to skip required checks, misclassify risk, close an unfinished record or discourage complaints. Staffing claims shall be supported by genuine resource allocation and not unsafe or unfunded overtime. No agency employee incurs a personal TU debt.
+
+======================================================================
+12. EMERGENCIES, EXCEPTIONAL CIRCUMSTANCES AND CONTINUITY
+======================================================================
+
+12.1 Exceptional circumstances
+
+A natural disaster, severe infrastructure disruption, declared public health emergency, major cyber incident or comparably exceptional event may justify a temporary emergency protocol when it directly affects a covered service and is outside the responsible authority's reasonable control. The affected Party shall promptly notify the other NTR and the JTS, providing the affected queues, causal nexus, expected period, risks and planned mitigation, normally within five calendar days where practicable. An immediate protective suspension may be made by the competent authority, followed by independent review.
+
+12.2 Scope and duration
+
+An emergency hold shall be specific to the affected scope and interval. To excuse missed-deadline accrual, the Party shall show that the failure was materially caused by the exceptional event despite reasonable mitigation. A routine capacity problem, foreseeable seasonal demand or ordinary reporting backlog does not automatically qualify. The JTC or VO acting under adopted rules shall confirm, modify or reject the hold. Initial recognition shall last no more than thirty calendar days without reassessment. Renewals require recorded evidence and a recovery plan. Existing certified balances and liability history shall not be erased.
+
+During a recognized hold, suspend affected activation commitments where their continuation is unsafe or infeasible; pause only the specific performance-debit clock that cannot fairly be applied; maintain evidence and protected services as far as reasonably possible; and continue verification of unrelated conduct. Any allegation of deliberate misuse of the emergency or record destruction shall be evaluated separately.
+
+12.3 Continuity of information systems
+
+Each NTR and the JTS shall maintain replicated records, protected signing credentials, documented recovery procedures, continuity contact lists and a manual intake mode. Recovery objectives shall be defined in the technical schedule and tested at least annually. Initial targets for the ledger service are a twenty-four-hour recovery time objective and a recovery point objective not exceeding the previous signed daily snapshot, with reconciliation of later entries from authenticated submission receipts. A service interruption shall not itself suspend lawful trade operations.
+
+During ledger unavailability, register evidence in an approved signed continuity log and issue a unique submission receipt. Do not activate new uncertified adjustments offline. On recovery, compare national records, identify missing or conflicting events and replay verified entries idempotently. Disputed entries remain quarantined without rejecting a trader's ordinary service.
+
+======================================================================
+13. CHALLENGES, TIME ESCROW AND APPEALS
+======================================================================
+
+13.1 Grounds and filing
+
+A Party may challenge scope, classification, attribution, evidence completeness, rule interpretation, calculation, procedure, protected-service impact, delivery verification or the propriety of a settlement decision. A challenge shall identify the contested amount or action, relevant rule, and requested resolution. First-instance representations are submitted within the response window in Section 7; appeals are lodged within ten business days after service of a VO determination, or within the prescribed review window for an administrative finding. A limited extension may be granted for demonstrated access or procedural fairness concerns.
+
+13.2 Operation of escrow
+
+A contested candidate credit or debit shall remain non-spendable and non-activatable in E_C or E_D until resolved. A contested restoration claim shall not reduce D until confirmed; the disputed allocation is held within A unless released by a reasoned order. A contest concerning delivery or an already active action shall not retrospectively remove ordinary service or undo completed lawful service. A prospective disputed activation may be stayed while the undisputed balances remain usable. Identify the exact component stayed, the reason and status of related reservations. Escrow is not a sanction and does not establish the merits of the claim.
+
+13.3 Appeal panel procedure
+
+The JTS shall assign the appeal panel within five business days of a complete appeal, using the independence and fallback appointment rules in Section 3. Parties shall receive a fair opportunity to address relevant evidence and protected summaries. The panel shall normally determine the appeal within thirty business days of constitution, with a single reasoned extension of up to fifteen business days if necessary. Corrections to material calculation errors may be made through expedited consent or independent verification, without depriving either Party of its review rights.
+
+The panel may confirm, vary, reverse, remand, or direct a compensating entry within the method's adopted authority. Where a novel legal issue cannot be resolved in that authority, the panel shall identify the issue and refer it to the relevant parent-agreement mechanism, preserving the disputed amount under an appropriate hold. No default judgment shall automatically establish an intentional violation from silence alone.
+
+13.4 Finality, corrective reversal and prior deliveries
+
+After final decision, the JTS shall implement the prescribed entries once, release escrow and notify both NTRs. If a credit was erroneously awarded but remains unused, reduce the unused amount after review. If an erroneous award has already been lawfully delivered, record the actual service as historical fact; do not retroactively delay shipments, penalize innocent recipients or fabricate a negative credit liability. A recovery plan may offset future otherwise earned credits under a specific final ruling or approved settlement, with a separately recorded recovery balance and no duplicate recovery. A proven unsupported restoration shall reinstate the unsupported debit under Section 10.7.
+
+Where a wrongful operational application materially harms a trader, promptly discontinue it and refer applicable relief to the competent legal authority. TUs do not establish or limit a trader's claim for compensation under applicable law.
+
+13.5 Delay in adjudication
+
+Missed adjudication deadlines shall be flagged and explained. A party's failure to appoint, produce evidence or attend shall invoke published fallback procedures, not allow an indefinite veto. Escrow shall be reviewed every thirty business days while outstanding, and extensions shall separately address urgency, interim protection and any obstruction allegation. Time held in escrow shall not fade, accrue interest or automatically become an adverse finding.
+
+======================================================================
+14. PUBLICATION, TRANSPARENCY AND INFORMATION GOVERNANCE
+======================================================================
+
+14.1 Public reporting
+
+Quarterly reports shall publish national and sufficiently aggregated scope-level totals for certified awards, certified debits, reserves, pending reward rights, amounts held in escrow, implemented activation classes, verified discharge, cumulative vintages, baseline and performance summaries, unresolved disputes by status, protective suspensions, corrective plans and notable changes. Provide English and French public summaries and any other language versions required by an adopting arrangement. Demonstrate traceability between opening and closing balances. Timely public notices shall describe changes affecting lawful service conditions before they take effect.
+
+14.2 Confidential records
+
+Underlying identifiable shipment, personal, commercially sensitive, law-enforcement, security and legally privileged information shall remain protected in accordance with applicable law and adopted data-sharing agreements. Limit data to the minimum necessary for verification; use aggregate or pseudonymous evidence where practicable; and prohibit secondary commercial or unrelated surveillance use. Public disclosure shall be suppressed or aggregated where small cells or unusual facts would expose confidential persons or trade details.
+
+14.3 Evidence integrity and access
+
+The system shall employ authenticated submissions, trusted timestamp procedures with clock synchronization and recorded time zones, role-based access, signing or equivalent authenticated integrity controls, immutable logical audit history, encrypted transport and storage, separate key custody, dual authorization for sensitive changes, and logging of administrative access. Retention and deletion rules shall recognize legal obligations, purpose limitation and the No-Fade requirement to retain sufficient evidence for outstanding matters. A digest or signature verifies integrity or provenance of a record, not truth of its underlying claim.
+
+An approved evidence repository identifier may point to a protected national record rather than requiring all raw data to cross a border. Independent officers shall receive lawful access to sufficient relevant material, or a documented protected verification route. Where restrictions prevent adequate adjudication, the officer shall state the limitation and refrain from certifying unsupported allegations.
+
+14.4 Retention and legal holds
+
+Ledger amounts and essential certified decision records shall be preserved until discharge and through an adopted audit retention period. The initial design target is at least seven years after final closure for non-personal ledger and decision records, subject to lawful retention requirements; identifiable source records shall follow lawfully agreed shorter or otherwise necessary retention schedules. Records relevant to unresolved litigation, appeal, independent review or correction shall be subject to lawful preservation holds. Where source data must be deleted, maintain appropriate non-identifying decision evidence and integrity references where permitted. No-Fade is not a license to retain personal data indefinitely.
+
+======================================================================
+15. AUDIT, ASSURANCE AND ANTI-GAMING CONTROLS
+======================================================================
+
+15.1 Assurance programme
+
+Quarterly Time Audits shall reconcile national submissions and the joint ledger, sample authoritative source cases, test baseline calculations, review candidate-event classification and independence, examine restorative deliverables, and check permitted service outcomes against ordinary queue protection indicators. An annual independent audit shall additionally test role segregation, signing and access controls, duplicate detection, cohort completeness, scoring consistency, data protection, emergency logs, appointment independence and capacity calibration. Reviewers shall test both positive and negative findings.
+
+15.2 Measurement manipulation
+
+The audit shall specifically seek evidence of strategic reclassification, selective reporting, anomalous clock starts or pauses, service denominator changes, early closure of incomplete cases, late reporting, rejection of legitimate applications to improve performance, artificial creation of overdue work, inflated staffing attestations, unusual shifting of workloads to excluded queues, and artificial baseline deterioration. Where an indicator reveals a credible anomaly, preserve source evidence and refer for review; do not equate anomaly detection to intent.
+
+Maintain stable cohort definitions and reconcile intake, completions, cancellations, transfers and open cases. Changes to measurement software shall be versioned, independently tested and announced where material. An audit shall compare decisions and actual case outputs rather than relying solely on dashboard metrics.
+
+15.3 Institutional manipulation
+
+Neither Party may prevent final certification by refusing to approve routine administrative steps, instruct its agency to disregard a certified action, retaliate against a source of verified evidence, or use the annual review to renegotiate a final finding. The independent referral rule, escrow process and fallback roster protect against procedural deadlock. A sustained refusal to carry out a final ruling shall trigger a documented ministerial escalation and any available parent-agreement remedy. Tecunia does not assume an adjudicator has coercive sovereign enforcement powers beyond the adopting instrument.
+
+15.4 Reconciliation of shared capacity
+
+Capacity shall be reconciled against both normal operations and all other credited programmes, including automation, trusted-trader, customs modernization and agency workforce initiatives. Hours, system outputs and service improvements shall carry unique evidence identifiers; a resource committed to one activation shall not back another simultaneously. Claimed reductions in delay shall be independently tested against the approved counterfactual or benchmark and not merely the passage of an activation window.
+
+15.5 Confidential complaints and review
+
+The JTC shall maintain a confidential channel for employees, traders and affected stakeholders to report improper service manipulation, unsafe pressure or ledger misconduct. The channel shall preserve rights and confidentiality within applicable law and avoid exposing trade participants to adverse treatment for good-faith complaints. The NTRs shall report the follow-up status in aggregate; audit findings alleging deliberate misconduct shall follow due process, not substitute anonymous accusations for proof.
+
+======================================================================
+16. INTEGRATION WITH OTHER TRADE INSTRUMENTS
+======================================================================
+
+16.1 Relationship to the reference interim agreement
+
+Tecunia may be incorporated as a dedicated chapter, protocol, annex or standalone companion instrument. The adopting text shall define the commitments within its verification mandate, the legal hierarchy, its authorized institutional powers, access to data, enforcement and dispute interfaces, withdrawal, and funding. Neither the specification nor an operational schedule purports to amend CUSMA, WTO commitments or domestic legislation by implication.
+
+16.2 Complementarity
+
+Tecunia addresses administrative performance, evidence of compliance and corrective service improvements. It may complement a framework using proportionate trade adjustments, tariff standstill, step-back and earn-back, or other independently adopted instruments, including a future NAESTMA-style architecture. Not all trade disagreements are reducible to administrative time. Substantive market-access disputes, tariff disputes and legal-policy disagreements ordinarily remain within their applicable mechanisms unless an explicit associated administrative commitment is included here.
+
+16.3 Coordination and no duplicate remedies
+
+On intake, assign an underlying causal incident identifier and ask whether a concurrent dispute, service guarantee, administrative remedy or another treaty procedure concerns the same conduct and remedial effect. A coordination register shall specify each authority, issue, status, relief and overlap. Parallel fact-finding or different non-overlapping remedies may be permitted by governing rules. The Parties shall designate a lead coordinating authority and prevent two systems from counting the same completed remediation, award or time-related obligation as separate discharge unless the effects are genuinely distinct.
+
+A final decision under another competent instrument may be given effect as specified by the adopting text; Tecunia shall not contradict a binding legal determination within its applicable scope. If a conflict between obligations cannot be reconciled, suspend the conflicting implementation action, seek the authorized legal determination and preserve valid accrued ledger claims pending resolution. No Party may rely on a proposed Tecunia sanction to evade existing obligations.
+
+16.4 Escalation ladder
+
+Level 0: Monitoring, dialogue, service correction and voluntary disclosure.
+Level 1: Final ordinary TU certification and scheduled corrective performance.
+Level 2: Mandatory root-cause restoration plan, enhanced evidence verification and independent checkpoints.
+Level 3: Ministerial review for persistent systemic misconduct, obstruction, unresolved overflow or grave impact.
+Level 4: Referral to a separate legally available dispute or enforcement mechanism, where its independent prerequisites are satisfied.
+
+Progression shall be based upon severity, persistence, rights and available remedies, not merely a large ledger number. A D05 finding ordinarily triggers Level 3 review directly. Nothing in this ladder authorizes automatic tariff escalation, retaliation or a conversion into financial penalties.
+
+======================================================================
+17. CONTINUOUS REVIEW, ROLLING HORIZON AND NO-FADE
+======================================================================
+
+17.1 Continuous operational horizon
+
+Upon entry into force, the Parties shall establish a continuously renewing twenty-four-month operational planning horizon. On each twelve-month anniversary of entry into force, the end date of that horizon SHALL advance automatically by twelve months, whether or not the annual review has been completed or the Parties have issued a joint finding. The horizon is a resourcing, scheduling, calibration and review tool. It is not an expiration date, condition precedent to continuation, or compulsory renegotiation deadline.
+
+If entry into force occurs on Date X, the initial planning horizon ends at X plus 24 months; on the first anniversary it extends to X plus 36 months; on the second anniversary it extends to X plus 48 months, and so on. This structure does not require a renewed act of consent to keep previously adopted provisions operating. Calendar adjustments for non-existent anniversary days shall be specified in the adopting instrument.
+
+17.2 Mandatory reviews without a renewal veto
+
+The JTC shall conduct a performance and implementation review every twelve months and an enhanced structural evaluation every twenty-four months. The enhanced evaluation shall assess whether processing-time variation, ordinary deadline performance, root-cause recurrence, outstanding reserve age, burden, safety, distributional outcomes and institutional reliability have improved relative to a comparable pre-deployment reference. Methods, uncertainty, case mix, external events and alternative explanations shall be disclosed. Neither temporal variance reduction alone nor a single composite score shall decide continuation.
+
+An adverse assessment shall trigger a corrective programme, targeted suspension, independent expert review or proposed amendment as appropriate. Failure to reach agreement, complete a review or publish outcomes shall not terminate the method, reset balances or deprive either Party of accrued rights. Where a review cannot be jointly completed, each delegation may publish its reasoned position, and the JTS shall publish the uncontested facts and the status of unresolved issues.
+
+17.3 No-Fade clause
+
+Neither a certified credit, a certified debit, an activation reservation, a pending qualifying reward allocation right, an unresolved verification proceeding, a valid restoration obligation, nor an applicable enforcement or dispute mechanism shall expire, diminish, reset, be deliberately made unenforceable or disappear solely because of the passage of time, fiscal-year transition, renewal horizon, administrative turnover, changes in political leadership, delay of review or failure to reach consensus.
+
+No-Fade shall protect the legal and accounting continuity of obligations; it shall not preserve a proven invalid transaction, impose an indefinite repeat multiplier, forbid a lawful settlement, override a binding legal ruling, replace applicable evidence and data-protection obligations, or require continuation of an unsafe or unlawful operational adjustment. A protective suspension, change in remedy modality or revision of a baseline shall not itself extinguish a valid outstanding amount.
+
+Only the following may alter or close an amount: verified application or restoration, final correction or appeal, authorized settlement or waiver, lawful recovery offset where applicable, or certified successor transfer. Any alteration shall preserve the reasons and original transaction lineage. No annual reset is permitted. Pre-existing time limits on initiating events, appeal filing, scheduled service actions and defined repeat multipliers remain enforceable; they may not operate retroactively to erase valid unresolved accounts.
+
+17.4 No unilateral amendment and prospective calibration
+
+Changes to credit prices, incident severity tables, baseline schedules, scope or permitted applications require agreement of the Parties, independent technical and legal review and published effective dates. Adopt changes prospectively. New methodology may be tested in shadow mode without changing the legal character or value of pre-existing obligations. Existing actions may be substituted where the old action has become unlawful, unsafe or infeasible, without automatic discharge.
+
+17.5 Prohibition of strategic expiration
+
+Neither Party may cite an approaching review, the end of a fiscal period, a planned withdrawal, a pending change of government, or negotiation of a successor arrangement as justification for withholding performance reports, impeding certification, postponing otherwise valid restoration or treating a pending matter as closed. An independently established instance shall be evaluated under the relevant reporting, cooperation or obstruction rule, not by an automatic political penalty.
+
+======================================================================
+18. WITHDRAWAL, SUCCESSION AND TRANSITIONAL SETTLEMENT
+======================================================================
+
+18.1 Orderly sovereign withdrawal
+
+Either Party may withdraw on not less than 180 calendar days' written notice to the other Party and the JTC, or such different period expressly fixed in the adopting instrument. Withdrawal is not contingent upon obtaining unanimous consent to exit or upon a balance reaching zero. It shall terminate new prospective obligations on its effective date except as otherwise expressly agreed. Activities during the notice period remain within the existing rules, subject to protective limitations.
+
+18.2 Cut-off and reconciliation
+
+On notice of withdrawal, registrars shall compile a joint inventory of certified accounts, pending applications, disputed entries, unfinished restoration, claims based on pre-effective-date conduct, and reserved credit delivery. Continue ordinary service and lawful operations during the notice period. On the effective date, freeze the opening exit snapshot and prohibit posting of new merits-based claims for post-withdrawal conduct under this instrument. Pre-effective-date events duly reported during participation, and later-discovered material pre-effective-date events filed within the agreed sixty-calendar-day transition reporting window, may proceed to determination. The adopting instrument may expressly preserve a narrowly defined longer discovery process for proven concealed fraud, consistent with applicable law and due process.
+
+18.3 Settling accrued liabilities
+
+The withdrawal notice shall initiate a transitional settlement plan within thirty calendar days. Outstanding certified debits, earned credits, pending reward rights and timely pre-effective-date claims shall survive to the extent provided in the adopting instrument's express survival clause. The Parties shall prefer feasible completion before withdrawal; remaining accounts may be settled through agreed, lawful non-monetary performance, recognized discharge, substituted service measures, express waiver, or successor transfer. Settlement does not authorize continuing ordinary processing adjustments after the effective date against a withdrawing Party's non-consenting traders.
+
+Agree an initial post-withdrawal reconciliation period of twelve months, with reviews every ninety days. At the end of that period the Parties shall identify all residual matters and invoke any preserved dispute and settlement mechanism. Residual amounts are not automatically forgiven. The method cannot compel post-withdrawal performance beyond the survival terms and lawful authority agreed at adoption. If no lawful operational remedy remains, the surviving obligation is a matter for the expressly preserved settlement/dispute process, not a basis for unbounded penalties or denial of the withdrawal right.
+
+18.4 Exit records and institutional survival
+
+The ledger custodian, protected evidence access, independent verification and appeal roster and reconciliation functions necessary to close pre-withdrawal matters shall continue for the defined settlement period and unresolved matters as lawfully agreed. Finance and staffing for these functions shall be addressed before entry into force. Both Parties shall retain signed reconciliation copies and evidence needed for review; publication shall continue in aggregate while surviving balances are unresolved.
+
+18.5 Successor arrangements
+
+If Tecunia is incorporated into a broader or replacement arrangement, the Parties shall adopt a migration schedule specifying mapping of scopes, TU treatment, surviving commitments, adjudicator authority, evidence custody, credit capacities and effective time. Transfer outstanding amounts at their existing certified value unless a reasoned jointly authorized equivalence or settlement is approved. Reconcile old and new snapshots, prevent duplicate activation and provide parties an opportunity to challenge erroneous mappings. If the successor fails to enter into force, the existing method continues under its rolling horizon until lawfully amended or withdrawn.
+
+======================================================================
+19. IMPLEMENTATION, PILOT AND ACCEPTANCE GATES
+======================================================================
+
+19.1 Phase 0: Institutional and legal preparation (indicative months 0-3)
+
+Adopt the scope and legal instrument; appoint the JTC, NTRs, officers, and panel roster; agree on official languages, procedural calendars, appointments and funding; complete rights, data, workforce and legal assessments; and identify service owners and historical evidence availability. Inventory existing commitments and potential duplicate remedy routes. No operational activation may occur before the competent authority has confirmed the legal and process prerequisites.
+
+19.2 Phase 1: Measurement and shadow ledger (indicative months 3-6)
+
+Select a small number of administratively comparable low-risk queues, such as acknowledgement of eligible complete permit applications, defined administrative enquiry handling, or non-sensitive document interoperability tasks. Establish at least a ninety-day shadow dataset, compare with historical seasonal data, test classification and evidence access, calibrate candidate scoring bands and capacity equivalences, and run synthetic disputes. Shadow credits and debits have no binding legal effect and shall be conspicuously labelled as such. They shall not be retroactively converted into live liability merely because the pilot succeeds.
+
+19.3 Phase 2: Restricted live pilot (indicative months 6-12)
+
+After affirmative adoption and independent gate review, enable a limited live MAS for proven measurement scopes. Use only positive facilitation and accountable agency improvement/verification modalities (T1-T6), together with time escrow (T8). Do not enable T7 or T9. Set modest, independently supported credit envelopes and liability activation ceilings. Protect essential functions from adverse application, monitor weekly for harm and audit at quarter-end. Publish actual results and lessons, including negative or inconclusive outcomes.
+
+19.4 Phase 3: Expansion and consolidation (indicative months 12-24)
+
+Expand only to scopes satisfying all activation and acceptance gates, including cross-border capacity and legal clearance. Review baseline ratcheting, recurrence, overflow sustainability, fairness, resource constraints and possible integration with other instruments. Any test of T7/T9 requires a separate negotiated decision after full assessment; they are not necessary for successful Tecunia deployment. Where a process fails measurement gates, continue observation without artificial certification until corrected.
+
+19.5 Mandatory acceptance gates
+
+G1 Legal authority: Written determination from both competent national authorities that the specific covered commitment, scoring mechanism, verification powers and proposed remedy are lawfully authorized, including applicable international obligations and individual rights.
+
+G2 Measurement reproducibility: Stable queue definitions, deadline cohort, clock rules, sample sufficiency and evidence access. Independent recomputation agrees with ledger calculation within the exact declared rounding convention.
+
+G3 Resource and protection feasibility: Verified capacity, protected ordinary throughput, essential-goods firewall, risk and workforce checks, and operational stop conditions.
+
+G4 Institutional independence: Functioning appointment, conflict and fallback procedures tested in contested and deadlocked cases.
+
+G5 Ledger controls: All applicable Annex G conformance cases passed, including duplicate prevention, escrow, nonnegative accounts, fiscal carryover, correction, outage recovery and migration simulations. Public reports reconcile to the signed snapshots.
+
+G6 Stakeholder and impact readiness: Review of trade participant impacts, transparent eligibility, complaint channel, and documented protective intervention tests.
+
+G7 Monitoring and closure: Approved indicators, incident channels, after-action evidence, redemption path, scheduled audit and verified rollback or substitution procedures.
+
+Failure of a mandatory gate prevents live activation of the affected scope. It is not a finding that the overall concept has failed. Correct the deficiency, re-test and document the decision.
+
+======================================================================
+20. PERFORMANCE ASSESSMENT AND ADAPTIVE GOVERNANCE
+======================================================================
+
+20.1 Core evaluation measures
+
+Report quarterly and assess annually, by scope and country, at least:
+
+(a) Ordinary service on-time percentage, active and gross elapsed time distribution, and overdue age/volume, with comparable seasonality and risk mix.
+(b) Baseline-adjusted processing time variation and dispersion, not just average speed.
+(c) Material violations and recurrence, including number of affected cases and separate impact metrics.
+(d) Certified TU awards, debit accrual, discharge, holds, aged reserve, pending rewards, and median time to activation or restoration.
+(e) Accuracy and timeliness of event intake, verification, appeal, reconciliation and disclosure.
+(f) Authorized activation performance and the attributable resource burden, including unmet credit delivery.
+(g) Safety, rework, complaints, protected-goods incidents, non-discrimination and ordinary-queue degradation.
+(h) Corrective durability, evidence quality, implemented improvements and cross-border service participation.
+
+Never judge performance solely by TU issuance or the apparent national net balance. A high number of credits may reflect broad scope or generous scoring, while a high debit balance may reflect greater detection rather than worse actual conduct. Show raw volumes and normalized indicators, measurement changes, missing data and uncertainty.
+
+20.2 Comparative design
+
+Where practical, use before-and-after data and comparable non-activated cohorts, stratified by workload, season and risk. Preserve baseline versions and distinguish observed association from causal attribution. A simple reduction in average time does not prove that Tecunia caused it. The enhanced review shall examine counterfactual limitations and attributable effects. An independent evaluation team may recommend a larger or longer pilot where evidence remains inconclusive.
+
+20.3 Review triggers
+
+Immediate targeted review is required for credible protected-service harm, loss of evidence integrity, activation-induced ordinary service failure, misapplication, flawed calibration or an adjudicative independence defect. Two consecutive quarters of unresolved material reserve growth, unallocated reward backlog, insufficient measurement coverage, or deterioration in comparable ordinary service shall trigger a revised plan. Triggers lead to investigation, suspension or amendment as warranted, not automatic expiry of the method or forfeiture of balances.
+
+20.4 Design change and versioning
+
+The JTC shall maintain a version history, change request register, published adoption dates, compatibility assessment and migration notes. Changes shall identify affected invariants, impacted schedules, rule identifiers and conformance tests. Revision identifiers shall be included in certified records. The v1.0 default parameters are hypotheses suitable for calibration and may be revised without discarding the accounting architecture, subject to the No-Fade rule and prescribed legal adoption.
+
+======================================================================
+21. WORKED SCENARIOS
+======================================================================
+
+All examples are illustrative calculations using the v1.0 initial parameters. They assume valid adoption, final certification, adequate evidence and capacity unless otherwise noted. Numerical performance, workloads and agencies are hypothetical and are not representations of actual Canadian or American border performance.
+
+21.1 Original thirty-deadline example, reconstructed
+
+The accountable authority of Party A misses thirty individual, unrelated deadlines among 1,000 comparable due certification cases; the evidence establishes no correlated common cause or qualifying systemic incident. Thirty distinct D01 events each score 1 TU. Separately it misses a material required data report, yielding 2 TUs under D02. The total certified debit is 32 TUs: 30 in the certification queue and 2 in the data-reporting scope. In another queue it achieves a verified 96% on-time result with sufficient cases and quality, earning 3 TUs under C02 in its approved reward account.
+
+  C = 3 TUs
+  D = 32 TUs
+  B = 3 - 32 = -29 TUs
+  Initial activation A = 10 TUs (certification restoration)
+  Overflow/unallocated V = 32 - 10 = 22 TUs
+
+The national net position of -29 is informational only. It neither erases any debit nor automatically extends certification times. If the certification service includes time-critical meat or food shipments, its protected processing obligations remain intact.
+
+Party A deploys an approved, incremental backlog and root-cause correction project with a planned capacity of 80 eligible reference hours (10 TUs). After independently verified delivery of 64 eligible hours (8 TUs) and its agreed interim deliverables, the restoration entry reduces active A and total D by 8.
+
+  C = 3; D = 24; A = 2; V = 22; B = -21.
+
+The undelivered 2 TUs remain reserved until delivery or release. No other part of the debt disappears. If the action terminates and the 2 TUs are released, A becomes 0 and V becomes 24 with D unchanged.
+
+Party A separately requests an authorized additional service improvement in the other queue. The pre-adopted schedule sets K_q = 3 TUs, U_q = one business day, N_ref = 100 eligible reference cases. The approved cohort of 100 eligible cases improves from the declared five-day metric to four days, with ordinary service and quality preserved. The target reduction is one day (20%), and the schedule verifies the actual achieved eligible improvement:
+
+  Q_output = 3 * (1 / 1) * (100 / 100) = 3 TUs.
+
+Three reserved credits are consumed following delivery. Assuming the underlying debt is unchanged, C becomes 0; D remains 24; B becomes -24. The apparent shift in net balance after redemption is not worsening compliance. It shows that an earned benefit was actually used. A reader must examine C and D separately.
+
+21.2 Correlated systemic failure and repeat multiplier
+
+Suppose, instead, that thirty delayed cases arise from a single attributable workflow failure in a qualifying population of 400 due cases. The observed late proportion attributable to that root cause is 30 / 400 = 7.5%, meeting D04 in its first severity band. D04 scores 5 TUs; the thirty overlapping D01 records remain evidence only and do not add 30 TUs. A genuinely distinct material data-reporting breach may add 2 TUs under D02.
+
+If a later materially equivalent workflow failure begins after notice of the first final finding, following a reasonable correction opportunity and within twelve months, and again affects 7.5% of its comparable due cohort, the later D04 is assessed as 5 * 1.00 * 2.00 = 10 TUs. It is accompanied by a mandatory restoration plan. The initial 5 TU liability remains unless discharged; the two incidents do not combine into an unbounded compounding fine.
+
+21.3 Disputed liability and time escrow
+
+Party B faces a proposed 10 TU D05 allegation and an independently valid, separate 2 TU D02 event. Party B contests the allegation. The proposed 10 TUs are held in E_D and not included in D, while the severable final 2 TU debit is posted once. The VO determines that the alleged falsification was not proved but establishes a distinct ordinary reporting breach, properly noticed and supported, under D02 for 2 TUs. Following any appeal or expiration of its filing window, the original 10 TU proposed claim is removed from escrow and only the newly determined 2 TU amount is certified. D is now 4 TUs assuming no earlier liability. No 10 TU debit is ever activated.
+
+21.4 Overflow reserve at the operational cap
+
+An authority has 40 TUs of final liability, 10 TUs safely allocated for the month and 30 TUs in V. A distinct finally certified failure adds 5 TUs before discharge:
+  D = 45; A = 10; V = 35.
+
+The authority does not impose a longer delay on traders. Upon verified discharge of the activated 10 TUs:
+  D = 35; A = 0; V = 35.
+
+At the next scheduling cycle the authority can safely activate 10 more TUs. An unallocated reserve of 25 TUs remains. Quarterly review checks whether this is a feasible rate of improvement or an increasingly impracticable backlog of liability and considers alternative lawful modalities.
+
+21.5 Partial credit delivery and no confiscation
+
+A Party has 8 TUs of certified credit, 6 reserved for a planned additional service action and 2 free. Only 4 TUs of output are actually achieved and independently certified. CREDIT_DELIVER consumes 4 and CREDIT_RELEASE frees the undelivered 2:
+  C = 4; S = 0; F = 4.
+
+The Party retains 4 TUs for future eligible allocation; inability of the delivery authority to deliver the full action cannot be treated as consumption. An ordinary service safety flag may suspend the action without automatically erasing the credit.
+
+21.6 Restoration supplement and clean performance
+
+A 12 TU debit is associated with a material reporting failure. Its approved corrective project delivers 6 TUs of independently verified eligible work, leaving 6 TUs. The prospectively specified completion supplement may discharge at most 50% of the residual:
+  Maximum supplementary discharge = 0.50 * 6 = 3 TUs.
+
+If the independent officer establishes distinct verified durable outcomes and approves the full supplement, D becomes 3. For an eligible low-severity residual, two consecutive fully verified clean quarters following remediation may support formal discharge of the remaining 3. That outcome settlement is separately certified and is not a reward added to C. An unresolved intentional violation would not qualify for automatic clean-quarter redemption.
+
+21.7 Annual carryforward and rolling horizon
+
+At a fiscal-year boundary a national statement contains C = 4, D = 15, of which A = 5 and V = 10, and E_D = 3. The closing and opening certified net balances are both -11. All components and transaction vintages carry forward. The repeat history remains subject to the agreed twelve-month trigger window and preservation rules. Nothing resets to zero.
+
+If entry into force hypothetically occurs on 1 January 2028, the initial planning horizon extends to 1 January 2030. On 1 January 2029 it extends to 1 January 2031; on 1 January 2030 it extends to 1 January 2032. If the first annual review is not completed on time, the extension still occurs and the review remains overdue. This is continuity, not a repeated two-year sunset.
+
+21.8 Emergency exemption with prior liabilities
+
+A recognized cyber incident renders a queue temporarily unavailable for fourteen days. Verified deadlines directly affected within that approved interval are treated in accordance with Section 12; liability for genuinely excused failure is not accrued. An existing 8 TU debit and 2 TU credit remain unchanged. An affected pending allocation is held and rescheduled. A proven independent falsification of emergency records may be considered under its own applicable rule.
+
+21.9 Withdrawal and succession
+
+A withdrawing Party gives 180 days' notice when it has 6 TUs of earned credit, 14 TUs of liability and a timely disputed 2 TU claim. On the effective date the accrued valid accounts and timely claim are transferred into the expressly preserved reconciliation process. New post-effective-date service failures do not accrue under Tecunia. The Parties may certify a lawful corrective deliverable of 4 TUs after withdrawal if the survival agreement permits; liability becomes 10, and the 6 TU credit and disputed 2 TU claim remain separately accounted for. If the successor agreement adopts the remainder, certify the transfer and mark the old records non-activatable. No duplicate enforcement is permitted.
+
+======================================================================
+22. LIMITATIONS AND OPEN DESIGN QUESTIONS
+======================================================================
+
+22.1 Status of the specification
+
+Tecunia v1.0 establishes a design baseline for future examination. It has not been negotiated by the Parties, empirically validated in border operations, subjected to a full jurisdiction-by-jurisdiction legal review, calibrated against actual queue data, or demonstrated to have net-positive economic effects. Those activities are acceptance and refinement tasks, not prerequisites for publishing or discussing a conceptual specification.
+
+22.2 Items to resolve through negotiation and pilot
+
+(a) Identify which commitments are sufficiently objective and legally authorized for TU certification, distinguish binding service deadlines from aspirational performance targets, and select suitable initial queues.
+(b) Determine the appropriate capacity reference and output conversion coefficients, especially for highly automated or heterogeneous services.
+(c) Evaluate initial scoring levels, systemic thresholds, reward budgets, incident caps, corrective supplement and repeat windows using actual data, sensitivity analyses and representative seasonal conditions.
+(d) Confirm the precise institutional appointments, neutral fallback authority, appeal rules, funding, independent audit mandate and statutory authorities.
+(e) Determine lawful service beneficiary eligibility, including non-discrimination implications, and whether any supplemental discretionary tier (T7/T9) can be enabled at all.
+(f) Determine appropriate workload baselines, sample sizes, uncertainty treatment, protected-service indicators and acceptable no-degradation tolerances.
+(g) Agree cross-border evidence access and privacy protections, retention, cyber architecture and independent reconstruction processes.
+(h) Determine how liabilities and earned reward entitlements survive a withdrawal or transition in legally enforceable and administratively feasible form.
+(i) Coordinate with existing customs, trader and interstate dispute mechanisms to avoid inconsistent rulings or duplicate remedies.
+(j) Evaluate whether observable service gains justify the additional administration, including effects on small businesses, officials, ordinary queues and vulnerable goods.
+
+22.3 Foundational design choices
+
+The principal intentional departures from the loose concept are: no fiscal-year reset; a rolling planning horizon and No-Fade rather than expiration conditioned on a joint finding; explicit separation of rewards and government liabilities; common TU accounting with queue-calibrated service-output conversions; independent certification rather than mutual veto; protected ordinary services rather than automatic punitive queue extension; and verified restoration, reserve handling and transition settlement. These changes preserve the time-as-currency principle while reducing incentives to create or exploit delays.
+
+======================================================================
+ANNEX A. MODEL INITIAL APPLICABILITY SCHEDULE (INFORMATIVE TEMPLATE)
+======================================================================
+
+A.1 Schedule entry format
+
+Schedule ID: [Party/authority/process/direction/cohort/version]
+Accountable Party: [...]
+Competent process owner: [...]
+Potential delivery authority and participating jurisdiction: [...]
+Covered commitment, legal basis, due-process protections: [...]
+Service stage: [...]
+Eligible users/case definitions and exclusions: [...]
+Ordinary baseline target; applicable legal maximum: [...]
+Clock start/end, calendar and pause rules: [...]
+Case cohort, risk strata, minimum sample and source: [...]
+Approved scoring categories: [...]
+Authorized credit/debit remedy classes and valuation route: [...]
+K_q, U_q and N_ref if applicable: [...]
+Protected goods, ordinary throughput and quality thresholds: [...]
+Prospective credit allocation envelope and safe capacity: [...]
+Independent audit, complaint and escalation contacts: [...]
+Date adopted, effective date and review date: [...]
+
+A.2 Illustrative queue inventory (nothing in this table is pre-authorized)
+
+Q01 | Customs administrative release stages | Ordinary service protections apply; risk controls excluded from artificial acceleration | T1/T2/T4/T5 as separately authorized
+Q02 | Complete permit/licence application acknowledgment | Acknowledgment only; no entitlement to substantive approval | T1/T2/T4/T5
+Q03 | Non-sensitive trade document interoperability | Agreed milestone and information safeguards | T1/T3/T4/T6
+Q04 | Advance ruling administrative handling | Preserve lawful decision independence and time limits | T1/T2/T4
+Q05 | Sanitary certification administrative steps | Substantive SPS controls and essentials firewall | T4/T5/T6; beneficial T1/T2 only after specialized clearance
+Q06 | Designated cross-border performance reporting | Required completeness, deadlines and authorized access | T3/T4/T6
+Q07 | Enquiry handling and approved trader support | Objective eligibility and service calendar | T1/T2/T4
+Q08 | Dispute-support administration | Acknowledgment, record organization and agreed process support only; no control of the merits or adjudicators | T4/T6
+
+A service with no duly adopted entry remains outside live scoring and action. A scope in shadow mode shall be labelled observational.
+
+======================================================================
+ANNEX B. INITIAL SCORING AND CALIBRATION SCHEDULE
+======================================================================
+
+B.1 Event scoring table
+
+Code | Base TUs | Trigger | Initial constraint
+C01  | 5        | Independent clean quarterly audit | One per Party per quarter
+C02  | 3        | >=95% on-time eligible deadline cohort | One per qualifying queue per quarter; adequate coverage and quality
+C03  | 2        | Distinct accepted cooperation milestone | No duplicate C05 or restoration
+C04  | 1        | Eligible self-disclosure before external detection | Once per underlying event; no fraudulent or manufactured eligibility
+C05  | 2        | Accepted joint pilot contribution | Once per Party per distinct qualifying pilot milestone
+C06  | 0        | Extra improvement award | Disabled until calibrated and adopted
+D01  | 1        | Distinct attributable late deadline | Root-cause grouping; non-systemic related case group cap 5 TUs
+D02  | 2        | Distinct material reporting failure | Group same report/incident
+D03  | 3        | Material unjustified noncooperation | Independent determination after fair notice
+D04  | 5        | Qualifying systemic failure (>5% of approved cohort) | Mandatory remediation; severity bands
+D05  | 10       | Proven bad-faith incident | Heightened proof; ministerial escalation
+D06  | 2        | Materially improper activation implementation | Independent event finding
+D07  | 2        | Separate unjustified restoration checkpoint failure | Notice; no automatic penalty for good-faith failure
+
+B.2 D04 severity schedule (initial pilot)
+
+Verified affected share of specified eligible cohort:
+  Greater than 5%, up to and including 10%: s = 1.00.
+  Greater than 10%, up to and including 20%: s = 1.50.
+  Greater than 20%: s = 2.00.
+
+A distinct alternative materiality trigger may be adopted in the MAS for a service where case volume is an inappropriate measure, provided the severity mapping is explicitly fixed and independently justified. Use case volume for the default, report trade value separately. Apply the repeat multiplier after severity, then the 30 TU incident cap. Exactly 5% does not meet the default D04 threshold, but individual qualifying breaches remain reviewable. An incident shall not be artificially split or grouped to manipulate the threshold.
+
+B.3 Calibration methodology
+
+For each planned output conversion, identify a reference cohort and improvement, estimate incremental service capacity required, and estimate legal and operational effects of its delivery. Verify a shadow period comparing scheduled and actual eligible outcome. Record the range of plausible capacity requirements, exclusion criteria, conversion coefficient, uncertainty and conservatism. If a score is highly sensitive to a modest change in cohort definition or staffing assumptions, retain the capacity route until a stable output coefficient is adopted.
+
+Do not use a commercial dollar loss model as the official price of a TU. Commercial impact may guide proportionality but cannot create a monetary payment entitlement. Do not issue TUs without an agreed event rule. Review whether the initial weights create manageable incentive and restoration load, then adopt any changes prospectively.
+
+======================================================================
+ANNEX C. LEDGER DATA MODEL AND TRANSACTION CONTROLS
+======================================================================
+
+C.1 Minimum event fields
+
+event_id; root_cause_id; linked_case_ids (protected references); submission_reference; event_type; reporting_registrar; accountable_party; responsible_authority; affected_party; queue_id; service_direction; commitment_id; baseline_version; scoring_version; incident_window; detection_date; submitted_timestamp; notice_timestamp; relevant calendar; due dates; evidence_reference_set; evidence_integrity_digest; evidence_access_class; excluded_case_count and reason; eligible_cohort_size; verified_affected_count; incident_class; severity; repeat_basis_id; repeat_multiplier; proposed_amount_centi_TUs; status; determination_id; appeal_id; finality_date; final_amount.
+
+C.2 Minimum transaction fields
+
+transaction_id; preceding canonical sequence or equivalent append record; source_event_id; account scope; type; amount_centi_TUs; effective_timestamp; recorded_timestamp; causation/authorization reference; original posting for correction; source and target scope for transfer; actor role; certification signature(s); ledger_version; rule_version; evidence reference; reason; resulting independent buckets; visibility_class.
+
+C.3 Minimum action fields
+
+activation_id; source award/liability vintages; action modality; delivery authority; eligible cohort and timetable; amount reserved; valuation route; declared coefficient and baseline; capacity evidence; legal and firewall confirmations; authorized safeguards; start and completion status; actual delivery evidence; final verified amount; unused reservation; suspension/replacement references.
+
+C.4 State transitions
+
+Candidate -> Notice -> Response -> Routine review or VO referral -> Proposed determination -> Final or appeal escrow -> Certified/rejected -> Activation reservation -> Partial/full verification -> Delivery/restoration discharge or release -> Operational closure.
+
+A rejected allegation remains an audit record but does not become D. A reserved action remains outstanding until final verification. A correction records the original, authority, reason and compensating entries; the original history remains visible to authorized auditors. A pending reward allocation claim has a distinct state; it cannot be activated as C until converted. No transition may bypass required authority merely because of a software timer.
+
+C.5 Illustrative validation pseudocode (implementation-neutral)
+
+  require authorized_actor AND valid_rule_version AND evidence_sufficient
+  require unique(transaction_id) AND unique(certification_or_delivery_key)
+  require amount_centi_TUs > 0
+  if DEBIT_CERTIFY: require finality; D += amount; V += amount
+  if CREDIT_AWARD: require finality, unused issuance envelope; C += amount; F += amount
+  if DEBIT_ACTIVATE: require eligible_action, capacity; require amount <= V
+                     V -= amount; A += amount
+  if RESTORE_VERIFY: require final_verified_output; require amount <= A
+                     A -= amount; D -= amount
+  if CREDIT_RESERVE: require eligible_action, capacity; require amount <= F
+                     F -= amount; S += amount
+  if CREDIT_DELIVER: require final_verified_output; require amount <= S
+                     S -= amount; C -= amount
+  require all certified buckets >= 0
+  require D == A + V AND C == S + F
+  validate remaining transaction-specific rules; append atomically; sign receipt
+  compute B = C - D from the committed state
+
+Production implementation shall handle all transaction types in Section 6, event-specific reservations, scope and vintage dependencies, partial retirement, recovery-offset cases, validation of eligible amount and concurrency. This is not executable production code.
+
+======================================================================
+ANNEX D. BASELINE AND AUDIT TEMPLATES
+======================================================================
+
+D.1 Baseline approval record
+
+Name of scope and version; policy purpose and legal authority; measurement period; sources and integrity checks; clock definition and allowed pauses; eligible due population, case mix, exclusions and denominator reconciliation; median/P90 elapsed and active time; on-time rate; gross backlog and overdue age; rework/quality outcomes; case-mix and seasonality assessment; essential and third-party safeguards; ordinary service performance targets; additional capacity; proposed conversion and confidence; objections and responses; independent review; authorized effective date; next review.
+
+D.2 Quarterly Time Audit record
+
+Opening snapshot C/D/A/V/S/F, escrow and pending reward rights; certified transaction totals by category and scope; reconciliation of opening balances, additions, allocations, delivered actions, restoration, reversals, settlements and closing balances; open actions by age and date; sample size and selection method; matched source evidence; late and unmatched entries; duplicate and state invariant checks; service protection and quality analysis; remedial milestones; disputes and appeals; emergency holds; confidentiality and access review; outstanding control findings; actions, owners and deadlines; attestation by audit leads.
+
+D.3 Activation protection record
+
+Identify proposed action and underlying award or liability; specify recipient eligibility; validate lawful authority; determine ordinary service benchmark and protected capacity; identify essential-goods risk; check workforce, case mix, eligibility and legal-deadline constraints; document less disruptive alternatives; define stop thresholds and response contacts; name verifier; record approval, start, planned completion and after-action result.
+
+======================================================================
+ANNEX E. OPERATIONAL DECISION TREE AND SERVICE APPLICATION CONTROLS
+======================================================================
+
+E.1 Event assessment
+
+1. Is the alleged obligation in an adopted live MAS? If no, record observation only or refer to the appropriate external mechanism.
+2. Is credible attributable evidence available? If no, seek lawful clarification and preserve the candidate; do not certify.
+3. Is a legitimate exception, pause or emergency causal? If yes, exclude the qualifying component, preserving the reason.
+4. Is the event correlated with another root cause or concurrently scored elsewhere? If yes, apply grouping and anti-duplication.
+5. Are rule, amount, notice and response requirements satisfied? If yes, follow routine certification or independent referral on dispute or delay.
+6. Is the relevant item disputed or under appeal? Keep that component in escrow until finality.
+7. Post a final entry once, check event and transaction identities and update the independent buckets.
+
+E.2 Activation assessment
+
+1. Is there a free credit F or certified reserve V available in the relevant scope?
+2. Is the proposed action among authorized classes and connected to its purpose?
+3. Is the delivery authority competent, the beneficiary eligibility lawful and the conversion route adopted?
+4. Is there independently supported capacity in the scope and shared authority envelope?
+5. Does it preserve ordinary service, essential functions, quality, non-discrimination and substantive controls?
+6. Can a less disruptive instrument deliver the same corrective objective?
+7. Have the measurement, stop conditions and notice requirements been defined?
+
+Proceed only if all required answers support an eligible action. If blocked, substitute, reschedule or retain the amount; do not erase it. If protection fails during delivery, pause the affected action immediately where warranted. After delivery, verify only the actual amount, discharge/consume that amount and release the remainder. Record and report all decisions.
+
+======================================================================
+ANNEX F. THREAT, FAILURE AND CONTROL REGISTER
+======================================================================
+
+Risk | Mechanism | Required control | Residual concern
+F01 | One Party blocks consensus to escape liability | Independent referral, standing roster, fallback appointments, No-Fade | Needs credible legal appointment authority
+F02 | Fiscal-year/sunset debt erasure | Continuous independent accounts and automatic horizon | Legal survival must be adopted
+F03 | Inflated baseline to harvest rewards | Versioned baselines, independent case comparison and improvement ratchet | Structural comparability
+F04 | Cherry-picked completed cases | Deadline cohort with open overdue cases and intake reconciliation | Source-data errors
+F05 | Punishing innocent traders | Agency-focused restoration, ordinary service floor, complaint rights | Indirect economic pressure and allocation effects
+F06 | Authority enjoys extended deadlines | No ordinary deadline extensions; mandatory accountable improvement | Resource and management resistance
+F07 | Repeated counting of correlated cases | Incident IDs, severity bands, grouping and duplicate checks | Disagreement over root cause
+F08 | Duplicate reward or restoration | Separate award/discharge types, evidence linkage and recovery rules | Complex cross-programme effects
+F09 | Unsafe speed incentive | No relaxation of checks, protected throughput/quality, stop conditions | Difficult-to-measure quality outcomes
+F10 | Liability exceeds administrative capacity | Active limits, reserve, plan substitution and senior review | Long-lived obligations or infeasible settlement
+F11 | Credit issuance exceeds delivery capacity | Backed envelopes, pending allocation rights and verified delivery | Accumulated unmet reward expectations
+F12 | Discriminatory service | Objective eligibility, legal gate and substitute benefit routes | Jurisdiction-specific legal complexity
+F13 | Obstruction through prolonged appeal | Deadline rules, severance and escrow review | Genuine adjudicative bottlenecks
+F14 | Emergency invoked strategically | Causal and time-bounded recognition, independent review | Slow recovery evidence
+F15 | System compromise or duplicate replay | Signed submissions, protected roles, replication and idempotent replay | Insider threat or source falsification
+F16 | Privacy breach from audit | Minimum data, controlled access, redaction and lawful retention | Re-identification in low-volume cohorts
+F17 | Overlapping treaty remedies | Coordination register, incident lineage and no duplicate recovery | Independent external legal processes
+F18 | Withdrawal before resolution | Express survival, ledger exit snapshot, preserved settlement | Limits of sovereign post-exit powers
+F19 | TU coefficient distorts burden | Elected valuation route, calibration and sensitivity review | No universal economic equivalence
+F20 | Goodhart effects and artificial work | Quality/throughput safeguards, deliverable evidence, independent audit | Unobserved process adaptation
+
+======================================================================
+ANNEX G. CONFORMANCE TEST CATALOGUE
+======================================================================
+
+These are proposed acceptance cases, not evidence that a live system has passed testing.
+
+G01 | Award 3, certify debit 7 | C=3, D=7, B=-4; no net cancellation.
+G02 | Debit 32, active cap 10 | D=32, A=10, V=22; no automatic ordinary delay.
+G03 | Verify restoration 8 from A=10 | D decreases by 8; A decreases by 8; C unchanged.
+G04 | Credit 8, reserve 6, deliver 4, release 2 | C=4, S=0, F=4; unused entitlement preserved.
+G05 | Repeat same transaction ID or delivery evidence | Second posting rejected; amounts unchanged.
+G06 | Attempt discharge greater than authorized outstanding amount | Rejected or referred; no negative bucket.
+G07 | Open disputed 10 TU candidate debit | E_D=10; no certified D or activation for contested amount.
+G08 | Final determination changes disputed 10 to 2 | Resolve escrow; post exactly 2 once.
+G09 | Fiscal-year closure with positive C and nonzero D | Carry all valid accounts and vintages unchanged.
+G10 | Annual review fails; planning anniversary occurs | Horizon advances twelve months; ledger and obligations persist.
+G11 | Thirty related cases, 400 due, 7.5% systemic exposure | D04=5; overlapping D01 not charged.
+G12 | Same qualifying D04 occurs after notice and correction opportunity within twelve months | Later event=10; no compounding.
+G13 | D04 very severe fixture with s=2 and r=2 | 5*2*2=20, within default 30 cap; high-cap fixture clipped at 30.
+G14 | Legitimate risk pause and documented emergency interval | Qualifying affected time excluded; unrelated liabilities preserved.
+G15 | Ordinary legal deadline would be violated by acceleration allocation elsewhere | Reject or stop action; preserve entry.
+G16 | A five-day queue can lawfully complete case in under 2.5 days | Do not hold for numerical floor; complete when ready.
+G17 | Proposed D-driven extension of ordinary five-day processing to eight days | Reject under TVM-04; schedule agency-focused restoration.
+G18 | Capacity route and output route claim same deliverable | Elect approved route once; duplicate award rejected.
+G19 | Restorative work incomplete, remaining reservation cancelled | Return remainder to V; D unchanged for undelivered portion.
+G20 | All commissioning votes deadlocked on a disputed existing-rule claim | Refer to independent VO or fallback; no unilateral certification.
+G21 | A valid reward claim exceeds supported credit issuance | Register pending allocation W; no immediate spendable award.
+G22 | Unsupported debit reversal after final review | Compensating entry reduces certified balance, preserving history and reallocating reservations lawfully.
+G23 | Outage with signed offline submission | Recover/reconcile/replay once; no new uncertified action offline.
+G24 | Unauthorized officer attempts to post an amount | Denied and logged; no balance change.
+G25 | Withdrawal snapshot | Preserve pre-effective-date items under survival terms; reject new post-effective-date claims.
+G26 | Successor transfer of D and C | One successor posting; old balances not activatable; totals reconcile.
+G27 | Trader protected-service complaint | Assess urgent risk immediately; suspend improper action; preserve underlying accounting.
+G28 | Evidence unavailable under lawful confidentiality restriction | Seek protected access; no unsupported certificate.
+G29 | Attempt to count the same service repair under Tecunia and an overlapping enforcement instrument | Coordinate and prevent double recovery.
+G30 | Retrospective change to scoring coefficient | Preserve prior certified amount; apply new rule prospectively.
+G31 | Low-volume quarter with 100-case default not met | No percentage-based award or systemic trigger absent approved valid alternate basis; verify individual events.
+G32 | Due cohort contains overdue still-pending case | Include in N_due and overdue age; no late duplicate on later completion.
+
+======================================================================
+ANNEX H. MODEL TREATY INCORPORATION LANGUAGE
+======================================================================
+
+Article H.1 - Establishment
+
+The Parties establish the Tecunia Verification Method as a time-denominated framework for verification, administrative facilitation and corrective performance in respect of obligations expressly designated in the adopted applicability schedules. Time Units shall be administered in accordance with the Tecunia Verification Method Specification, its duly adopted schedules and this Agreement. The Parties shall not treat a Time Unit as a monetary claim or permission to delay lawful trade.
+
+Article H.2 - Institutions and certification
+
+The Parties establish a Joint Time Commission, National Time Registrars, and independent verification and appeal procedures. Disputed certification shall be resolved under the adopted procedures without requiring either Party's concurrence in the merits of an individual final decision. Institutional powers shall be limited to those authorized by this Agreement and the adopted schedules.
+
+Article H.3 - Protective operation
+
+Nothing in this Method shall permit intentional delay of a ready lawful decision; failure to satisfy an applicable service standard; infringement of trader or third-country rights; dilution of required substantive controls; or impairment of essential goods and public welfare. Where a proposed action cannot lawfully be applied, the Parties shall evaluate a permitted substitute and preserve valid outstanding accounts pending settlement. Existing legal remedies shall remain available as provided by applicable law and the governing instrument.
+
+Article H.4 - Continuity and No-Fade
+
+The Method shall operate continuously on a twenty-four-month planning horizon that advances automatically by twelve months on each anniversary of entry into force. The Parties shall review performance annually and conduct an enhanced evaluation at least every twenty-four months. No adverse finding, failure to complete a review, failure to agree an amendment or end of an accounting period shall, in itself, terminate participation, forgive or cancel valid ledger entries, or render valid obligations unenforceable. Finality, authorized discharge, legitimate settlement, applicable procedural time limits and lawful protective suspensions shall remain effective pursuant to the Method.
+
+Article H.5 - Withdrawal and survival
+
+Either Party may withdraw upon 180 calendar days' written notice. Withdrawal shall not depend on settlement of all balances as a condition of its effectiveness. Rights and liabilities arising from pre-effective-date conduct and properly preserved under the transitional schedule, and the verification, settlement and dispute-resolution provisions necessary for their discharge, shall survive to the extent expressly provided by this Agreement. No new post-withdrawal obligation shall accrue absent agreement. The Parties shall complete a certified exit reconciliation and shall not impose unauthorized processing restrictions after withdrawal.
+
+Article H.6 - Incorporation and precedence
+
+The adopted schedules shall identify the binding commitments, parameters and forms of remedy, the relationship to other agreements, lawful authority, evidence sharing, and transition rules. No amendment of another agreement or domestic law shall be inferred solely by adoption of this specification. Inconsistent implementation actions shall be held and reviewed through the competent mechanism while the Parties preserve valid claims and cooperate on a lawful alternative.
+
+======================================================================
+ANNEX I. LEGAL COMPATIBILITY REVIEW CHECKLIST AND PRIMARY SOURCES
+======================================================================
+
+I.1 Purpose and limitation
+
+The following references identify legal texts whose provisions warrant examination by qualified Canadian and United States trade and administrative law specialists before adoption or application. The mechanism is deliberately structured to avoid automatic intentional delay and to preserve ordinary lawful services. Those design choices lower certain identifiable risks but do not constitute a legal opinion, exemption or determination that any application complies. Review of the current binding text, domestic implementing law, applicable exceptions and specific remedy modality is required.
+
+I.2 Primary reference texts for initial review
+
+World Trade Organization, Agreement on Trade Facilitation, especially Articles 1 (publication and availability), 4 (appeal or review), 7 (release and clearance of goods, including risk management and facilitation for authorized operators), 8 (border agency cooperation), and 10 (formalities):
+  https://www.wto.org/english/docs_e/legal_e/tfa_e.htm
+
+Government of Canada, Canada-United States-Mexico Agreement (CUSMA), Chapter 7, Customs Administration and Trade Facilitation, including Article 7.7 (release of goods). Examine the entirety of the relevant chapter and service-specific provisions:
+  https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/07.aspx?lang=eng
+
+Government of Canada, CUSMA, Chapter 2, National Treatment and Market Access for Goods:
+  https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/02.aspx?lang=eng
+
+Government of Canada, CUSMA, Chapter 31, Dispute Settlement:
+  https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/31.aspx?lang=eng
+
+The above official sources were consulted as starting points during preparation. No article is reproduced verbatim. Additional review shall cover applicable WTO non-discrimination, trade restriction, customs administration and SPS obligations; all relevant CUSMA chapters and implementing legislation; and other binding obligations as appropriate to the adopted queue. Where a specialized issue is outside the cited chapters, obtain the applicable authoritative legal text before reaching a conclusion.
+
+I.3 Review questions
+
+- Does the adopting instrument legally authorize each covered commitment, award, debit, remedy, verification power and post-withdrawal procedure?
+- Does an ordinary or additional service schedule comply with prompt-release requirements, risk-based controls and any specific deadline or service entitlement?
+- Are eligible beneficiaries and facilitation pathways lawfully defined, including effects on non-participating trading partners and protected rights?
+- Are proposed T1 through T9 applications consistent with the relevant customs, administrative, SPS, security and other legal requirements? Are T7/T9 necessary or should they remain disabled?
+- Do domestic agencies have authority, funding and lawful capacity to perform the proposed positive and corrective services?
+- Does the mechanism preserve applicable trader review rights, competent agency decision-making and existing interstate procedures?
+- Is evidence exchange authorized under confidentiality, privacy, cybersecurity, national-security, commercial and record-retention rules?
+- Is any concurrent remedy under a separate agreement coordinated without double recovery or circumvention of its prerequisites?
+- Are surviving obligations, neutral review and transitional settlement enforceable within agreed sovereign withdrawal rights?
+
+======================================================================
+ANNEX J. IMPLEMENTATION RESPONSIBILITIES, PARAMETER REGISTER AND GLOSSARY
+======================================================================
+
+J.1 Responsibility matrix
+
+Activity | Accountable or deciding body | Supporting body
+Scope and policy amendments | Both JTC delegations acting by agreement | Technical group and counsel
+Legal eligibility of application | Competent national authorities under adopting instrument | Counsel, service owners, JTC
+Source evidence and reports | NTR of each Party | Designated process owners
+Ledger intake, validation and reconciliation | JTS/custodian under approved rules | NTRs
+Contested factual certification | Independent VO | JTS and parties
+Appeal | Independent panel | JTS
+Capacity commitments | Authorized delivery authority | JTC, NTR, service owners
+Restoration plan and verified discharge | Adopted JTC/independent decision process | Responsible agency, NTR, VO
+Immediate ordinary service protection | Competent operational authority | JTS and NTRs
+Quarterly and annual audit | JTC-supervised independent audit function | NTRs, JTS and process owners
+Review and horizon administration | JTC and JTS | Independent evaluators
+Withdrawal or succession settlement | Parties under adopted survival provisions | JTC, JTS, NTRs and authorized adjudicators
+
+J.2 Initial parameter register
+
+All defaults are design proposals unless adopted into a binding schedule. For administration deadlines between Parties, the JTC shall publish a common procedural business-day calendar (preferably days on which both JTS and receiving national registrars are operating), distinct from queue service calendars. Calendar-day deadlines run continuously. Notice dates and any non-working-day rollover shall be predefined. These parameters do not override statutory or treaty deadlines.
+
+Parameter | Initial value | Change process
+TU reference hours | 8 | Joint prospective calibration
+Ledger precision | Hundredths of TU | Technical review and migration
+Baseline historical window | 12 representative months | Adopted scope schedule
+Minimum initial shadow period | 90 days | Scope validation
+Default minimum quarterly due cases | 100 | Independently approved alternate basis
+On-time credit trigger | 95% | Joint scoring schedule
+Systemic threshold | Strictly greater than 5% of default due cohort | Joint scoring schedule
+Root-cause correlation window | 30 calendar days | Reasoned application or schedule revision
+Repeat window / multiplier | 12 months / 2.00 maximum | Joint scoring schedule
+History reviewability | At least 24 months, longer as required | Subject to retention law and unresolved matters
+Ordinary incident cap | 30 TUs | Joint severity calibration
+Planning allocation cap | 10 TUs per scope/month, lower if needed | Verified authority capacity schedule
+T2 scheduled target limit | 50% improvement pending additional validation | Scope capacity and legal review
+T7/T9 authorization period | Up to 1 month, subject to strict approval | Separate decision; disabled in initial pilot
+Event reporting | 5 calendar days after discovery | Procedural rule
+Intake notice | Ordinarily within 2 business days | Procedural rule
+Party response | 10 business days; limited 5-day extension | Procedural rule
+Routine certification/referral | 5 business days after response closes | Procedural rule
+VO decision | 15 business days; limited 10-day extension | Procedural rule
+Appeal filing | 10 business days | Procedural rule
+Panel assignment / decision | 5 / 30 business days; limited 15-day decision extension | Procedural rule
+Restoration plan for material events | 20 business days after final finding | Restoration rules
+Delivery evidence submission | 10 business days after milestone or period | Restoration rules
+Audit | Quarterly plus independent annual audit | JTC audit programme
+Emergency recognition | Up to 30 calendar days before review | Independent continuation assessment
+Continuous planning horizon | 24 months extending 12 months per anniversary | Treaty-level amendment
+Performance and enhanced review | Every 12 / 24 months | Treaty-level amendment
+Withdrawal notice | 180 calendar days | Adopted legal instrument
+Exit claim discovery window | 60 calendar days; narrowly adopted concealment exception | Transition schedule
+Initial exit reconciliation period | 12 months; review every 90 days | Survival provisions; no automatic forgiveness
+Evidence decision-record retention target | 7 years after closure where lawful | Data governance review
+
+J.3 Abbreviations
+
+B: Informational net balance
+C: Outstanding certified facilitation credits
+D: Outstanding certified debit liabilities
+A: Active reserved debit allocation
+V: Unallocated certified debit balance / reserve
+S: Reserved outstanding credit
+F: Free outstanding credit
+E_C, E_D: Disputed/provisional escrow amounts
+W: Pending reward allocation claims awaiting capacity-backed certification
+JTC: Joint Time Commission
+JTS: Joint Technical Secretariat
+MAS: Master Applicability Schedule
+NTR: National Time Registrar
+TU: Time Unit
+TVM: Tecunia Verification Method
+VO: Verification Officer
+SPS: Sanitary and phytosanitary measures
+CUSMA: Canada-United States-Mexico Agreement
+WTO: World Trade Organization
+NAESTMA: Reference to the separate NAESTMA conceptual trade architecture; no incorporation by implication.
+
+======================================================================
+END OF SPECIFICATION - VERSION 1.0
+======================================================================

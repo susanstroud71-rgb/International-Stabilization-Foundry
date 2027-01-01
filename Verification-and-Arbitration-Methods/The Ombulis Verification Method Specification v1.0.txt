@@ -1,0 +1,2838 @@
+THE OMBULIS VERIFICATION METHOD SPECIFICATION
+Version 1.0 | First complete conceptual specification
+17 December 2026
+
+Reciprocal Contribution Integrity, Proportionality and Continuity
+A proposed verification method for an Interim Trade Agreement
+between Canada and the United States of America
+
+Origin: In omnibus aequalis
+Governing invariant: Equality of standing; proportionality of obligation;
+integrity of exchange.
+
+Status: Consultation and analytical stress-testing draft. Not an instrument in force.
+Release: CC0 1.0 Universal Public Domain Dedication, consistent with the
+originator's open donation programme. Donated for consideration; no endorsement,
+adoption or official participation by either government is represented.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+===============================================================================
+DOCUMENT CONTROL AND READER'S GUIDE
+===============================================================================
+
+Identifier: OMB-VM-1.0
+Version: 1.0
+Normative core: Articles 1-25 and Annexes A-G, I-J (proposed requirements).
+Informative material: Executive overview, Annexes H, K-M.
+Application: Standalone bilateral implementation, or an explicitly enabled
+verification module within a wider trade agreement. Nothing is enabled by default
+against a Party without its consent through the adopting instrument.
+Drafting convention: SHALL denotes a requirement under an adopted instrument;
+SHOULD denotes a recommended practice; MAY denotes an authorized option. Duties
+and bodies described in the present tense are proposed, not existing authorities.
+Dates, amounts, thresholds, samples, schedules and examples in this specification
+are proposed design parameters or illustrative data, not findings about actual
+Canadian or American policies. All monetary examples use Canadian dollars (CAD)
+unless otherwise stated. No claim of legal conformity or empirical effectiveness
+is made; both require review against the actual adopting instrument and data.
+
+CONTENTS
+
+Executive overview
+PART I   — FOUNDATIONS
+Article 1    Object, purpose and operative principles
+Article 2    Scope, hierarchy and jurisdictional safeguards
+Article 3    Definitions and units of account
+Article 4    Invariants and activation profiles
+PART II  — ADMINISTRATION AND EVIDENCE
+Article 5    Joint administration and independence
+Article 6    Adoption, readiness and baseline configuration
+Article 7    Contribution Register and record lifecycle
+Article 8    Additionality, attribution and conservation of commitments
+Article 9    Substantiation, evidence and confidential information
+Article 10   Cost Disclosure and Burden Assessment
+PART III — VERIFICATION OF RECIPROCITY
+Article 11   Reciprocal Obligations and Outcome Matrix
+Article 12   Independent Proportionality Assessment
+Article 13   Reciprocal Response and sequencing protocol
+Article 14   Balance-of-Benefit monitoring and corrective calibration
+Article 15   Asymmetric Fulfilment and Adjustment Protocol
+Article 16   Collective Investment and Joint Solutions
+Article 17   Protected Interests and Non-Exchangeable Matters
+Article 18   Irreversible Harm and Non-Monetizable Outcomes
+PART IV  — CONTINUITY, CORRECTION AND ACCOUNTABILITY
+Article 19   Continuity Obligations and benefit maintenance
+Article 20   Consultation, challenge and review
+Article 21   Standstill, emergency safeguards and restoration
+Article 22   Reporting, audit and integrity controls
+Article 23   Rolling horizon and No-Fade continuity
+Article 24   Interoperability and modular hybridization
+Article 25   Entry into force, amendment and orderly transition
+ANNEX A    Contribution registration and obligation matrix
+ANNEX B    Cost disclosure and burden assessment
+ANNEX C    Valuation, proportionality and uncertainty methodology
+ANNEX D    Status transitions, clocks and decision records
+ANNEX E    Asymmetric fulfilment, investment and protected matters
+ANNEX F    Continuity, balance monitoring and review templates
+ANNEX G    Evidence, assurance, governance and information handling
+ANNEX H    Worked bilateral trade scenarios
+ANNEX I    Common interoperability contract and module interfaces
+ANNEX J    Initial parameter register and change control
+ANNEX K    Verification test matrix, failure modes and research programme
+ANNEX L    Deployment roadmap and resource considerations
+ANNEX M    Provenance, terminology crosswalk and legal review references
+
+===============================================================================
+EXECUTIVE OVERVIEW (INFORMATIVE)
+===============================================================================
+
+Ombulis addresses a recurrent problem in trade negotiations: each Party may
+describe its contributions, sacrifices and receipts using different economic
+baselines, methods and time horizons. The resulting disagreement may persist
+even when each Party can demonstrate that it has implemented its own commitments.
+Traditional reciprocity can become a misleading comparison of face values, rather
+than an evidentiary comparison of incremental outcomes and substantive obligations.
+A tariff-rate reduction, a change in licensing procedure, an investment in testing
+capacity and a reduction in administrative delays do not create the same kinds
+of value. Their headline size need not represent their realized effect, and a
+gross benefit is not necessarily identical to the burden on the granting Party.
+
+Ombulis establishes an auditable record of what each Party undertakes, what is
+actually delivered, whom it benefits, what it costs, how responses relate to the
+original commitment and whether benefits continue to operate as intended. It
+does not require like-for-like measures, universal valuation in monetary terms,
+equal absolute sacrifices, or uninterrupted reciprocity at every individual step.
+Instead, it verifies fulfilment against pre-agreed, evidence-based obligations
+and tests whether the exchange remains proportionate within its lawful scope.
+Its purpose is to make disagreements about exchange tractable, not to declare
+all disagreements breaches.
+
+Five core functions organize the Method:
+
+1. Conservation of commitments: obligations, delivery evidence, allocations and
+   corrections remain traceable. Neither promises nor duplicated entries create
+   verified contribution credit. An obligation is not extinguished by delay,
+   administrative silence, changed personnel, or the passage of a review date.
+2. Separate recognition of benefit and burden: actual incremental value delivered
+   to the counterpart is not conflated with the cost borne by the grantor.
+   Inefficient expenditure, political resistance and existing legal duties do
+   not manufacture an entitlement to a concession.
+3. Proportional reciprocal fulfilment: negotiated obligations are assessed against
+   an agreed baseline, paired or bundled where appropriate, and checked against
+   absolute outcomes, capacity-relative burdens, sectoral effects and uncertainty.
+4. Recognition of collective and non-exchangeable value: shared improvements may
+   produce benefits beyond the original allocations. Protected interests,
+   safety, rights and irreversible losses are not exchangeable credits.
+5. Continuity of obligation: every continuing benefit has a responsible operator,
+   a service standard, a verification schedule and a lawful adaptation path.
+   Periodic review advances a rolling horizon instead of expiring the Method.
+
+The architecture therefore distinguishes three accounting domains:
+
+  R — Reciprocal value: eligible incremental benefits subject to expressly
+      negotiated allocations and reciprocal response schedules.
+  C — Collective value: jointly produced or voluntarily pooled outcomes,
+      governed by approved project charters without implied repayment.
+  P — Protected/non-exchangeable matters: safeguards and factual records that
+      cannot be booked as reciprocal assets, offsets or bargaining leverage.
+
+The three domains are connected through references, never interchangeable by
+default. A Party may record several dimensions of the same project, but no
+economic effect may discharge two obligations. Monetary valuation is used only
+where credible and appropriate; non-monetary performance is assessed by agreed
+physical/service indicators or expressly negotiated milestones. If evidence
+cannot establish equivalence, the Method records that fact and directs the
+matter to calibration or negotiation, not to a fabricated conversion rate.
+
+Ombulis is a verification arrangement, not a new tariff authority or tribunal of
+general jurisdiction. It may detect an imbalance, establish an administrative
+finding within its adopted mandate, and recommend adjustment. It cannot alone
+create a trade restriction, authorize retaliation, waive another treaty right,
+compel legislative appropriations or displace competent dispute settlement.
+It is deliberately compatible in concept with smaller verification modules
+for binary attestation, uncertainty, time performance and institutional
+independence, while remaining usable without them.
+
+===============================================================================
+PART I — FOUNDATIONS
+===============================================================================
+
+ARTICLE 1 — OBJECT, PURPOSE AND OPERATIVE PRINCIPLES
+
+1.1 Object. The Parties establish the Ombulis Verification Method ("Method") to
+verify the integrity, proportionality, attribution and continuity of exchanges
+undertaken under the adopting Agreement ("Agreement").
+
+1.2 Equality of standing. Each Party shall have equal procedural standing,
+equal access to evidence subject to Article 9, the same evidentiary standards,
+equal opportunity to challenge findings and equal rights to request review.
+Differences in population, gross domestic product, fiscal capacity, sector size,
+or bargaining power shall not confer superior decision rights.
+
+1.3 Proportionality of obligation. The Parties shall assess obligations against
+their expressly agreed outcomes, affected sectors, applicable legal duties,
+capacity and documented burdens. Proportionality is not arithmetic parity.
+No general rule shall require a smaller economy to incur the same absolute
+burden as a larger economy, or require the larger economy to grant concessions
+solely because of its size. Allocation shall have an agreed basis and identified
+legal authority. An agreed differential obligation is not evidence of unfairness
+merely because it is differential.
+
+1.4 Integrity of exchange. Every claim of a reciprocal contribution shall be
+traceable to the unique action, verified additional effect, attribution and
+specific obligation against which it is applied. The same attributable effect
+shall not be credited more than once. The Parties shall not treat a declaration
+as implementation, the repeal of a measure already required by law as a new
+concession, or self-imposed expense as compensable benefit.
+
+1.5 Factual and legal separation. A finding that a measure occurred, a valuation
+of its effects, a finding of proportionality under the Method, and a determination
+of legal compliance are separate propositions. Each shall be recorded distinctly.
+A finding in one category shall not be taken as establishing another.
+
+1.6 Proportional administration. Verification effort shall reflect materiality,
+risk, confidentiality, and the costs of obtaining evidence. Small cooperative
+measures may use streamlined assurance; protection, additionality, integrity
+and due process requirements shall not be relaxed.
+
+1.7 Good faith. No Party shall deliberately create an obstacle, inflate its
+costs or estimates, withhold material evidence, divide an intervention into
+duplicated claims, or condition legally required compliance on receiving
+reciprocal value. A Party's disagreement with a technical assessment shall not,
+without additional evidence, constitute bad faith.
+
+ARTICLE 2 — SCOPE, HIERARCHY AND JURISDICTIONAL SAFEGUARDS
+
+2.1 Covered activity. The Method applies solely to obligations and contributions
+expressly designated in an agreed schedule or subsequently admitted in writing.
+Eligible domains may include tariff and quota administration, trade facilitation,
+customs processing, procurement access, certification and regulatory cooperation,
+mutual recognition where lawfully established, infrastructure, data exchange,
+and mutually authorized adjustment programmes.
+
+2.2 No jurisdiction by registration. A unilateral submission, data exchange,
+or technical assessment shall not create an obligation for the other Party,
+expand the Agreement, or waive a reservation, exception, right or defence.
+Legally binding obligations are sourced in the adopting instrument or another
+valid written instrument, not in the Register.
+
+2.3 Relationship with other instruments. The Method shall be interpreted and
+operated consistently with applicable law and the Parties' existing international
+obligations. In particular, implementation must be screened against the
+Canada-United States-Mexico Agreement (CUSMA/USMCA/T-MEC), applicable WTO
+agreements, and relevant domestic implementing authorities. It shall not
+purport to amend a trilateral instrument through a bilateral decision, bind
+Mexico or any other non-party, prejudice their legally protected interests,
+or replace procedures that apply to disputes under other instruments.
+
+2.4 Competent authority. The Joint Verification Commission may administer
+this Method within its delegated powers; all measures requiring enactment,
+implementation, expenditure, regulatory decision, treaty amendment or approval
+shall be referred to the competent authorities. No technical operator may give
+an order to a legislature, court, customs authority or independent regulator.
+
+2.5 Exceptions and protected interests. Applicable exceptions, essential
+security protections, privilege, Indigenous and treaty rights, human rights,
+privacy, legitimate public policy and lawful regulatory autonomy are preserved.
+Article 17 governs non-exchangeability within the Method without narrowing any
+exception or expanding any exemption under another instrument.
+
+2.6 Dispute settlement reservation. The Method shall not determine violations
+of other agreements, prescribe unauthorized suspension of benefits, require
+an exclusive forum, or obstruct timely access to a competent dispute settlement
+mechanism. Consultation here is without prejudice to applicable time limits,
+jurisdictional requirements, forum choice rules and other rights.
+
+2.7 Conflicts. If implementation of a registered response would create a
+plausible conflict with applicable obligations, the affected elective response
+shall be referred for legal review and redesign. Existing legal duties
+continue. No Party shall be required by Ombulis to implement an unlawful action.
+
+ARTICLE 3 — DEFINITIONS AND UNITS OF ACCOUNT
+
+3.1 Agreement: the instrument incorporating this Method, including duly adopted
+schedules and amendments.
+
+3.2 Party: Canada or the United States of America acting through authorized
+representatives. Third-party businesses and subnational entities are affected
+stakeholders, not automatically Parties or debtors.
+
+3.3 Obligation: a duty with an identified legal source, responsible Party,
+eligible domain, performance measure, due date or service frequency, and
+discharge rule. An obligation may be unconditional, reciprocal, contingent,
+maintenance-related or collective.
+
+3.4 Declared commitment: a registered intention, promise or scheduled action
+not yet verified as delivered. Registration creates an audit record, not by
+itself a new duty or verified contribution credit.
+
+3.5 Contribution: an identifiable action, access grant, restraint, service,
+resource or other performance actually delivered and evidenced in accordance
+with Articles 7-9. It may satisfy an obligation without qualifying as new
+reciprocal credit.
+
+3.6 Eligible incremental benefit (EIB): the evidenced improvement caused by an
+eligible action relative to a documented lawful baseline, net of direct
+offsetting effects to the same covered beneficiaries and adjusted to avoid
+duplication. EIB is not a claim for compensation or a measure of all social
+welfare.
+
+3.7 Documented burden: the substantiated implementation, fiscal, opportunity,
+distributional or other relevant burden attributable to the action on the
+grantor or affected persons. Monetizable and non-monetizable elements shall
+be recorded separately. Burden does not itself create EIB.
+
+3.8 Allocation: an explicit reservation or application of a defined share of
+verified eligible effect to one or more designated obligations. It must retain
+an auditable source link and remain within the available quantity.
+
+3.9 Reciprocal response: lawful performance expressly linked to a designated
+trigger through an agreed schedule. It excludes a unilateral punitive response
+based solely on an Ombulis metric.
+
+3.10 Reference baseline: the agreed counterfactual for the incremental effect,
+including legal minimums, pre-existing obligations, exogenous trends and an
+effective date. Operational baselines and obligation baselines are distinct:
+measured improvement over a poor status quo does not convert pre-existing
+compliance into extra credit.
+
+3.11 Proportionality finding: an independent written technical assessment
+against an agreed comparison band, the burden and outcome gates, and the
+evidence quality required by Annex C. It may be supported, outside band,
+indeterminate, ineligible, or pending evidence.
+
+3.12 Collective contribution: an approved input or result under a shared project
+charter, not directly reciprocal unless the Parties explicitly define a separate,
+non-overlapping eligible reciprocal component in advance.
+
+3.13 Non-exchangeable matter: a protected interest or non-monetizable harm
+excluded from reciprocal accounting under Articles 17-18.
+
+3.14 Asymmetric fulfilment schedule: a mutually agreed plan reconciling
+different times, capacities, sectors or types of lawful reciprocal performance
+without creating an autonomous financial debt.
+
+3.15 Continuity obligation: a documented duty to sustain an ongoing benefit or
+verification channel for the applicable duration of its legal and operational
+commitment.
+
+3.16 Business day (BD): a day on which designated administrative offices of
+both Parties are open, as determined by the jointly published Business-Day
+Calendar. Calendar days (CD) mean consecutive days. All deadlines shall identify
+their unit. Where no unit is specified in narrative, Annex D controls.
+
+3.17 No-Fade: the rule preserving the legal status, traceability and continuing
+administration of accrued and active obligations, findings and protections
+unless and until they are lawfully discharged, changed, or terminated, as
+specified in Articles 23 and 25. It does not convert a duly limited substantive
+obligation into a perpetual duty against its legal terms.
+
+3.18 Accounting units. Currency amounts shall be expressed in an agreed base
+currency and price year. Physical quantities retain their native units, such
+as consignments, hours, laboratories certified, or percentage points. The
+Method creates no tradeable currency, transferable instrument, debt security,
+tax, or legal tender. Conversion is permitted solely under Annex C or an
+expressly agreed outcome schedule; incommensurable values remain separate.
+
+ARTICLE 4 — INVARIANTS AND ACTIVATION PROFILES
+
+4.1 The following invariants apply in every profile. They shall be included in
+technical conformance and audit tests (Annex K).
+
+OMB-01  Equal standing: no algorithm, auditor or administrative decision shall
+        allocate rights according to economic size or unilateral funding.
+OMB-02  Legal primacy: no register entry, score or module overrides lawful
+        duties, exceptions, due process or competent dispute settlement.
+OMB-03  Evidence before credit: declarations, estimates and unverified
+        assertions cannot discharge an obligation.
+OMB-04  Additionality: compliance with an existing legal baseline cannot be
+        monetized as an additional concession.
+OMB-05  Separation of benefit and burden: expense, sacrifice and political
+        difficulty do not constitute counterpart value.
+OMB-06  Conservation: no duplicated, orphaned, negative or excess allocation;
+        corrections preserve source history and reverse the affected credit.
+OMB-07  Proportionality over parity: compare agreed outcome and burden standards;
+        a GDP ratio or a trade balance is not a substitute.
+OMB-08  Non-exchangeability: protected matters and irreversible harm cannot
+        be used as bargaining credits or discharged by unrelated benefits.
+OMB-09  Collective integrity: joint value is tracked independently of
+        reciprocal value and recognized as it is actually realized.
+OMB-10  Uncertainty integrity: inadequate evidence remains indeterminate;
+        silence, imprecise bands and opaque modelling cannot prove fulfilment.
+OMB-11  Neutral review: no Party judges its own contested claim conclusively;
+        independence, reasons and challenge rights are preserved.
+OMB-12  No-Fade: reviews, clock expiries, system failure and personnel changes
+        cannot extinguish duties, protected status or outstanding findings.
+OMB-13  Affected-measure containment: disputes and standstills do not
+        automatically interrupt unrelated performance or essential flows.
+OMB-14  Modular non-duplication: imported findings are scoped, linked and
+        versioned; the same outcome cannot be credited across modules twice.
+OMB-15  No automated retaliation: technical detections trigger review, not
+        automatic duties, tariffs, penalties or suspension of existing rights.
+
+4.2 Profile OMB-B (Core Verification). Required capabilities include obligation
+schedules, registration, eligibility screening, evidence, cost disclosures
+proportionate to risk, independent assessment, response sequencing, challenge,
+protection and continuity. Use a shared Secretariat and an independent expert
+roster; no new fund or complex valuation model is required.
+
+4.3 Profile OMB-E (Extended Reciprocity). Adds disaggregated balance monitoring,
+formal capacity and sectoral burden gates, multi-period allocations, asymmetric
+fulfilment, and optional shared projects with separate accounts. Each extended
+domain requires prior methodology approval.
+
+4.4 Profile OMB-I (Integrated Verification). Adds the full interoperability
+contract, cross-module effect registry, complex joint projects or fund if
+authorized, independent data and governance audits, and systematic scenario
+stress-testing. Complexity shall not itself establish superior assurance.
+
+4.5 These profiles are capability packages, not grades of compliance. A basic
+implementation meeting all applicable invariants is conformant. The Parties
+may progressively enable additional domains by signed configuration changes.
+A lower profile shall not erase obligations arising under a previously enabled
+profile; an equivalent alternate administrator or transition plan is required.
+
+===============================================================================
+PART II — ADMINISTRATION AND EVIDENCE
+===============================================================================
+
+ARTICLE 5 — JOINT ADMINISTRATION AND INDEPENDENCE
+
+5.1 Joint Verification Commission (JVC). Establish a bilateral body with equal
+representation and alternating chairmanship; each Party has one collective
+decision position. The JVC approves schedules, parameters, budget, reporting
+and lawful adjustment recommendations, oversees implementation, and conducts
+quarterly review. Substantive configuration changes and amendments require
+express written agreement. Chairmanship does not confer unilateral decision
+power. Lack of consensus shall be recorded without changing the prior rule.
+
+5.2 Joint Secretariat (JS). Maintain the register, verify completeness,
+administer workflow, preserve evidence, calculate disclosed indicators,
+coordinate deadlines, facilitate access and publish reports authorized under
+Article 22. The JS shall not alter independent findings, determine disputed
+legal liability, substitute a value for missing evidence, or approve its own
+contested account.
+
+5.3 Proportionality Review Authority (PRA). Maintain a jointly agreed roster of
+independent auditors and trade economists, supported by relevant sectoral,
+legal, statistical and administrative specialists. The PRA assesses factual
+eligibility, estimates, burden claims, attribution, overlap and proportionality
+under the agreed methodology. Its decisions have only the administrative
+effect granted by the Agreement; no reviewer may issue punitive measures.
+The initial proposed structure is three independent members for material
+findings, with a single reviewer plus quality check for low-risk items.
+
+5.4 Appointment and rotation. The Parties jointly appoint a qualified roster
+and alternates through publicly stated selection criteria. Members shall be
+selected on expertise, independence, confidentiality competence and declared
+interests, not nationality alone. Proposed terms are three years with staggered
+renewal, no role in governmental negotiating instructions for the same case,
+and recorded recusal rules. Rotation, term completion or vacancy does not
+expire an assignment's findings. Case assignment shall follow an auditable
+rotation process with conflicts removed before selection.
+
+5.5 Domestic and counterpart reviewers. Each Party appoints an authorized
+evidence liaison and may submit its own estimate, challenge or counter-evidence.
+They are not neutral adjudicators. Their respective assessments, including
+disagreements, form part of the PRA case file. A neutral reviewer must explain
+why a method or data source was selected; overlap between national estimates
+alone is insufficient to establish proportionality.
+
+5.6 Technical Resolution Panel (TRP). An independent ad hoc panel, distinct
+from the original assessors, shall consider unresolved methodology, evidence
+or review disputes under Article 20. Where a question involves authority or
+legal compliance outside its mandate, the TRP shall identify the issue and
+refer it without deciding it. A separately mandated joint solutions group may
+consider policy redesign under Article 16 and shall not prejudge the TRP.
+
+5.7 Conflict and capture resistance. Full disclosures of relevant financial,
+professional, familial and governmental interests shall be lodged before
+assignment and updated when a conflict arises. Members shall not receive
+case-contingent remuneration, accept direction about outcomes, or perform
+conflicting assignments. Ex parte submissions shall be docketed and disclosed
+subject to lawful security/privacy measures. Recusals, replacements and
+decisions shall be recorded. Removal requires stated reasons and review;
+no Party may remove an auditor because it dislikes a finding.
+
+5.8 Funding. The JVC shall propose a jointly authorized operational budget
+covering staff, secure storage, technical review, reasonable stakeholder
+participation, translation, audit and contingency. A jointly agreed burden
+formula may reflect capacity or actual caseload without altering equal
+standing, reviewer independence or evidence access. Funding is subject to
+applicable appropriations. A funding dispute may limit new discretionary
+tasks but shall not erase register entries or active obligations. The Parties
+shall maintain a fallback custody and review arrangement for interruptions.
+
+5.9 Accountability. Independent annual operational and financial audits shall
+report to both Parties simultaneously. The audit shall cover access logs,
+conflicts, financial controls, allocation conservation, material corrections,
+case aging, confidentiality and maintenance. The JVC shall publish aggregate
+findings and a corrective plan. Existing bodies may perform these functions
+under a lawful mandate and documented segregation of duties; no institution
+need be duplicated solely to use Ombulis.
+
+ARTICLE 6 — ADOPTION, READINESS AND BASELINE CONFIGURATION
+
+6.1 Before activation, the Parties shall agree in writing on the adopting
+instrument, covered domains, exclusions, designation of competent authorities,
+respective duties, protection schedule, verification profile, reviewers,
+challenge route, funding, security protocol and the initial parameter register.
+
+6.2 A readiness review shall test: (a) lawful authority and consent; (b) baseline
+data availability and integrity; (c) measurable obligations; (d) institutional
+and privacy capability; (e) feasibility of independent review; (f) costs of
+verification relative to likely utility; and (g) ability to sustain records
+and services across disruptions. Failure of a readiness criterion shall limit
+the affected activation scope and lead to a remedy or lower-risk pilot, not
+an assumed finding of national non-compliance.
+
+6.3 Each domain schedule shall document the lawful pre-existing floor, actual
+observed status, the reference population, outcome unit, valuation interval,
+method, base period, causal assumptions, FX and inflation conventions,
+seasonality, exclusions, double-counting risks, sectoral safeguards, capacity
+reference denominator, and expected response and maintenance duties. Where the
+Parties cannot agree a reliable method, the domain shall use verified milestones
+or remain non-valued until a method is agreed. No default exchange rate for
+qualitatively different actions shall be inferred.
+
+6.4 Baseline lock. Versioned baselines shall be fixed before credit-bearing
+performance wherever practicable. Objective changes such as a legal amendment,
+new data revision or exogenous shock may warrant a revised baseline prospectively
+or a documented correction of past error. Revisions require stated reasons,
+impact analysis, symmetric application, PRA review and a JVC-approved version.
+No retrospective rebasing to obtain a favorable result is permitted. Original
+and revised reports shall remain reproducible; completed lawful discharge may
+be revisited only through the applicable correction and review process.
+
+6.5 Initial commitments. Pre-existing commitments shall be distinguished from
+new ones. Previously delivered acts shall not automatically receive credit.
+The Parties may expressly admit demonstrable prior incremental performance
+under an agreed cut-off, evidence and non-duplication check; accrued duties
+and external rights are unaffected by this administrative choice.
+
+ARTICLE 7 — CONTRIBUTION REGISTER AND RECORD LIFECYCLE
+
+7.1 Establish a joint, append-only logical Contribution Register (CR). Every
+record shall have a stable unique identifier, revision, status, actor, receipt
+timestamp, evidence reference, legal source and related obligation, and shall
+be linked to any originating record in another module. Append-only means prior
+states and reasons remain reconstructible; lawful confidentiality or deletion
+duties are addressed in Article 9. It does not require a blockchain.
+
+7.2 Register declared commitments before agreed implementation where possible.
+Register delivery events within 15 BD of performance or receipt of evidence
+unless a domain requires faster reporting. The JS shall acknowledge receipt
+within 2 BD; check completeness and admissibility within 10 BD; and issue a
+deficiency notice with reasons if required. The record shall distinguish
+submission, technical verification, valuation, allocation, discharge and
+ongoing continuity. These are independent statuses.
+
+7.3 A commitment without delivery evidence remains DECLARED. A submitted event
+with incomplete evidence remains FILED or EVIDENCE_PENDING; it may be displayed
+as such but carries no verified credit. Upon independent substantiation it may
+be VERIFIED_FACT, after which eligibility and valuation are separately assessed.
+Verified fact may be classified as BASELINE_FULFILMENT, ELIGIBLE_R, COLLECTIVE_C,
+PROTECTED_P or INELIGIBLE. Multiple components require explicit effect IDs and
+non-overlap. Missing evidence is not proof of violation.
+
+7.4 Only eligible verified effects may be allocated to reciprocal obligations.
+An allocation shall state its source effect, amount/quantity, method version,
+beneficiary, period, target obligation and state (reserved or applied).
+Reservations do not discharge obligations. Applied credit does not imply
+complete fulfilment unless the entire obligation is verified.
+
+7.5 Corrections and objections. Either Party may request a correction with
+evidence. Clerical corrections shall be countersigned by a second authorized
+operator; substantive ones require PRA review and Article 20 rights. Append a
+new record linked to the original with reason, date, revised facts, affected
+allocations and any consequential recalculation. No entry shall be silently
+overwritten or erased to change history. Privacy-sensitive material shall be
+removed or restricted where law requires while preserving lawful minimal
+metadata and a record of the action.
+
+7.6 When a correction lowers available credit, the JS shall notify both Parties,
+flag dependent allocations, stop any new allocation from the affected effect,
+and recompute verified discharge only after the applicable review. If a
+previously verified obligation can no longer be established, amend its status
+to disputed or outstanding to the extent authorized by the Agreement and
+determine a lawful correction plan. Do not automatically claw back benefits
+or impair final determinations outside this Method.
+
+7.7 Every Party shall be able to export the shared authoritative case record
+for authorized review. Reconciliation between repositories shall compare
+record IDs, revisions, checksums or equivalent integrity proofs, and authorized
+event histories. In a divergence, preserve both trails, suspend only affected
+credit processing, and refer discrepancy to the JS and PRA.
+
+ARTICLE 8 — ADDITIONALITY, ATTRIBUTION AND CONSERVATION OF COMMITMENTS
+
+8.1 Eligibility test. An R-domain contribution shall satisfy all of the following:
+(a) lawful coverage and agreement on scope; (b) actual performance;
+(c) incrementality above the lawful baseline; (d) credible causal attribution
+to the actor; (e) a specified recipient and period; (f) no prohibited
+conditioning; (g) sufficiently reliable measurement or agreed milestone; and
+(h) non-duplication. Failure of (a), (c), (f) or (h) generally prevents
+reciprocal credit, without necessarily denying that an action occurred.
+
+8.2 Existing-duty firewall. Compliance with an existing legal duty may close
+that duty's compliance record, but shall not simultaneously become a new
+concession. Removal of an unlawful barrier, curing past default or restoration
+of a required service level shall be recorded as restoration or compliance,
+not a credit-generating improvement. A separate improvement genuinely above
+that floor may be admitted with an identified non-overlapping effect.
+
+8.3 Counterfactual control. The PRA shall consider baseline obligations,
+pre-announced changes, unrelated price and demand shocks, substitution,
+pre-existing investment, external assistance, timing effects, displacement and
+counterpart contributions. Evidence of implementing an action does not itself
+establish that all subsequent trade growth resulted from it.
+
+8.4 Allocation conservation. For each effect e measured in a common authorized
+unit, each reserved or applied allocation shall be nonnegative, and the sum
+of all active reservations and applied allocations shall not exceed the
+certified available quantity Q_e. A reservation that converts into an
+application shall be changed atomically, not counted twice. The accounting
+unit and time period shall match the source. Corrections, reversals and
+reallocations require an event trail (Annexes A, D, I). Contingent, projected
+or confidence-limited value shall not be presented as realized credit.
+
+8.5 Effect-level control. Contribution events may produce distinct outcomes,
+but shall be registered at the finest reliable effect level with an economic
+overlap group. Where two measures influence the same shipments or costs,
+measure their combined effect or estimate mutually exclusive marginal effects
+using a jointly selected method. Total allocated benefit shall not exceed
+the verified combined effect. A joint effect that cannot be divided reliably
+shall be recorded in the collective domain or kept indeterminate, not
+arbitrarily split.
+
+8.6 No circular credit. Avoid circular claims in which A grants a benefit
+because B grants a response and each books the entire combined value, or
+where a Party introduces a restriction and later claims credit for removing
+it. A parent project ID shall link related actions and any prior baseline
+degradation. Trust, disclosure or timely filing supports assurance but is not
+a monetary entitlement. No internal administrative transfer creates a real
+economic benefit simply because it appears on both sides of a ledger.
+
+8.7 Time integrity. Recurring benefits may be credited as verified periodic
+flows, or as a defined realized stock against a specified obligation,
+according to the approved schedule. They shall not be booked as both a
+multiyear present value and later repeated annual credits. Time periods and
+benefit vintages cannot overlap. Forecasts may inform planning but not current
+discharge. Late delivery remains late in the timeliness record even if the
+underlying performance is subsequently completed.
+
+ARTICLE 9 — SUBSTANTIATION, EVIDENCE AND CONFIDENTIAL INFORMATION
+
+9.1 Evidence sufficient for an affirmative finding shall be relevant, traceable,
+authenticated where practicable, contemporaneous or credibly reconstructed,
+representative, and reproducible under the documented method. Evidence may
+include enacted measures, official notices, customs and licensing datasets,
+administrative records, audited fiscal data, sampling, independent business
+surveys, service logs, certificates, or statistical analysis.
+
+9.2 Evidence requirements shall be proportionate to claim risk:
+Tier 1 (routine): authoritative legal/action record and corroborating service
+or transaction evidence, reviewed by a second authorized operator.
+Tier 2 (material): independent corroboration, documented sample design or
+population coverage, quantified uncertainty, attribution and opponent review.
+Tier 3 (high-risk): independent replication or equivalent alternative
+assurance, conflict review, sectoral distribution assessment and PRA panel.
+High confidentiality, large credit, protected-interest proximity and novel
+valuation methods may trigger Tier 3 regardless of quantitative materiality.
+
+9.3 For statistical samples, record population, period, selection design,
+weights, exclusions, missingness, nonresponse, sample size rationale and error
+bounds. Sample design and threshold shall be agreed per domain; this Method
+does not prescribe an unsupported universal sample size. Where causal
+inference is used, record model, assumptions, alternatives, diagnostics and
+sensitivity. An official statistic is not automatically causal evidence.
+
+9.4 Burden of substantiation. The claiming Party shall substantiate existence,
+eligibility and size of its claim. The challenger shall identify a specific
+issue and provide evidence or a reason why the needed material is held by
+the other Party. PRA may request further evidence from either side. Refusal
+or inability to disclose shall be recorded with reasons and may prevent
+verification; it shall not by itself establish dishonest intent or breach.
+
+9.5 Access tiers. Public information consists of aggregate methodology,
+non-sensitive decisions and performance summaries. Party-access information
+includes bilateral case material cleared for those personnel. Restricted
+information includes commercially sensitive records, personal information,
+and legally privileged or protected data accessible only to authorized
+reviewers on a need-to-know basis. Prohibited disclosure material remains
+with its lawful custodian; verification may use an independently reviewed
+attestation, secure analysis environment or redacted aggregate where lawful.
+
+9.6 Evidence restrictions. No provision requires disclosure contrary to
+applicable law, applicable essential-security protections, privilege or
+accepted binding confidentiality duties. Record the restriction basis to the
+extent lawfully possible, offer alternative evidence, and assess residual
+uncertainty. A protected refusal to disclose is not equivalent to non-performance.
+If no alternative substantiation exists, mark the underlying claim unverified.
+
+9.7 Technical safeguards. Use role-based least privilege, multi-factor
+authentication where practicable, authenticated transmission, encrypted storage,
+versioned evidence references, access and export logs, segregation of submission
+and review roles, and tested backup/recovery. Sensitive raw data should remain
+with its lawful custodian where analysis can be performed on site or in an
+approved controlled environment. A checksum proves data integrity against a
+known artifact, not truth, authority or economic meaning.
+
+9.8 Retention. The initial administrative target is seven years after closure
+of a record, subject to actual legal retention, privacy and records obligations.
+Preserve relevant evidence during active disputes, audits and legal holds.
+Refresh custodianship if a platform or body changes. No-Fade requires an
+auditable lawful minimum record and surviving obligations, not indefinite
+retention of all personal or commercially sensitive raw information contrary
+to law. Publish a retention schedule and redaction/deletion procedure.
+
+ARTICLE 10 — COST DISCLOSURE AND BURDEN ASSESSMENT
+
+10.1 For each material contribution, file the Cost Disclosure Statement
+(Annex B) concurrently with performance registration or within an approved
+evidence schedule. Identify the bearer, category, causal link, timeframe,
+quantified estimate and range, source, avoided costs, adjustment support,
+distribution and residual non-monetary effects. A low-risk routine
+contribution may reference a pre-approved standardized cost estimate with
+exceptions disclosed. A zero or not-applicable field requires explanation.
+
+10.2 Separate fiscal transfers, real resource use, opportunity cost, compliance
+cost, sectoral adjustment and stakeholder impact. Tariff revenue foregone,
+importer savings and consumer welfare effects may be connected but are not
+identical measures; a transfer shall not be assumed to be a net national
+resource cost. Document the taxonomy and reconcile overlapping categories.
+
+10.3 Distinguish efficient unavoidable burden from avoidable cost, sunk costs,
+administrative inefficiency, unrelated policy choices, political narratives
+and speculative losses. A Party may describe political or social feasibility
+constraints qualitatively, but no political-effort point or politically induced
+expense shall automatically increase eligible reciprocal credit. No Party
+shall be disadvantaged for being administratively efficient.
+
+10.4 Quantification shall use comparable periods and price bases. Report
+gross implementation outlay, verified avoidable or recovered amounts,
+and attributable net efficient burden in separate fields; social and
+distributional information shall remain visible regardless of whether it
+can be monetized. Avoid subtracting the grantor's burden from the recipient's
+benefit to construct a single supposedly universal net value. They serve
+different analytical and decision functions.
+
+10.5 Counterpart review. Within 15 BD of a complete submission, the receiving
+Party may acknowledge as substantiated, challenge existence, attribution,
+magnitude, classification, or duplication, or seek specified evidence.
+Acknowledgment records a position and does not replace independent review.
+No response shall be recorded as REVIEW_OVERDUE, not acceptance; status
+remains subject to available evidence and PRA determination.
+
+10.6 PRA shall review material disagreements at a calibration session under
+Article 12. The PRA may accept part of a claim, reject it for evidence-based
+reasons, request revision or classify it as qualitatively relevant but
+non-monetizable. The disposition shall be noted separately from the valuation
+of the contribution. Neither disclosure of a high burden nor a finding of
+low burden shall alone justify reducing the counterpart's lawful entitlement.
+
+===============================================================================
+PART III — VERIFICATION OF RECIPROCITY
+===============================================================================
+
+ARTICLE 11 — RECIPROCAL OBLIGATIONS AND OUTCOME MATRIX
+
+11.1 The JS shall maintain a Reciprocal Obligations and Outcome Matrix (ROOM)
+linking each legally sourced obligation to its responsible Party, benefit
+recipient, scheduled output, expected result, evidence criterion, baseline,
+allocation ceiling, response trigger, acceptance conditions and maintenance
+channel. Each obligation receives a stable ID even before any action occurs.
+
+11.2 The matrix shall support one-to-one, one-to-many, many-to-one and staged
+reciprocal arrangements. Each relationship requires a designated source effect,
+target duty and authorized allocation limit. An outcome dependency is not a
+new legal obligation. The matrix shall distinguish binding duties, contingent
+responses, optional cooperation, and forecast projects, so plans cannot be
+mistaken for delivery.
+
+11.3 Each binding reciprocal pair or bundle shall specify:
+  (a) source and receiving Party and covered domain(s);
+  (b) the original commitment and counterpart response, including trigger;
+  (c) quantity and unit(s), quality, timing and delivery location/population;
+  (d) an agreed proportionality basis and tolerance, including minimum
+      performance and capacity/sectoral burden safeguards where applicable;
+  (e) treatment of uncertainty, omissions, reversal, partial completion and
+      agreed substitution;
+  (f) the legal pathway and assurance tier required; and
+  (g) continuity, settlement and transition rules.
+
+11.4 Benchmarks shall be established ex ante. Use an agreed target ratio where
+the outputs are genuinely comparable; use outcome-specific targets and
+multi-criteria assessment otherwise. A target ratio may represent a negotiated
+asymmetric exchange. It shall not be retroactively selected merely to fit
+observations. Reference capacity shall relate to the affected activity, e.g.,
+eligible import volume, sector output, affected firms or agency throughput;
+a national GDP ratio shall not be the sole proxy for burden or fair value.
+
+11.5 Coverage changes. New pairs, bundles, cross-sector substitution and
+changes in targets shall require mutual written authorization, legal screening
+and a new schedule version. Existing duties remain in force until superseded
+lawfully. The Parties may negotiate an uncompensated gift, unilateral
+facilitation, or joint benefit; it shall be explicitly classified as such
+without automatic reciprocal debt.
+
+ARTICLE 12 — INDEPENDENT PROPORTIONALITY ASSESSMENT
+
+12.1 Assessment is a sequence of non-substitutable gates. The PRA shall apply:
+
+  Gate 1 — Authority and protection: action falls within scope and does not
+           premise an exchange on a protected matter.
+  Gate 2 — Authenticity and additionality: delivered effect is verified
+           against the lawful baseline and causal attribution is supported.
+  Gate 3 — Outcome performance: agreed minimum, quality, timing, population
+           and applicable sector-specific performance gates are met.
+  Gate 4 — Proportional relationship: where applicable, the comparative
+           outcome is within the approved band, or the agreed non-monetary
+           milestones and multi-criteria requirements are satisfied.
+  Gate 5 — Burden and distribution: credible evidence shows that agreed
+           sectoral, capacity and protected-interest safeguards are met;
+           material unresolved adverse effects require review.
+  Gate 6 — Allocation and continuity: no overlapping credits, unidentified
+           recipient or missing mandatory maintenance plan.
+
+A numerical comparison may support Gate 4; it shall not cure failure of any
+other gate. If the parties agree distinct minimum outcome criteria, passing
+one does not average away failure of another. See Annex C.
+
+12.2 The PRA shall maintain separate EX ANTE and EX POST findings. Ex ante
+assessment of a proposed discretionary reciprocal response examines legal
+readiness, expected proportionality and schedule before elective execution;
+it does not certify actual delivery. Ex post verification uses realized
+performance and revises estimates as evidence arrives. Existing unconditional
+or statutory performance shall not be delayed to obtain an Ombulis finding.
+
+12.3 Independent assessment. Each side may provide methods and weighted or
+bounded estimates. The PRA shall evaluate their source quality, counterfactual,
+uncertainty and overlap; assess alternative plausible models; and document
+the adopted method or unresolved disagreement. Mere numerical overlap,
+especially with extremely broad ranges, shall not establish comparability.
+
+12.4 Findings shall separately identify findings of fact, eligibility,
+individual performance, comparative proportionality, burden safeguards,
+continuity readiness and unresolved legal referral. Permitted overall labels:
+SUPPORTED, OUTSIDE_BAND, INDETERMINATE, INELIGIBLE, PENDING_EVIDENCE or
+NOT_APPLICABLE. An outcome may be OUTSIDE_BAND without a legal breach. Failure
+of a hard legal/protection gate precludes a positive recommendation under
+Ombulis. Where performance is verified but relative valuation is indeterminate,
+record the verified underlying quantity without deeming equivalence established.
+
+12.5 Calibration session. Where methods diverge materially or relevant new
+evidence emerges, the JS shall notify reviewers and convene a session within
+7 BD. Both Parties shall have equal access to the admissible case material,
+may nominate technical specialists and may respond to rival models. The PRA
+shall aim to issue a reasoned finding within 14 BD of the session; one
+reasoned extension may be granted under Annex D. Original assessments and
+any dissent remain linked. No outcome shall be deemed positive upon expiry.
+
+12.6 Material changes. Forecast variance, data revisions, legal amendments,
+sectoral shocks, or changed performance may trigger re-assessment. The revised
+finding shall identify its prospective or retrospective scope and correction
+effects, and be issued as a new version. Observed fulfilment is not undone
+solely because a different valuation model becomes available later; correction
+of demonstrated past error and the legal effect on discharge are separately
+considered under Articles 7 and 20.
+
+12.7 The PRA's technical conclusion shall not be subject to revision by the
+JVC to achieve a preferred political result. The JVC may refer it for
+independent reconsideration, change an agreed method prospectively, or agree
+a legally authorized modification of the underlying obligations, in each
+case recording reasons and preserving original findings.
+
+ARTICLE 13 — RECIPROCAL RESPONSE AND SEQUENCING PROTOCOL
+
+13.1 Trigger. A response clock opens only when a trigger identified in an
+agreed reciprocal schedule is verified as having occurred, or the schedule
+expressly specifies another verifiable trigger such as an effective date.
+A unilateral registry entry cannot start a binding reciprocal obligation.
+The JS shall issue an authenticated trigger notice with duty ID, triggering
+event, timestamp, controlling schedule, response owner, response deadline
+and any prerequisite finding.
+
+13.2 Standard response window. Unless the controlling schedule provides a
+different lawful period, within 30 BD of authenticated notice the receiving
+Party shall (a) deliver the agreed response and file evidence; (b) submit
+its pre-agreed implementation plan and proposed delivery date for approval;
+(c) seek a reasoned extension or adjustment; or (d) identify a reasoned
+objection with evidence. Submission of a plan is not delivery. A proposed
+new delivery date does not substitute for an existing binding date without
+the authorized written approval. A Party shall not be prevented from
+fulfilling an already due unconditional obligation while a plan is reviewed.
+
+13.3 Sequencing. For a staged reciprocal exchange, the matrix shall designate
+which tranche is conditional and what evidence unlocks it. Unless the applicable
+instrument provides otherwise, performance that is not expressly conditional
+continues. A disputed assessment shall not block unaffected tranches or
+urgent lawful measures. Pre-clearance of future steps is limited to the
+discretionary actions for which the Parties have agreed such a procedure.
+
+13.4 Review and release. PRA shall assess the proposed elective response;
+JS shall record the finding and legal readiness check; the responsible
+competent authority shall decide implementation. Following execution, actual
+evidence is registered; eligible realized allocations may be applied. If a
+proposed response falls outside the band, the Parties shall consider scaling,
+different sequencing, additional support, or another lawfully agreed outcome
+before treating it as a reciprocal equivalent. No unsupported elective
+response shall be designated verified proportional.
+
+13.5 Partial fulfilment. A partial delivery shall receive recognition solely
+for the evidenced eligible portion, subject to all gates and source limits.
+Track the outstanding remainder, quality failures and due dates separately.
+Where a minimum indivisible milestone is essential, partial progress may
+be recorded but shall not discharge that milestone. Excess voluntary
+performance has no automatic entitlement to a future response; identify it
+as unallocated unless otherwise expressly agreed.
+
+13.6 Stalls. Upon missing the applicable milestone or plan deadline, JS shall
+issue a notice identifying the outstanding duty and whether the delay is
+disputed, excused, accommodated by standstill or unexplained. Within 5 BD
+the responsible Party shall supply a status and remedial proposal or explain
+why it cannot. A second consecutive missed milestone in the same sequence
+requires a JVC corrective review; a third requires a formal continuity and
+capacity review and consideration of Article 20 referral. One material
+failure may be escalated immediately. The history of stalls shall remain
+visible; clock extensions are not a reset of prior delays.
+
+13.7 Mutual adjustment. Substitution, re-phasing, or supplemental delivery
+shall identify the obligation and agreed effect to be satisfied; PRA shall
+assess non-duplication and proportionality. No unilateral switch of sector,
+beneficiary or quality is sufficient. Existing duties are altered only
+through the applicable legal procedure. Delivery voluntarily undertaken at
+risk before approval receives no assured credit.
+
+13.8 No automated enforcement. Alerts, status transitions and recorded
+imbalances trigger notice, consultation, review or a pre-authorized lawful
+administrative action. They do not automatically increase tariffs,
+withhold essential goods, impose fines or authorize suspension of another
+agreement's benefits. Any separate remedy must have an independent legal basis,
+use the competent forum and observe proportionality and procedural requirements.
+
+ARTICLE 14 — BALANCE-OF-BENEFIT MONITORING AND CORRECTIVE CALIBRATION
+
+14.1 Maintain a quarterly Balance-of-Benefit Assessment (BBA) disaggregated by
+sector, obligation cohort, direction, measurement period and modality. Report
+verified delivery against each Party's own scheduled obligations, reciprocal
+comparison against approved ratios or milestone baselines, capacity-sensitive
+burdens, evidence coverage, timing, unresolved effect corrections, shared
+outputs and maintenance deficits. Do not use bilateral merchandise trade
+balances, national GDP or the number of register rows as a reciprocity score.
+
+14.2 A directional delivery rate compares eligible completed performance to
+the scheduled target in the same unit, allowing comparison of progress against
+agreed obligations without treating unlike currencies or units as directly
+exchangeable. Denominators shall include duties due in the cohort and carry
+forward unresolved overdue amounts; exclude future amounts and mutually
+approved extinguishments, and display suspended or re-phased duties separately.
+Unknown delivery shall be displayed as uncertainty, not zero performance.
+
+14.3 Balance measurement. Annex C provides a comparable monetary ratio and
+a dimension-specific milestone alternative. The BBA shall retain denominators,
+raw uncertainty ranges, method and cohort versions. Do not calculate aggregate
+ratios across incompatible domains. A portfolio-level presentation may
+aggregate only non-overlapping values with a common approved unit and price
+base; it shall not obscure sectoral or protected-interest failures. Any
+optional descriptive composite must be supplemental, clearly justified,
+and unable to change a duty or trigger a sanction.
+
+14.4 Initial materiality trigger. Where data are sufficient, an outside-band
+finding over two consecutive completed quarterly reviews for the same
+comparable cohort shall open a Corrective Calibration Review (CCR). A single
+material divergence, essential-service risk, possible manipulation or
+distributional injury may trigger a review immediately. An indeterminate
+result over two reviews shall trigger a measurement and evidence improvement
+review, not an imbalance finding. The JVC shall monitor both snapshot and
+cumulative vintage performance so an old unresolved shortfall does not
+disappear from the latest quarter's denominator.
+
+14.5 Corrective calibration requires the PRA to distinguish forecast error,
+exogenous changes, attribution errors, legitimate scheduled asymmetry,
+capacity or implementation constraints, actual delivery deficit and legal
+issues. Both Parties shall supply relevant information; a Party reasonably
+believed to hold material evidence shall produce it lawfully or explain its
+absence. There is no presumption of legal wrongdoing solely because one
+Party has benefited more. The responsibility for substantiating an adverse
+finding remains with the asserting party or reviewing authority under
+Article 9.
+
+14.6 Within 20 BD of CCR opening, the JS shall submit a recommended analysis
+and the PRA shall review it. The JVC shall meet within 10 BD following the
+finding to record one or more actions: accept justified asymmetry; correct
+the measurement; restore planned delivery; review capacity support; re-phase
+with agreement; devise a joint solution; or refer an unresolved question.
+Every action shall have an owner, evidence criterion, due date, and follow-up.
+Budget and legal authority shall be identified for any new intervention.
+
+14.7 Persistent imbalance is diagnostic. It may be referred under Article 20
+and inform negotiations or legally available procedures; neither the BBA
+nor the CCR itself creates a debt, mandatory equalization payment, sanction,
+or right to take a countermeasure.
+
+ARTICLE 15 — ASYMMETRIC FULFILMENT AND ADJUSTMENT PROTOCOL
+
+15.1 Where strict contemporaneous matching is infeasible but cooperation
+remains lawful and worthwhile, the Parties may approve an Asymmetric
+Fulfilment Schedule (AFS). The AFS accommodates documented capacity differences,
+time lags, sectoral constraints, mutually agreed phased delivery and
+incommensurable outcomes. It shall not be imposed by the larger, earlier
+performing or otherwise stronger Party.
+
+15.2 An AFS shall record the source obligations; type, reason and expected
+duration of asymmetry; verified fulfilment to date; quantity or milestones
+remaining; review dates; alternative authorized means of performance;
+capacity supports; distributional protections; plan for correction; and
+lawful discharge criteria. State whether the underlying legally due date
+has actually been amended. A technical plan alone cannot alter it.
+
+15.3 Remaining scheduled performance is an outstanding performance balance,
+not a financial loan, tradable claim, enforceable private debt, or interest-
+bearing liability under the Method. No compounding, penalty interest,
+automatic inflation or escalating reciprocal demands shall be inferred.
+The Parties may express money-equivalent remaining performance only where
+the schedule uses an approved common unit. For dissimilar outputs, retain
+the original native milestones and independently verified cooperative acts.
+
+15.4 Progress. Apply only verified, authorized, non-overlapping performance
+against an AFS balance. Record any partial fulfilment and unresolved remainder.
+Cooperation unrelated to the listed outcome is not a repayment unit unless
+the Parties adopt a substitution through Article 13. A shared investment
+does not discharge the AFS merely because it benefits both Parties.
+
+15.5 Resolution may include full verified fulfilment; agreed substitute
+performance; capacity support followed by performance; lawful mutual
+recalibration; or express lawful waiver or reclassification to voluntary
+collective contribution if appropriate. No obligation or balance is forgiven,
+removed or deemed satisfied solely because a review date passes, cooperation
+continues, a threshold is exceeded or a Party's capacity changes. Waivers
+must identify scope, legal basis, decision-makers and surviving duties;
+retain the historical record without prejudice to third-party rights.
+
+15.6 Persistent unserviceable balances shall trigger CCR and optional TRP
+review rather than becoming permanent leverage. The PRA shall diagnose whether
+the measure was ill-designed, the capacity benchmark unrealistic, the value
+overestimated or the original legal obligation genuinely unmet. A mutually
+agreed lawful redesign or settlement may resolve the imbalance without
+requiring mathematical zero. Both Parties retain equal standing and
+challenge rights.
+
+ARTICLE 16 — COLLECTIVE INVESTMENT AND JOINT SOLUTIONS
+
+16.1 The Parties may approve collective programmes that create public or
+shared value not captured by direct reciprocal exchange, including common
+border-processing infrastructure, interoperable data standards, testing
+capacity, shared monitoring, secure data facilities and lawful adjustment
+support. Approval of a project shall specify its legal basis, beneficiaries,
+governance, expenditure authority, asset ownership, operating responsibility,
+evaluation and exit arrangements.
+
+16.2 Collective investment register. Record verified Party inputs (funding,
+personnel, equipment, services) and realized joint outcomes separately.
+A contribution to a shared project is not inherently a reciprocal asset,
+and joint outputs shall not be credited as if each Party separately created
+their whole value. If an expressly designated component satisfies an R-domain
+obligation, reserve and apply the independent effect with a non-overlap
+check, leaving the remaining collective outcome identified in domain C.
+
+16.3 Shared Investment Fund (SIF). An optional, rather than mandatory,
+administrative vehicle may receive authorized joint financing. It shall
+require a separate approved charter, domestic appropriation and other legal
+authorities, procurement controls, disbursement rules, asset disposition,
+independent audit and project-level accountability. In its absence, Parties
+may fund projects through existing authorized programmes with equivalent
+recordkeeping. This Method itself does not establish a legal fund or commit
+money.
+
+16.4 SIF governance. Each Party has equal governance standing; a jointly
+selected independent project or audit expert may advise or assess compliance.
+Funding shares shall be negotiated, transparent and lawful. Proposed
+expenditures shall identify procurement, competition, grants and safeguards
+review, budget owner, milestones and payment evidence. No reviewer may
+authorize a disbursement merely by assigning a benefit value. Disbursements
+require authorized financial approvals and independent audit.
+
+16.5 Funding records shall distinguish pledged, appropriated, contracted,
+disbursed, received and verified expended amounts. In-kind contributions
+shall use documented valuation without counting the same resource twice.
+Reconcile opening cash + authorized receipts − disbursements ± reconciled
+adjustments = closing cash. Cash expenditure is not realized outcome;
+report performance against independent project measures and maintenance.
+
+16.6 Joint Solutions Procedure (JSP). Either Party may propose a focused
+joint design exercise when a persistent imbalance, incompatibility,
+capacity bottleneck or shared problem cannot be adequately resolved by
+ordinary reciprocal sequencing. The JVC shall evaluate the proposed
+mandate, objective, benefited groups, cost, legal scope and timeline within
+10 BD. A jointly appointed group with relevant independent expertise
+shall assess at least the status quo, direct reciprocal options, phased
+fulfilment, and shared approaches where feasible.
+
+16.7 The group shall normally present a proposal within 60 CD, identifying
+alternatives, comparable costs, expected outcomes and uncertainties,
+distribution, safeguards, ownership, operations, financing and metrics.
+Recommendations are advisory and do not displace independent valuation or
+dispute review. Any adopted project shall enter the appropriate domain and
+follow ordinary evidence, authorization and maintenance procedures.
+
+16.8 A shared project may generate a surplus of realized benefits over its
+resource cost, or fail to deliver forecast benefits. Neither outcome
+violates conservation of commitments; the invariant constrains attribution
+and allocation, not the creation of economic value. Unassigned collective
+benefits and voluntary contributions may be acknowledged without generating
+an implied right to payment or offset.
+
+ARTICLE 17 — PROTECTED INTERESTS AND NON-EXCHANGEABLE MATTERS
+
+17.1 The Parties shall maintain a Protected Interests Schedule (PIS) identifying
+matters excluded from exchange within the Method. Mandatory minimum exclusions
+are human life and dignity, fundamental and applicable treaty rights,
+Indigenous and constitutional rights, essential health and safety protections,
+legitimate security and privacy protections, and the exercise of lawful
+regulatory autonomy as such. No Party may sell, waive or trade a protected
+right through an accounting entry or agreement under this Method lacking
+the necessary independent legal authority.
+
+17.2 Particular measures may be designated with a description, legal basis,
+covered interest, scope and rationale. The PIS is a floor for the Method's
+non-exchangeability screening, not an exhaustive statement of legal
+exceptions. Designation does not automatically determine legality under
+another agreement, and omission from the PIS does not defeat applicable law.
+The Parties may add or revise express entries through written agreement,
+and shall update documentation to recognize independently applicable legal
+protections. Protected matters remain non-exchangeable even where not yet
+documented.
+
+17.3 The protection applies to the interest and properly scoped action, not
+all actions in an entire sector or all conduct by an invoking Party.
+Separate ordinary elective trade facilitation from performance that is
+legally required to safeguard a protected interest. Where a separable
+component legitimately provides incremental reciprocal benefit without
+commodifying the protected interest, it may be assessed only after legal
+screening and clear demarcation of the component.
+
+17.4 An invocation shall identify the relevant measure and extent of
+non-exchangeability to the maximum lawful degree. Confidential or security
+information is subject to Article 9. The PRA may assess whether a particular
+credit claim fits the registered boundary, but shall not declare an
+applicable legal exception void or decide whether a Party can invoke a
+security exception under another instrument. Coordinate with competent
+authorities if a legal question remains.
+
+17.5 A challenge may question misclassification, scope, evidence or a claimed
+separable credit. It shall not place the existence of a protected right
+at the disposal of a bargaining committee. Confirmed misclassification
+requires correction of the credit or obligation link, proportionate
+containment of the affected elective transaction, and referral if necessary.
+No wholesale cancellation, deprivation of rights or automatic retaliation
+shall follow.
+
+17.6 Essential-flow safeguards. The Parties shall not design reciprocal
+triggers that intentionally restrict urgently needed food, medicines,
+medical supplies, humanitarian shipments or other legally protected or
+essential flows as leverage. Genuine lawful public health, safety and
+security controls shall remain available to competent authorities. The
+JVC shall maintain a contingency channel for consultation, alternative
+verification and continuity when affected trade includes essential goods.
+
+ARTICLE 18 — IRREVERSIBLE HARM AND NON-MONETIZABLE OUTCOMES
+
+18.1 An admitted reciprocal arrangement shall not attempt to offset verified
+irreversible harm, human injury, destruction of irreplaceable assets or
+infringement of protected rights by booking unrelated economic benefits.
+Such matters shall be recorded, where relevant and lawful, in a separate
+Non-Exchangeable Impact Record (NEIR), with confidentiality, evidence,
+scope and follow-up status.
+
+18.2 The record shall distinguish reported allegation, verified fact,
+contested attribution and impact. Neither affected persons nor a Party shall
+be obliged to disclose sensitive personal details or waive legal rights to
+obtain recognition. The existence, causation and seriousness of an alleged
+impact may be examined with due process and suitable evidence, but it shall
+not become reciprocal credit, dignity points, tradable compensation units
+or an automatic debit.
+
+18.3 Appropriate remedies, compensation, regulatory protection, restoration
+and access to relevant legal processes remain governed by their independent
+legal bases. Recording an impact is not a settlement, admission of fault,
+substitute for remediation, or valuation of human dignity.
+
+18.4 If harm arises in a covered intervention, the JVC shall evaluate the
+safety/protection gate, prevent further exchange-based conditioning of the
+affected matter, seek lawful remediation, and adjust the elective transaction
+as authorized. Unrelated verified obligations continue. Any record closed
+for administrative purposes retains a lawful audit trail; no set of monetary
+entries cancels the harm record.
+
+===============================================================================
+PART IV — CONTINUITY, CORRECTION AND ACCOUNTABILITY
+===============================================================================
+
+ARTICLE 19 — CONTINUITY OBLIGATIONS AND BENEFIT MAINTENANCE
+
+19.1 For every continuing benefit, the adopting schedule shall identify a
+Maintenance and Continuity Plan (MCP) with owner(s), legal source, service
+standard, baseline, reporting frequency, evidence, funding dependencies,
+failure conditions, lawful contingency and restoration arrangements. A
+recipient and grantor may each have relevant duties; responsibility is
+assigned by actual control and legal obligation, not assumed to fall solely
+on the recipient.
+
+19.2 An episodic completed benefit need not generate an invented perpetual
+maintenance duty. The schedule shall mark it as a one-time completion with
+evidence retention and any express surviving duties. A continuous customs
+service, licence access channel, interoperable standard, shared IT service,
+or maintenance of a reduction in covered obstacles shall have an MCP
+appropriate to its legally agreed duration.
+
+19.3 Maintenance metrics shall measure delivered service and quality,
+not simply whether a responsible office exists or a notice was issued.
+Examples include median and upper-tail clearance time, channel availability,
+sampled processing quality, proportion of valid certifications recognized,
+timely corrective response and completion of preventive maintenance.
+No acceleration target authorizes unsafe inspections, diminished regulatory
+safeguards or unjustified reordering of traders.
+
+19.4 A detected deficit shall create a maintenance event linked to original
+commitment, baseline, cause, affected benefit, responsible duty, current
+status and restoration plan. Notify the responsible office within 2 BD of
+identification; obtain a response within 10 BD; review recurring or material
+deficits within the next 20 BD or immediately if urgent. A deficit shall
+not automatically undo already realized benefit; record reduced subsequent
+flows and assess any continuing duty through the agreed mechanism.
+
+19.5 Reinvestment or repair shall address the cause, with competent approvals
+for additional expenditure. Capacity failure, exogenous disruption, abuse,
+data gaps and legal change shall be distinguished. Where an operator
+cannot maintain the level, consider capacity assistance, alternate
+channels, lawful modification or a standstill for the affected duty.
+No-Fade preserves the underlying record and applicable obligations.
+
+19.6 Quarterly Continuity Report. List each active benefit and its MCP,
+status, evidence date, measured service, exceptions, outstanding deficits,
+owner, actions and next verification. Report settled and transferred
+responsibilities as separate statuses. The JS shall flag unassigned owners
+and unresolved service gaps; lack of a report is itself an evidence gap,
+not proof that the service ceased.
+
+ARTICLE 20 — CONSULTATION, CHALLENGE AND REVIEW
+
+20.1 Either Party, through its designated liaison, may submit a structured
+challenge concerning registration, eligibility, cost, attribution, method,
+allocation, proportionality, timing, protected classification, confidentiality,
+maintenance or governance. Affected stakeholders may supply evidence or
+request review via the applicable lawful channel; the Parties shall maintain
+an accessible evidence submission and complaint process. This provision
+creates no new private right of action.
+
+20.2 The challenge shall identify the record, disputed proposition, requested
+outcome, material supporting evidence and applicable legal or methodological
+basis. JS shall acknowledge within 2 BD, notify the counterpart and docket
+the case. Provide both Parties an opportunity to respond within 15 BD to a
+complete challenge, subject to justified extension and emergency handling.
+
+20.3 Internal resolution. JS may correct undisputed clerical errors; material
+technical disputes go to PRA calibration. For findings not resolved after
+calibration, either Party may request TRP review within 20 BD of service of
+the finding, or later upon materially new evidence with stated reasons.
+A challenge does not erase existing findings; mark the challenged portions,
+freeze new allocation of materially contested effects where necessary, and
+publish their current provisional consequences. Continue unaffected duties.
+
+20.4 TRP constitution. Select three independent qualified members from the
+agreed roster who did not make or materially influence the challenged finding.
+A contested conflict shall be resolved via the pre-agreed assignment
+procedure; qualified alternates may be assigned without new political
+approval. If panel formation is impossible, record the impediment and use
+the Agreement's alternate or competent dispute pathway. No silence shall
+default to one Party's estimate.
+
+20.5 TRP shall provide a written recommendation within 60 CD of constitution
+and receipt of complete admissible materials, with a reasoned extension if
+needed. It may affirm, revise or remit an administrative finding within its
+delegated mandate; recommend methodology correction, separate factual and
+legal questions, and identify unresolved uncertainty. Any binding effect
+requires express authorization in the adopting instrument. Its reasons and
+dissent, if any, shall be available to both Parties with lawful redactions.
+
+20.6 JVC shall promptly convene to act on the recommendation within its
+mandate or refer the matter to the competent authorities. A technical
+impasse does not compel new terms. The Parties retain applicable dispute
+settlement rights and time limits; this sequence shall not require a Party
+to exhaust Ombulis procedures where doing so would impair those rights.
+
+20.7 Good-faith use of review, disclosure of legitimate uncertainty, and
+assertion of applicable confidentiality shall not trigger retaliation.
+Unfounded or repeated claims may be streamlined through reasoned consolidation,
+not dismissed automatically because of the identity or size of the claimant.
+
+ARTICLE 21 — STANDSTILL, EMERGENCY SAFEGUARDS AND RESTORATION
+
+21.1 A Party facing a documented extraordinary disruption or materially
+unacceptable harm from a specific scheduled elective performance may
+request a narrowly scoped temporary Standstill and Restoration Plan (SRP).
+The request shall identify the precise obligation, legal basis, actual or
+imminent condition, evidence, alternatives, affected persons, proposed
+duration/review cadence, scope of continued performance and restoration
+conditions. Nothing here creates a right to suspend a legally binding duty
+without the authority required by that duty.
+
+21.2 Where the adopting instrument expressly pre-authorizes a provisional
+standstill, the Party may invoke it in accordance with that authority and
+notify the other Party as soon as lawful and practical, ordinarily within
+2 BD. Otherwise, the proposed suspension awaits written agreement or
+competent authorization. Regardless, independently available lawful urgent
+health, safety, security or emergency measures need not await an Ombulis
+finding. The Method shall only record and assess their trade-related effects
+within its remit.
+
+21.3 The JS shall mark the affected duty and convene an initial review within
+5 BD of notice, prioritizing urgent cases. The PRA shall review technical
+necessity, scope, comparability and alternatives; competent authorities
+determine legal permissibility. The JVC shall consider minimal scope,
+essential-flow safeguards, lawful means of mitigation and a dated
+restoration plan.
+
+21.4 Rolling review. The initial standstill review interval is no greater
+than 30 CD during active disruption; extraordinary circumstances may warrant
+a reasoned shorter or longer interval, subject to lawful constraints.
+Conduct an enhanced independent review when standstill reaches 90 CD and
+at every subsequent 90 CD milestone. Repeated use or extensions shall
+require current evidence and examination of alternatives, not a fixed
+renewal count. These intervals are review deadlines, not automatic expiry
+or renewal of legal authorization. A missed review shall escalate and
+remain flagged; it shall not silently grant further suspension.
+
+21.5 Preserve outstanding duties and affected credit records. During an
+authorized suspension, show both the original due date and standstill
+state; distinguish elapsed clock time, excused time and revised schedule.
+No new credit accrues solely from invoking or ending a standstill. The
+other Party continues unrelated legal obligations. Suspend only affected
+elective workflow to the extent authorized; continue protected/essential
+functions through lawful alternatives.
+
+21.6 Restoration. The responsible Party shall implement a lawful restoration
+or replacement plan when criteria are met and authorization so requires.
+Verify restoration against the applicable service or commitment baseline,
+reopen or resume response sequencing as legally agreed, record residual
+effects, re-evaluate outstanding performance, and publish a closure or
+continued-review record. Restoring a pre-existing duty is restoration, not
+a new bargaining credit.
+
+21.7 Extra-ordinary controls remain subject to legally required duration
+limits and termination conditions. No-Fade is a record and continuity
+principle, not authority to extend a temporary statutory power beyond its
+terms. If legal authorization lapses, record the fact and refer to the
+competent authority; do not automate continuation of an unlawful control.
+
+ARTICLE 22 — REPORTING, AUDIT AND INTEGRITY CONTROLS
+
+22.1 Monthly operational reporting shall identify open commitments, due and
+overdue milestones, evidence gaps, active challenges, pending allocations,
+standstills and maintenance deficits. Quarterly reports shall include BBA,
+PRA findings, correction log, fund or joint-project accounts where enabled,
+protected-matter screening, continuity and unresolved risks.
+
+22.2 At least semi-annually, publish accessible aggregated non-sensitive
+information: method versions, numbers and classes of commitments, supported
+and indeterminate findings, delivery and maintenance trends, material
+corrections, independent audit summary and corrective progress. Disaggregate
+where useful without revealing personal data, commercial secrets or
+sensitive details. Report missingness and uncertainty, and avoid league
+tables based on uncomparable sectors.
+
+22.3 Independent audit shall reconcile the Register, matrix, allocation
+journal, evidence custody and project accounts. Test a risk-based sample of
+source data, overlap groups, reviewer conflicts, approvals, status transitions
+and controls. Test one complete restoration of approved records from backup
+at least annually, and repeat after major platform change. Verify access
+controls, key recovery, revocations and correction reproducibility.
+
+22.4 Integrity response. Suspected manipulation shall trigger preservation
+of lawful evidence, notification to both Parties through secure channels,
+segregation of compromised accounts, an independent investigation and
+targeted pause on affected credit. Distinguish administrative error,
+model uncertainty, negligent control failure and deliberate misrepresentation.
+Findings and response shall have due process. No Party-wide automatic
+penalty follows from one data incident.
+
+22.5 Develop an authorized alternate paper or secure file-based procedure
+for system outages. Number submissions and issue signed receipts; reconcile
+after restoration using stable IDs, duplicate detection and independent
+checks. Technical outage shall not terminate legal obligations or cause
+duplicate benefit credits. Conflicted or missing events remain flagged
+until reconciled.
+
+22.6 External observations and audit findings shall be considered under
+the same evidence and confidentiality rules. Publication shall not falsely
+imply third-party endorsement or legal determination. Audit recommendations
+shall have owners, due dates, risk levels and documented dispositions.
+
+ARTICLE 23 — ROLLING HORIZON AND NO-FADE CONTINUITY
+
+23.1 Continuing operation. The Method shall operate on a rolling horizon
+without an automatic sunset clause of its own, subject to the duration, legal authority,
+amendment and termination provisions of the adopting instrument. Each quarter
+shall advance the forward review and planning horizon by one quarter. No
+affirmative reauthorization at each review is required merely to preserve
+otherwise valid existing obligations. Reviews are for adaptation, oversight
+and decisions, not automatic expiry.
+
+23.2 Establish a rolling twelve-month operational forecast and a quarterly
+review calendar. The JVC shall review registers, BBA, continuity, outstanding
+balances, evidence disputes, emergency controls, shared projects, funding,
+independence, and planned actions. It shall confirm the current operational
+record and approve amendments or corrective plans where needed. Budget
+authorization remains subject to actual law and appropriation.
+
+23.3 NO-FADE CLAUSE. Except to the extent lawfully discharged, amended,
+terminated or superseded under the applicable instrument:
+  (a) all active obligations, outstanding performance balances, verified
+      allocations and unfulfilled maintenance duties retain their status;
+  (b) all protections, evidence restrictions, review rights, open challenges,
+      correction histories and applicable finality rules remain effective;
+  (c) failure to convene a review, failure to reach consensus, missed reporting,
+      administrative reorganization, lapse of a planning window, change of
+      reviewer, temporary interruption, or expiry of a technical credential
+      shall not by itself extinguish, waive, satisfy, restart or diminish
+      any such obligation or protection;
+  (d) every open item shall carry forward into the next operational period
+      with original source, schedule and history; and
+  (e) the Parties shall promptly designate replacement administration and
+      evidence custody where institutions or technical systems change.
+
+23.4 No silent renewal of unlawful authority. A periodic review or No-Fade
+clause cannot create fresh expenditure authority, extend a time-limited
+substantive obligation beyond its legal terms, or override statutory or
+treaty limits. Identified legal expiry shall be recorded as such, not as
+technical fulfilment; any obligation to negotiate a successor or complete
+accrued responsibilities is assessed separately. No-Fade therefore preserves
+lawful continuity, not perpetual consent without a route to change or exit.
+
+23.5 Review failure. If a quarterly review is missed, the JS shall circulate
+an exception report within 5 BD, schedule a replacement as soon as practicable,
+normally within 15 BD, and maintain the last valid configuration. No
+unilateral amendment, reset of baseline, write-off, credit erasure or
+automatic imposition of emergency controls is permitted.
+
+23.6 Continuity during disagreement. When the JVC cannot agree on a change,
+existing lawful terms continue. Record positions, interim lawful safeguards,
+next consultation date and referral options. The Parties may continue
+unaffected verification using the last agreed method. If a method is no
+longer sound, disputed new value claims are marked indeterminate pending
+recalibration; underlying legal obligations are not thereby suspended.
+
+ARTICLE 24 — INTEROPERABILITY AND MODULAR HYBRIDIZATION
+
+24.1 The Method may operate as a standalone verifier or be activated as the
+contribution integrity and proportional reciprocity module of a broader
+verification architecture. Annex I establishes the common data contract,
+scope boundaries and authority-preserving integration requirements.
+
+24.2 Ombulis owns the method-specific assessment of eligibility, distinct
+recipient benefits and grantor burdens, proportionality for negotiated
+exchanges, allocation anti-duplication, asymmetric schedules, collective
+accounting and continuity. It shall consume independently scoped facts
+from other authorized modules without delegating its responsibility to
+decide these questions under the Method.
+
+24.3 Possible companion interfaces:
+  Ekamsaf — discrete factual predicate/commitment verification. May provide
+    an attested true, false or indeterminate result concerning implementation,
+    source authenticity or a contractual milestone. Does not establish value.
+  Sichfasen — uncertainty, conditional commitments and evidence-state handling.
+    May provide scoped ranges, unresolved conditions and disclosure status;
+    Ombulis uses them without converting probabilities into additional credit.
+  Tecunia — processing-time performance or scheduled time units. May supply
+    observed duration, baseline, due time and source-linked variance; the
+    same time saving shall not also be booked as monetary credit for the
+    same duty absent an expressly authorized non-overlapping allocation.
+  Nanmotai — institutional independence and anti-capture assurance. May supply
+    conflict, concentration, access and audit signals; a captured-source
+    finding triggers review of affected evidence, not automatic Party guilt.
+These are proposed compatibility roles, not representations that the existing
+versions implement these exact interface fields. Adapters require validation
+against actual companion specifications and express adoption.
+
+24.4 Each imported assertion shall identify module, specification version,
+schema version, source effect ID, legal scope, method version, evidence
+reference, observed period, status, confidence/uncertainty as applicable,
+attesting authority and validity/review condition. A source assertion never
+automatically authorizes a financial transfer, allocation or countermeasure.
+
+24.5 Common effect index. Where interconnected modules measure the same
+economic effect, maintain a shared effect or overlap identifier scoped to
+beneficiary, period and causal action. The coordinating instrument shall
+name one authority for the allocation journal and ensure that module
+outputs are reused as evidence or non-overlapping performance, not duplicated
+credits. Failure of a cross-module duplicate check shall quarantine the
+affected claimed credit before application.
+
+24.6 Conflicts. If imported assertions disagree, maintain their scope,
+timestamps and versions; examine differing definitions, baselines, observation
+periods and assurance. Mark affected Ombulis findings indeterminate or
+under review; use an independent authorized validation pathway. Do not
+privilege whichever module produces a desired result. Certainty imported
+from a binary predicate cannot remove economic measurement uncertainty.
+
+24.7 Disconnection. A companion module may be replaced, upgraded or
+lawfully deactivated without automatically extinguishing Ombulis records
+or obligations. Provide a validated mapping, equivalent evidence channel,
+version compatibility assessment, rollback and archive. In an outage,
+use fallback review under Article 22 and pause only affected new allocations.
+No external module may write, erase, or settle an Ombulis claim without
+authorization through the designated authority.
+
+ARTICLE 25 — ENTRY INTO FORCE, AMENDMENT AND ORDERLY TRANSITION
+
+25.1 Adoption requires a mutually agreed legal instrument, valid approval
+and entry into force according to its own terms. This conceptual specification
+is not binding, signed, or incorporated by dissemination. It does not
+assume Canada or the United States has adopted an interim trade agreement.
+
+25.2 The Parties may amend this Method and annexes by written agreement
+following required domestic and international procedures. Administrative
+parameters may be revised only if validly delegated; they shall be versioned,
+published to both Parties, accompanied by impact assessment, effective date
+and transition treatment. An administrative amendment shall not silently
+change substantive obligations. Do not retrospectively rewrite verified
+records or legal rights.
+
+25.3 A Party wishing to cease or replace the Method may provide written
+notice at any time, including a quarterly meeting. Proposed default:
+a collaborative transition planning period of at least 90 CD unless
+otherwise lawfully agreed or required by the adopting instrument. The
+notice triggers planning, not instant termination or waiver. Termination
+or withdrawal is governed by the adopting instrument and applicable legal
+rights and cannot be held indefinitely hostage by failure of the JVC to
+agree on an administrative plan.
+
+25.4 The transition plan shall identify the effective legal transition date,
+duties to be completed, lawful replacement of active verification channels,
+accrued or surviving rights and obligations, open findings and disputes,
+continuing protected/legal restrictions, financial commitments, records
+custodians, access and retention, asset ownership, final reports and the
+competent authorities for subsequent administration.
+
+25.5 During transition, continue all duties that remain legally in effect;
+do not initiate new discretionary credit-bearing schedules without consent.
+Outstanding allocations, standstills and challenges remain traceable and
+shall be transferred or resolved in an authorized manner. No-Fade preserves
+the record and the administration of surviving obligations after termination
+to the extent authorized; it does not impose new substantive obligations
+where none survive. No lawful withdrawal right under another agreement,
+including CUSMA's applicable procedures, is limited by this proposal.
+
+25.6 Final reconciliation. On legally effective departure or replacement,
+JS shall prepare a joint reconciliation of contributions, verified discharge,
+pending or disputed performance, project assets, unspent approved funds,
+data custody and continuity obligations. Both Parties shall receive
+lawfully accessible copies. Residual disagreements shall follow the
+applicable dispute and records processes. Maintain an authorized
+successor or designated national custodians for surviving files.
+
+25.7 Severability. A finding that a provision or administration mechanism
+cannot lawfully operate shall be referred for lawful adjustment. Unaffected
+provisions and embedded obligations continue according to the adopting
+instrument. A technical implementation failure shall not automatically
+be treated as failure of the whole institutional arrangement.
+
+===============================================================================
+ANNEX A — CONTRIBUTION REGISTRATION AND OBLIGATION MATRIX (NORMATIVE)
+===============================================================================
+
+A.1 Minimum identifiers. Use stable opaque unique identifiers, displayed with
+a type prefix. Example placeholders OMB-O-0001 (obligation), OMB-C-0001
+(contribution event), OMB-E-0001 (economic/physical effect), OMB-A-0001
+(allocation), OMB-F-0001 (finding), OMB-M-0001 (maintenance channel).
+Identifiers shall not embed personal information or imply priority, and
+shall never be reused. An external module's ID shall retain its own namespace.
+Each revision records author/role, recorded-at, effective-at, prior revision,
+change reason, authoritative approval, and integrity reference.
+
+A.2 Obligation schedule form (complete before activation).
+
+  Obligation ID / schedule and version:
+  Party responsible / beneficiaries:
+  Legal source and adopting authority:
+  Domain: R (reciprocal) / C (collective) / P (protected) / compliance-only
+  Nature: unconditional / expressly contingent / elective / maintenance:
+  Measure and expected observable result:
+  Lawful baseline / operational baseline / baseline version:
+  Unit and target quantity / minimum service quality:
+  Measurement cohort, start, end and due date or frequency:
+  Trigger and response dependency IDs:
+  Allocation ceiling, approved method version and proportionality band:
+  Minimum outcome and burden/distribution safeguards:
+  Assurance tier and evidence requirements:
+  Pre-authorized substitution or extension rules, if any:
+  Authority, exceptions and protected-interests screening:
+  Continuity owner, service standard, evidence and MCP ID:
+  Closure criteria, residual duties, approval and signatures/attestations:
+
+A.3 Registration form (separate declaration from delivery and effect).
+
+  Contribution event ID / version:
+  Record kind: declaration / delivery / recurring flow / restoration / correction
+  Registering Party, competent agency, submitting role:
+  Date filed / effective date / observation period:
+  Obligation, parent project, trigger, and counterpart response references:
+  Legal basis, actual action, applicable instrument and coverage:
+  Status of action (not forecast unless explicitly marked):
+  Affected products/services, sector, geography, firms, participant cohort:
+  Baseline reference and distinction between existing and new duties:
+  Claimed eligible effect ID(s), unit, direction, beneficiary, period:
+  Claimed value/quantity (low, central, high) and unit/price base:
+  Causal evidence, offsetting effects, alternative causes:
+  Overlap and related measure IDs (including external modules):
+  Cost Disclosure Statement ID or routine cost template:
+  Protected measure check and qualifications:
+  Proposed response / allocation request (if legally linked):
+  Evidence and confidentiality classifications:
+  Reviewer/liaison attestations and receipt:
+  Factual, eligibility, valuation, allocation and challenge statuses:
+  Continuity channel, if ongoing:
+
+A.4 Effect journal. One record per distinct attributable effect.
+  Effect ID; action ID(s); overlap group; direction/beneficiary; period;
+  baseline; physical metric; common accounting unit if authorized; low,
+  central and high estimates; assurance tier; certified allocatable Q;
+  legal authorization; verified finding; existing-duty portion excluded;
+  attributable scope; relevant offsets; prior and external credits;
+  location of evidence; revision and status.
+
+A.5 Allocation journal.
+  Allocation ID; effect ID/revision; target obligation ID/version; quantity;
+  unit; period; state (reserved/applied/released/reversed); linked prior
+  allocation for state change; approving authority and timestamp; source
+  module/journal; duplicate check result; correction linkage.
+
+Atomically check:
+  available_e = Q_e - sum(active reserved_e) - sum(active applied_e)
+  require proposed allocation >= 0 and <= available_e
+  require target obligation admits the unit, scope and period
+  require the allocation does not exceed outstanding eligible target quantity
+      unless recorded as an expressly unallocated excess, never as discharge
+  require no overlapping source effect already applied elsewhere
+  on success write allocation and updated outstanding amount together
+  on failure create exception; never silently alter the input.
+
+For a revision that reduces Q below allocations, isolate the affected
+difference as CORRECTION_PENDING; do not create a fictitious negative
+credit. Retain the former allocation history, resolve reservations first
+where authorized, and review applied credits under Article 7.4-7.6.
+
+A.6 Example matrix layout (all names illustrative).
+
+Obligation | Owner | Recipient | Unit | Target | Trigger | Evidence | MCP
+O-101      | CAN   | USA       | CAD  | 100k   | date    | E-101    | M-101
+O-102      | USA   | CAN       | CAD  | 80k    | F-101   | E-102    | M-102
+O-103      | Both  | Both      | tests| 2      | plan    | logs     | M-103
+
+O-101 and O-102 may constitute a 0.8 reciprocal target ratio only if expressly
+adopted. O-103 is a separate collective milestone, not addable to CAD.
+The schedule shall specify dates, baselines and all other fields in A.2;
+this layout is a simplified index, not a complete operative schedule.
+
+A.7 Register reconciliation. For each obligation report target due, authorized
+adjustments, applied eligible allocations, verified baseline-only fulfilment
+where relevant, outstanding remainder, disputed portions, status and evidence.
+For each effect report Q, reserved, applied, available and any disputed
+amount. Every applied allocation must resolve to one verified effect and
+one authorized obligation version; stale references trigger quarantine.
+
+===============================================================================
+ANNEX B — COST DISCLOSURE AND BURDEN ASSESSMENT (NORMATIVE)
+===============================================================================
+
+B.1 Cost Disclosure Statement.
+
+Statement ID:
+Parent contribution/effect/obligation IDs:
+Filer, authority, observation period and baseline version:
+Price year, base currency, FX source and conversion date/window:
+Cost categories (each: description; bearer; unit; low/central/high;
+  causal evidence; overlap group; avoidable amount; reimbursements;
+  existing-duty share; non-monetary impact; evidence restriction):
+  01  Direct government resource expenditure
+  02  Private compliance and administration
+  03  Adjustment assistance inputs and fiscal transfers
+  04  Real opportunity/resource costs
+  05  Sectoral transition, displacement and distribution effects
+  06  Foregone revenue or other fiscal-account effect (separate)
+  07  Political, institutional or social feasibility (qualitative)
+  08  Non-exchangeable harm or safeguard matters (reference to NEIR/PIS)
+Efficient attributable resource burden estimate and uncertainty:
+Reconciliation of overlaps, financing transfers and baseline costs:
+Comparable denominator and burden ratio (if authorized):
+Affected groups, sectoral and regional distribution:
+Applicable statutory or agreed safeguards:
+Source/assurance and confidentiality:
+Counterpart position and challenge ID:
+PRA disposition and reasoning:
+Revision/correction record:
+
+B.2 A claimed cost may be real yet not be eligible for a capacity-burden
+comparison, such as avoidable expenditure, transfer already counted as a
+resource cost, or cost of curing an existing duty. Report excluded burden
+with rationale; do not rewrite the underlying raw fiscal record. Political
+narrative and resistance shall remain descriptive, not assigned arbitrary
+monetary weights. A cost disclosure is without prejudice to legal duties,
+and legitimate high costs may justify support or renegotiation, not
+unilateral cancellation.
+
+B.3 Where non-market impacts cannot be defensibly monetized, describe impact,
+population, magnitude, evidence, time and mitigation, and use an approved
+qualitative gate or native indicator. Protected rights and irreversible
+harm remain outside the reciprocal and collective monetary ledgers.
+
+B.4 Disclosure review dispositions: RECEIVED, INCOMPLETE, SUBSTANTIATED,
+PARTIAL, CONTESTED, INDETERMINATE, CORRECTED, NOT_APPLICABLE. A counterpart
+acknowledgment is a separate field. Neither acknowledgment nor lack of
+objection changes an unreviewed estimate into substantiated burden.
+Disclosure-quality indicators are diagnostic only.
+
+===============================================================================
+ANNEX C — VALUATION, PROPORTIONALITY AND UNCERTAINTY (NORMATIVE)
+===============================================================================
+
+C.1 Measurement model. Before any monetary credit-bearing comparison, define:
+  - the planned outcome, lawful baseline, observation period and cohort;
+  - recipient and various affected stakeholder groups;
+  - grantor and other burden bearers;
+  - native outcome(s) and any justified monetary conversion;
+  - handling of external factors, substitution, transfers and offsetting effects;
+  - range/uncertainty method and sufficient evidence threshold;
+  - certified allocatable quantity rule;
+  - benchmark, tolerance, separate minimum and maximum constraints;
+  - overlap policy, correction policy and evidence quality.
+
+C.2 Recipient-side eligible incremental benefit. For measure i and period t,
+use a pre-agreed causal method to estimate attributable non-overlapping
+improvement relative to the lawful baseline. An illustrative additive
+calculation (only where each term is independently justified) is:
+
+  EIB_i,t = G_i,t - O_i,t - D_i,t
+
+where G = attributable gross benefit to the specified counterpart beneficiaries,
+O = attributable direct offsetting harm/cost to the same beneficiaries
+within the covered outcome definition, and D = overlap or already allocated
+portion not separately eligible. Baseline and exogenous adjustment must
+already be reflected in G; D shall not be subtracted twice. Where effects
+can be isolated better by a combined counterfactual, use that method instead.
+Report negative effects transparently without converting them into a negative
+credit supply; negative net effects may prompt impact review.
+
+Do not automatically include gross change in trade value, national welfare,
+foregone revenue, changes in domestic prices or all observed economic growth.
+Imported-product duty savings may measure a direct benefit on a given
+shipment population, but pass-through, tariff-rate quantities, eligibility,
+substitution and incidence require evidence if the claim concerns a different
+population. Trace each transfer to avoid claiming it both as distinct gross
+economic benefits and as fiscal damage.
+
+C.3 Grantor burden. On a compatible basis define:
+  B_i,t = directly attributable efficient resource costs
+        + evidenced incremental opportunity costs not already included
+        - verified offsets or recoveries of those same resource costs.
+Keep gross fiscal outlays, inter-party receipts, domestic transfers,
+distribution effects and qualitative concerns in parallel fields. Costs
+should use the causally attributable efficient component, not whatever
+expenditure happens to be reported. The burden gate may use r_i = B_i,t / K_i,t
+where K is a positive, agreed capacity denominator in comparable units/period.
+If K is unsuitable or zero, the ratio is undefined; use a documented
+alternative, not an infinite or arbitrary score. Multiple affected-sector
+ratios may be more useful than a national ratio.
+
+C.4 Currency/time basis. An approved methodology shall specify market exchange
+rate source and date or average period, agreed base currency and price index,
+and conversion to a consistent price year. If multi-year estimated streams
+are compared ex ante, state the mutually agreed discount rate, horizon,
+cash-flow timing and sensitivity, and distinguish them from realized flows.
+For annual/reporting credit, use actual period flows with consistent
+inflation assumptions. In a real discount model, NPV = sum(F_t/(1+d)^t)
+for annual real flows F_t in periods t, with real discount rate d; this
+requires comparable assumptions and does not authorize advance credit for
+all forecast value. Do not compare nominal amounts in different currencies
+or price years without conversion.
+
+C.5 Ranges. A documented range [L,U] shall reflect material model, measurement,
+attribution and data uncertainty. A central estimate m may be reported
+when defensible. Distinguish a statistical confidence interval from a
+scenario/sensitivity envelope; do not label a range as 95% without a valid
+statistical basis. Evaluate joint scenario bounds if estimates are
+correlated, or use conservative interval arithmetic and disclose its
+limitations. Unbounded material uncertainty yields INDETERMINATE.
+In all cases, L <= m <= U when a central estimate exists.
+
+C.6 Certified allocatable amount Q. For a verified eligible monetary effect
+with a defensible, finite, conservative lower scenario bound L >= 0, the
+default provisional certified amount for application is Q = max(0,L), in the
+authorized unit; it is not a statistical guarantee or the central value.
+The PRA must approve the specific scenario construction and assurance.
+Where a verified entitlement or precisely observed quantity is exact for
+the duty, its verified amount is Q. A range crossing zero may provide no
+currently allocatable positive value without proving that the effect is zero.
+If scope, causation or protection gates remain unresolved, Q = 0 for allocation
+purposes and status remains PENDING or INDETERMINATE. The JVC may approve
+another domain-specific conservative method ex ante after independent review;
+do not increase Q solely to close a negotiation. A future true-up requires
+new evidence, independent finding, and reconciled allocations.
+
+For an observable native milestone (e.g., five validated certification
+centres), Q is the verified eligible count or service quantity in its native
+unit. Partial count may be recorded where allowed; a minimum indivisible
+condition requires verified completion of the whole condition. No exchange
+rate to CAD is presumed.
+
+C.7 Like-unit ratio. Let X be verified incremental benefits delivered by Canada
+to the United States and Y the reverse within a designated comparable cohort.
+Define D = Y / X when X is strictly positive, with pre-agreed target rho > 0
+and relative tolerance tau such that 0 <= tau < 1. The acceptable band is
+[rho*(1-tau), rho*(1+tau)]. The ratio is NOT an entitlement or a general
+rule of trade fairness. It applies solely to the scheduled comparable
+exchange. If the Parties adopt absolute differences or native-unit targets
+instead, the same uncertainty and hard-gate rules below shall apply.
+
+Where X lies in [LX,UX] and Y in [LY,UY], with LX > 0 and LY >= 0, a
+conservative comparison range is [LY/UX, UY/LX], absent a better documented
+joint uncertainty model.
+
+  SUPPORTED (Gate 4 only): the entire comparison range lies in the agreed
+    band and meets pre-agreed precision and evidence standards.
+  OUTSIDE_BAND (Gate 4 only): the entire sufficiently reliable range lies
+    strictly below or above the band.
+  INDETERMINATE: overlap with a decision boundary, excessively wide or
+    unsupported ranges, noncomparable values, or nonpositive/undefined
+    denominator where no separately approved metric resolves the issue.
+  NOT_APPLICABLE: no ratio is required under the schedule.
+
+Band endpoints are included. Define an acceptable relative range width
+before use, e.g., (upper_ratio - lower_ratio)/rho <= w_max. The initial
+proposed width cap in Annex J is 0.25. If exact or convincingly bounded
+evidence supports an outside-band result but width exceeds the cap, report
+the directional signal and request calibration; do not treat it as a
+conclusive Gate 4 finding under the default rule.
+
+A ratio can be within band while both Parties underdeliver. Gate 3 shall
+compare each actual outcome separately to its agreed minimum and required
+quality; Gate 6 tracks certified allocations and remaining discharge.
+For quantities uncertain around a threshold, full discharge requires
+verified allocatable quantity to meet the threshold, or an expressly
+authorized alternate verification criterion, not a central estimate alone.
+
+C.8 Multi-criteria alternative. For unlike units, define a matrix of native
+outcomes k with target T_k, observed interval [L_k,U_k], direction
+(increase/decrease/maintain), quality threshold and mandatory gate. For
+positive increase targets with comparable units, report progress as
+L_k/T_k to U_k/T_k; for a decrease or ceiling, compare the actual interval
+with its agreed maximum (do not use increase formula). For binary legal or
+milestone predicates, use verified met, not met, or indeterminate.
+A target is supported where the applicable conservative bound meets it
+and all required quality conditions are verified. A mandatory failure
+cannot be masked by another dimension's surplus. Parties may approve a
+limited compensable sub-bundle only where it is legally allowed and both
+(i) an explicit conversion or substitution rule and (ii) hard minimum
+safeguards are specified in advance.
+
+A negotiated qualitative equivalence assessment shall record outcome-by-
+outcome rationale, verified milestones, agreed scope, actual burden and
+distribution, alternative options, uncertainty, objections and signatures.
+It is not a mechanical arithmetic identity. Where these criteria are
+insufficient to judge equivalence, record INDETERMINATE and consult rather
+than inventing an all-purpose score.
+
+C.9 Monitoring metrics. Use obligation cohorts defined by due period and
+scope. For a positive target in an authorized unit:
+  verified_delivery_fraction = min(1, applied_eligible_quantity / target_due)
+  outstanding = max(0, target_due - applied_eligible_quantity)
+  surplus = max(0, verified_available_effect - amount authorized/applied)
+Do not treat unverified performance as confirmed zero; report the fraction
+as verified coverage and indicate observed or estimated unverified coverage
+separately. Where target_due is zero/not applicable, return N/A, not 100%.
+Track on-time and late completion separately; a correct historical cohort
+retains its late flag even when subsequent delivery closes the balance.
+If due dates were lawfully modified, report original and current dates.
+
+Diagnostic measures shall include:
+  * due obligations with complete admissible evidence / applicable due count;
+  * realized verified quantities by direction and cohort;
+  * deadlines met on original and authorized revised schedule / due count;
+  * unresolved challenges and their age, corrections and allocation exceptions;
+  * maintenance standards met / applicable observed maintenance checks, with
+    separate missing-observation count;
+  * project milestones/deliverables and authorized finance reconciliation;
+  * counts of unvalued and non-exchangeable effects, not invented credits.
+Publish denominators; a missing data period is not automatically a failure
+or success. Do not blend incompatible quantities or obscure critical
+failures in averages.
+
+C.10 Sensitivity. For material claims, test at least baseline variation,
+plausible demand or price shocks, attribution share and key cost/FX
+assumptions, as applicable. Record which assumptions change conclusions.
+PRA shall prefer a transparent bounded result to overprecision; retain
+previous model versions and explain changes. Require independent replication
+where feasible in Tier 3. Number formatting shall reflect input precision.
+
+C.11 Numerical consistency and materiality. Establish rounding at display
+only; calculations and accounting conservation use documented internal
+precision and consistent units (e.g., currency minor units when transacting,
+higher precision for scientific estimates). No round-up for benefit credit
+that would exceed certified Q. Fix rounding residual treatment prospectively.
+Apply review thresholds to documented effects, not to arbitrary row size;
+aggregate related claims to prevent splitting below materiality thresholds.
+
+===============================================================================
+ANNEX D — STATUS TRANSITIONS, CLOCKS AND DECISION RECORDS (NORMATIVE)
+===============================================================================
+
+D.1 Separate independent dimensions; never implement one omnibus status that
+confuses an evidentiary conclusion with a legal or financial event.
+
+Commitment: DECLARED -> ACTIVE -> PARTIAL -> FULFILLED
+            ACTIVE/PARTIAL -> UNDER_REVIEW or STANDSTILL (overlay)
+            -> ACTIVE/PARTIAL on resolution
+            -> SUPERSEDED or LAWFULLY_CLOSED by authorized event
+Delivery:   FILED -> EVIDENCE_PENDING -> VERIFIED_FACT
+            FILED/EVIDENCE_PENDING -> RETURNED_WITH_REASONS
+            VERIFIED_FACT -> CORRECTION_PENDING -> revised record
+Eligibility: PENDING -> ELIGIBLE_R / COLLECTIVE_C / PROTECTED_P /
+             BASELINE_FULFILMENT / INELIGIBLE / INDETERMINATE
+Valuation:  NOT_REQUIRED / PENDING -> VERIFIED_RANGE or VERIFIED_NATIVE
+             -> CORRECTION_PENDING if material issue
+Allocation: NONE -> RESERVED -> APPLIED; RESERVED -> RELEASED;
+            APPLIED -> REVERSED or replaced by authorized correction
+Finding: PENDING_EVIDENCE / SUPPORTED / OUTSIDE_BAND / INDETERMINATE /
+         INELIGIBLE / NOT_APPLICABLE; review overlay CHALLENGED/REVIEWED
+Maintenance: PLANNED -> ACTIVE -> MET / DEFICIT / NOT_OBSERVED
+             DEFICIT -> RESTORATION_PENDING -> ACTIVE/MET after evidence
+             -> LAWFULLY_CLOSED or TRANSFERRED by authorized record.
+Challenge, protection and standstill overlays preserve original source status.
+Every transition has actor, evidence, time, reason, method and legal authority
+where applicable. A system clock may flag lateness, not infer legal breach,
+certify delivery, waive a right, lift a precaution or apply credit.
+
+D.2 Illustrative standard clock register. BD = common business days; CD =
+calendar days; start on the day after the triggering event unless the
+controlling instrument specifies otherwise. Record authenticated receipt,
+start, original deadline, permitted extensions, excluded days, revised
+deadline, elapsed days and state. If a deadline falls on a non-BD for an
+action defined in BD, advance by the published calendar convention.
+
+Event                                        Time / clock start
+Delivery registration                        15 BD from performance/evidence
+JS receipt acknowledgement                    2 BD from receipt
+JS initial completeness determination        10 BD from receipt
+Counterpart cost response                    15 BD from complete cost filing
+Trigger notice                               2 BD from verified trigger
+Standard reciprocal response                 30 BD from authentic notice
+Calibration convening                         7 BD from material divergence
+Calibration finding target                   14 BD from convening
+Missed milestone response                     5 BD from notice
+CCR recommended analysis                     20 BD from CCR opening
+JVC follow-up after CCR finding              10 BD from finding receipt
+Joint Solutions mandate review               10 BD from request
+Solutions recommendation                     60 CD from constitution/mandate
+Maintenance deficit notice                    2 BD from identification
+Maintenance owner response                   10 BD from notice
+Material/recurring maintenance review        20 BD from owner response/due
+Challenge confirmation                        2 BD from receipt
+Challenge counterpart response               15 BD from complete service
+TRP request after finding                    20 BD from service (new evidence
+                                             exception per Article 20)
+TRP recommendation                           60 CD from constitution and
+                                             complete admissible materials
+Emergency/standstill notice target            2 BD where lawful/practical
+Initial standstill review                     5 BD from notice
+Recurring standstill review interval          <=30 CD default
+Enhanced standstill review milestones         every 90 CD active
+Quarterly review replacement target           15 BD from missed review
+Orderly transition planning target            >=90 CD unless otherwise lawful
+
+D.3 Extensions. Except where a legally controlling deadline cannot be changed,
+a review body may grant a reasoned procedural extension recorded before or
+promptly after the triggering issue, normally not exceeding 15 BD for BD
+reviews or 30 CD for CD panel reviews per approval. Additional extensions
+require current reasons and independent oversight; each missed or extended
+deadline remains historically visible. A review-body extension is not a
+substantive duty extension. Changes to legally due dates must be authorized
+as such.
+
+D.4 Response trigger decision record.
+  Trigger ID / event / finding / schedule version:
+  Verification scope / authenticated notification / date:
+  Dependent obligation IDs / controlling due dates:
+  Existing legal duties that continue:
+  Preliminary assessment / discretionary release status:
+  Responsible authority / valid response plan:
+  Completion evidence / eligibility / allocated amount:
+  Outstanding performance / time history / next steps:
+
+D.5 Independent finding record.
+  Finding ID and review stage (ex ante/ex post/calibration/TRP):
+  Mandate / reviewer IDs and conflict clearance:
+  Claim, source legal basis, issue, evidence references and versions:
+  Parties' positions and opportunity to respond:
+  Baseline, method, uncertainty, alternatives and materiality:
+  Individual results of Gates 1-6 and reasons:
+  Certified available amount Q, unit and overlap group (where applicable):
+  Overall status and limitations:
+  Legal issues referred and nature of technical effect:
+  Valid scope/period / reassessment triggers / next review:
+  Challenge route, clock, dissent and authorized publication tier:
+
+D.6 During system outage use authorized alternate receipt logs and preserve
+source times. Receipt and effective decisions may have different times;
+authenticated proof determines their administrative effect under the schedule.
+Notifications on dashboard alone shall not be treated as authenticated service
+where the agreement requires direct service.
+
+===============================================================================
+ANNEX E — ASYMMETRIC FULFILMENT, INVESTMENT AND PROTECTED MATTERS (NORMATIVE)
+===============================================================================
+
+E.1 Asymmetric fulfilment schedule template.
+  AFS ID / authority and approvals:
+  Related obligation and outcome/effect IDs:
+  Verified performance to date / authorized outstanding native quantities:
+  Whether the legal due date is modified, and by which instrument:
+  Cause and evidence for asymmetry / capacity denominator and rationale:
+  Original due date / approved phased dates or milestones:
+  Permitted alternatives with outcome and safeguard requirements:
+  Burden and essential-flow mitigations / capacity support:
+  Measurement method and overlap verification:
+  Remaining performance after each verified milestone:
+  Review dates and escalation triggers:
+  Lawful closure/waiver authority, if any:
+  Continuing maintenance and dispute rights:
+  Not a financial debt or interest-bearing claim: acknowledgment.
+
+E.2 Where the underlying target is a fixed eligible monetary amount T:
+  balance_j = max(0, T_authorized - cumulative applied allocations_j)
+where j indexes verified event versions, and T_authorized includes only
+explicit lawful schedule amendments. All applied entries must satisfy A.5.
+If a correction reverses an allocation, recompute outstanding with the
+authorized effect of that correction; preserve old snapshots. There is
+no interest term and no automatic forgiveness or negative balance.
+For unlike or indivisible outcomes, report each outstanding milestone
+rather than converting them to debt units. Do not cap the record of actual
+verified extra performance; separate it from the applied amount.
+
+E.3 Collective project charter.
+  Project ID / lawful authority / R-C boundary:
+  Purpose and intended jointly benefited groups:
+  Alternatives including status quo / independent appraisal:
+  Owners and decision rights:
+  Funding commitments (appropriations separately confirmed):
+  In-kind inputs and method of valuation:
+  Procurement, privacy, health, safety, security and third-party screens:
+  Milestones / target native outcome units / evidence:
+  Budget, disbursement approvals and reconciliation:
+  Benefit ownership/attribution / overlap IDs:
+  Maintenance costs, operator, service targets, financial audit:
+  Asset and data custody, transition and residual obligations:
+  Quarterly reports and closure record.
+
+E.4 Protected Interests Schedule entry.
+  Protection ID / protected interest / legal source:
+  Specific covered activities and boundaries:
+  Scope and limits within the Method:
+  Excluded reciprocal conditions and relevant ordinary elective components:
+  Confidentiality and permitted attestation:
+  competent authority / review and challenge pathway:
+  effect on related schedules and essential-flow continuity:
+  Note: no classification under this schedule decides another instrument's
+  legal exception or creates an exchangeable unit.
+
+E.5 Non-Exchangeable Impact Record.
+  Impact ID / related action / affected group (no unnecessary identifiers):
+  Reported impact / timing / severity and irreversibility:
+  Evidence / status of existence and attribution / confidentiality:
+  Applicable safeguard and competent authority:
+  Urgent protection/remediation or referral:
+  Follow-up / unresolved legal rights:
+  Credit amount: NOT_APPLICABLE; no offset or discharge.
+  Data retention and publication conditions:
+
+===============================================================================
+ANNEX F — CONTINUITY, BALANCE MONITORING AND REVIEW TEMPLATES (NORMATIVE)
+===============================================================================
+
+F.1 Maintenance and Continuity Plan.
+  MCP ID / original benefit and obligation IDs:
+  Operator / competent funding and policy authority / alternate operator:
+  Service and quality metrics, legal duration, baseline and thresholds:
+  Measurement cadence and permitted evidence:
+  Dependencies including counterpart, private or subnational participants:
+  Operational fallback / safe failure mode / essential-flow measures:
+  Deficit notification and restoration steps:
+  Exogenous interruption and legal protection rules:
+  Status, funded maintenance arrangements, next review:
+  Transfer/closure criteria and surviving evidence duties:
+
+F.2 Quarterly BBA minimum fields.
+  Review period / measurement cohort / schedule and baseline versions:
+  Party A target due, verified performance range, certified credit,
+    applied allocations, outstanding remainder, late/corrected status:
+  Party B equivalent fields, in the same unit where comparable:
+  Target ratio/band and observed bounded ratio if applicable:
+  Individual outcome and capacity/burden gates:
+  Distributional and protection issues, disputed/unknown data:
+  Cumulative vintage balances at period end, by original due date:
+  AFS milestones, justified deviations and pending substitutions:
+  Collective outcomes and verified inputs (separate):
+  Maintenance service results and deficit history:
+  Challenge/standstill/roster/assurance and evidence coverage:
+  Diagnostic conclusion and corrective-calibration trigger:
+  Public-tier summary and restricted supporting evidence:
+
+F.3 Review decision and rolling-horizon log.
+  Quarter / meeting participation / last valid configuration:
+  Prior open items (carry forward with stable IDs):
+  Findings adopted as records (independent reasoning unchanged):
+  Corrective actions, owners, clock, evidence, authority:
+  Parameter changes (explicit written consensus and prospective date):
+  Updated next twelve-month plan / next quarterly meeting:
+  Unresolved disagreements and lawful interim arrangement:
+  Continuation, transition notice or replacement decision:
+  No-Fade reconciliation (all active/surviving items accounted for):
+  Signature/attestation / authorized public summary:
+
+F.4 Standstill and Restoration Plan.
+  SRP ID / affected duty and legal source of suspension authority:
+  Invocation/request timestamp, scope, facts and independent evidence:
+  Other available mitigation and reason selected option is necessary:
+  Lawful start/review dates, statutory expiry if applicable:
+  Original and authorized revised milestone dates:
+  Essential flows, unaffected duties and alternative channels:
+  Owner, current restoration conditions and required evidence:
+  30-CD reviews and enhanced 90-CD reviews, or lawful deviations:
+  Actual authorization and status (requested/authorized/review/ended):
+  Restoration verification, residual performance and follow-up:
+  Expiry of a review clock alone does not establish renewed authority.
+
+===============================================================================
+ANNEX G — EVIDENCE, ASSURANCE, GOVERNANCE AND INFORMATION HANDLING (NORMATIVE)
+===============================================================================
+
+G.1 Evidence manifest. Record evidence ID, custodian, data owner, origin,
+lawful basis, confidentiality, coverage, collection method, file or approved
+analysis reference, integrity check, collection and effective timestamps,
+authorized readers, limitations, linked effect/finding, method and revision.
+An attestation shall identify the proposition actually examined, criteria,
+delegated authority and exceptions. A naked confidence number or hash
+without proposition and scope is insufficient.
+
+G.2 Responsibility matrix (P=performs; A=administratively accountable within
+mandate; C=consulted; V=independent check; R=receives information).
+  Function                    Party liaisons      JS    PRA   JVC     TRP
+  Set legal schedule          A (both authorities) C     C     C      -
+  Submit evidence             P/A                 R     R     R      -
+  Register and preserve       C                   P/A   V     R      -
+  Assess eligible value       C                   C     P/A   R      -
+  Apply authorized credit     R                   P/A   V     R      -
+  Challenge finding           P                   R     C     R      P/A*
+  Approve method/version      C (both approve)    P     V     A      -
+  Public aggregate reporting  C                   P     V     A      -
+  Maintain actual benefit     A (duty owner)      R     V     R      -
+  Exercise legal remedies     Competent authorities/forum only; not JS/PRA.
+  *TRP if constituted; ordinary review begins with JS/PRA under Article 20.
+
+G.3 Review-independence tests. Before each assignment:
+  verify roster appointment, relevant expertise, no conflicting role,
+  interest disclosures, no unrecorded contact, independent case assignment,
+  privacy clearance and language/accessibility arrangements.
+At conclusion:
+  verify record of both Parties' positions, admissible evidence, reasons,
+  reviewer signatures or attestations and any dissent or recusal history.
+For reviewer compromise:
+  preserve prior decisions, identify cases actually affected, independently
+  re-review affected claims, fill vacancy from roster, and restore continuity.
+Do not invalidate every finding solely because a different case failed.
+
+G.4 Information-handling policy. Apply purpose limitation and data
+minimization. Maintain a permissions inventory by role, case and data class;
+periodically test revocation; log export and alteration events; document
+incident notification, restoration and alternate verification. No raw
+commercially sensitive submission shall be released publicly by default.
+Where a finding relies on restricted data, provide sufficient non-sensitive
+reasoning and lawful review alternatives so counterpart participation is
+meaningful. If that cannot be achieved, qualify the finding and preserve
+challenge rights.
+
+G.5 Minimum audit trail:
+  source evidence -> action event -> effect -> eligibility/valuation finding
+  -> authorized allocation -> obligation result -> maintenance record
+  -> report snapshot / lawful closure or surviving duty.
+Record all corrections and external assertions with stable parent references.
+No mandatory proprietary platform or distributed ledger is presumed.
+A well-controlled database or secured, versioned shared records system
+may meet the same requirements at different scales.
+
+===============================================================================
+ANNEX H — WORKED BILATERAL TRADE SCENARIOS (INFORMATIVE)
+===============================================================================
+
+H.1 All scenarios are fictitious and use simplified numbers solely to illustrate
+procedures. They are not actual current concessions, trade volumes, forecasts,
+legal determinations or recommended tariff schedules. The assumed legal
+authorization, causal estimation and independent assurance are part of the
+example; in practice those premises must be established.
+
+H.2 Scenario 1 — Comparable value, unequal absolute commitments.
+
+Assume two authorized administrative improvements above the lawful baseline.
+Canada undertakes an outcome target of CAD 95,000 in incremental covered
+benefit to US firms; the United States undertakes a target of CAD 75,000 in
+incremental covered benefit to Canadian firms. Both are due in the same
+quarter, with a negotiated proportionality target Y/X = 0.8 and 10% relative
+tolerance (acceptable band 0.72 to 0.88). The target duties and ratio are
+separately expressly agreed. Assume no rights/quality violations and adequate
+maintenance plans.
+
+The PRA approves comparable CAD ranges, based on evidence of actual eligible
+savings after baseline, offsets and overlaps:
+  Canada's action X: [98,000, 102,000], central 100,000.
+  US action Y:       [78,000,  82,000], central  80,000.
+  Conservative ratio range:
+    lower = 78,000 / 102,000 = 0.7647
+    upper = 82,000 / 98,000  = 0.8367.
+  Relative width = (0.8367-0.7647)/0.8 = approximately 0.0900.
+Both endpoints are in band, and width is below the proposed cap of 0.25.
+
+Certified conservative Q amounts are CAD 98,000 and CAD 78,000 respectively.
+Apply CAD 95,000 to Canada's duty and CAD 75,000 to the US duty; remaining
+available amounts are CAD 3,000 in each effect. These are unallocated
+amounts, not new debts owed by the beneficiaries. Both due amounts are
+verified fulfilled if all other gates pass. The proportionality and
+fulfilment findings are distinct.
+
+Illustrative efficient resource cost on Canada C$20,000 and on the US C$32,000
+are recorded separately. Assume agreed affected-program capacity denominators
+C$400,000 and C$800,000 and authorized burden caps of 0.06 (6%) each.
+Relative burdens are 20,000/400,000 = 5%; 32,000/800,000 = 4%.
+Both meet the illustrative cap given supported cost estimates and no
+additional material distribution issue.
+Do not subtract C$20,000 from C$100,000 or C$32,000 from C$80,000 to create
+a comparison of mislabeled "net" concessions. The recipient benefits and
+grantor resource costs measure distinct things. A larger implementation
+cost does not automatically raise the response required.
+
+H.3 Scenario 2 — A seemingly balanced exchange that underdelivers.
+
+Retain the H.2 authorized quantities, ratio and band. Suppose X is now
+[48,000, 50,000] and Y is [38,000, 40,000].
+The ratio interval is [38/50, 40/48] = [0.7600, 0.8333], within band.
+But Q_X = C$48,000, Q_Y = C$38,000, which are below the agreed targets.
+If all evidenced credit is applied, Canadian outstanding is 95,000-48,000
+= C$47,000 and US outstanding is 75,000-38,000 = C$37,000.
+Gate 4 may be supported while Gate 3/full discharge is not. Record partial
+performance and outstanding obligations; do not label the arrangement fully
+fulfilled. Good relative calibration is not a substitute for absolute
+performance.
+
+H.4 Scenario 3 — Wide overlapping estimates.
+
+Canada's benefit is estimated in [70,000, 130,000]; the US benefit in
+[45,000, 115,000]. Both are supported as uncertain estimates, but the
+comparison interval spans [45/130, 115/70] = [0.3462, 1.6429].
+The interval overlaps the band and greatly exceeds the precision limit.
+The PRA records INDETERMINATE for comparative proportionality. It requests
+sample improvements and a common baseline. If separately admissible
+individual effects are verified and the schedule permits individual
+conservative credit, record that separately; no positive proportionality
+finding or automatic elective release follows. The fact that the central
+estimates look similar would not be sufficient. Repeated uncertainty calls
+for measurement review rather than a presumption of exploitation.
+
+H.5 Scenario 4 — Baseline laundering and duplicate effects.
+
+A government restores a legally required processing service from an observed
+average of 12 hours to the mandatory 8 hours. It also introduces an
+authorized additional improvement from 8 hours to 6 hours for an eligible
+cohort without impairing security or safety. For an illustrative 5,000
+shipments, the improvement over actual degraded service is 30,000 shipment-
+hours (6 hours x 5,000); only 10,000 shipment-hours (2 hours x 5,000)
+are potentially incremental above the lawful baseline. The first 20,000
+shipment-hours are restoration of an existing duty, not new reciprocal value.
+
+If evidence and an approved valuation justify C$4 per shipment-hour for
+this cohort, the eligible effect could be C$40,000. If the legal schedule
+awards the entire 10,000 shipment-hours toward a time-performance duty
+through Tecunia, the same economic time savings must not also be credited
+as C$40,000 toward an unrelated reciprocal obligation. Ombulis may reference
+the C$40,000 as descriptive evidence, but its available duplicate credit is
+zero. If an approved allocation splits the non-overlapping quantity into
+6,000 hours and 4,000 hours, a time-performance duty could receive 6,000
+hours, and the remaining distinct 4,000 hours could support up to C$16,000
+with appropriate authorization and measurement. Neither the overlap check
+nor the valuation is itself a grant of legal authority.
+
+H.6 Scenario 5 — Asymmetric schedule without a debt trap.
+
+Assume a C$100,000 authorized response target, all eligible effects measured
+in a comparable unit and the initial delivery verified at C$60,000.
+The AFS record shows C$40,000 of outstanding performance. The Parties
+approve a lawful phased schedule for two later C$20,000 deliveries, without
+creating a financial obligation outside the original performance source.
+The first later delivery is certified at C$20,000 and applied; outstanding
+performance becomes C$20,000. A quarter ends without evidence of the second
+delivery. The remaining C$20,000 carries forward unchanged with its due
+date, explanation and review status; interest is zero by design and there
+is no automatic forgiveness. If Parties later lawfully agree to substitute
+an identified non-overlapping outcome certified by the PRA at C$20,000 in
+the authorized unit, applying that outcome closes the amount. Otherwise,
+an authorized revised schedule, waiver or continued outstanding entry
+must be documented. A review date alone is not a discharge.
+
+H.7 Scenario 6 — Different outcomes and collective value.
+
+The Parties wish to improve access to a testing and inspection network.
+Canada undertakes to complete two lawfully authorized facility upgrades,
+independently inspected to a specified standard. The United States undertakes
+to establish one specified interoperable certification interface with
+independently verified service tests. The Parties agree to these native
+milestones following burden and distribution review; no universal rate
+of facilities per interface is presumed.
+
+A separate shared programme is funded hypothetically with C$120,000 and
+C$180,000 in authorized verified contributions. It produces a jointly
+operated training and monitoring system. Total C$300,000 finance is recorded
+in domain C, reconciled against disbursements and verified outputs. Neither
+Party automatically books the full C$300,000 as a benefit to the other.
+The system may save both Parties more than C$300,000 over time, or less;
+outcomes are assessed against its charter. If the interface remains insecure,
+its hard service-quality milestone is not met even if both facilities and
+all funding obligations are fulfilled. Refer a remediation plan rather than
+averaging three accomplishments to mask the failure.
+
+H.8 Scenario 7 — Protected interests.
+
+Suppose a negotiating proposal offers expedited shipment handling conditioned
+on weakening a legally required safety inspection. This is rejected as an
+eligible reciprocal arrangement at Gate 1, regardless of its predicted
+commercial benefit. A separately proposed lawful improvement to scheduling
+that retains the full inspection standard may be independently considered
+and measured. A resulting health or safety impact, if relevant, belongs
+in its separate evidence and protection pathway, not a compensable credit.
+No protected right is voided by a verification authority.
+
+H.9 Scenario 8 — Maintained benefit, standstill, and no automatic fade.
+
+An authorized certification channel is required to remain operational with
+a scheduled service availability standard. A cyber disruption prevents
+service for 12 CD. Record the actual interruption, its cause if established,
+affected benefit, available lawful fallback and responsible operator.
+A standstill is authorized only if the agreement or competent authority
+permits it. The first and recurring reviews do not authorize a new
+restriction and the unaffected customs and essential-flow obligations
+continue. The month-end report flags an MCP deficit; the next quarterly
+meeting is missed. The MCP and all open obligations carry forward under
+Article 23. Once independent service and quality evidence confirm recovery,
+record restoration and evaluate lost service and residual obligations.
+The return to the required standard does not generate a new reciprocal
+benefit credit. Current-period realized flows are reduced only as supported
+by evidence; earlier valid performance is not erased automatically.
+
+H.10 Scenario 9 — Correction and conservation after allocation.
+
+An approved effect has Q = C$100,000, with C$70,000 applied to duty A and
+C$20,000 reserved for future duty B. Available Q is C$10,000.
+A second application request for C$15,000 shall be rejected or returned
+for an authorized smaller amount; it would overallocate the source.
+A substantive correction establishes Q = C$80,000. The new Q is C$10,000
+below the prior total of active application and reservation. Quarantine
+new allocation, preserve prior states, review the correction and release
+or reduce the C$20,000 reservation as authorized. If reservation is reduced
+to C$10,000 while C$70,000 applied remains valid, available equals zero.
+If the correction instead establishes Q = C$60,000, even after releasing
+all reservations the applied amount exceeds the corrected amount by
+C$10,000. The PRA/JS shall flag that specific discrepancy and the competent
+authority determine the lawful correction and effect on duty A. Never
+delete the historical C$70,000 entry or automatically claw back a separate
+benefit. Discharge may require review and replacement evidence.
+
+===============================================================================
+ANNEX I — COMMON INTEROPERABILITY CONTRACT (NORMATIVE)
+===============================================================================
+
+I.1 Architecture. Prefer a minimal exchange envelope that can be implemented
+in a signed document, CSV export, JSON message or governed database.
+The following logical schema is not a mandated transport or assertion that
+companion specifications already support it.
+
+  envelope_id: stable ID
+  schema_version: "OMB-INTEROP-1.0"
+  source_module: namespace
+  source_spec_version: string
+  source_assertion_id / revision / previous_revision: stable references
+  proposition_type: FACT | UNCERTAINTY | TIME | GOVERNANCE | OUTCOME |
+                    OBLIGATION | ALLOCATION | CONTINUITY
+  proposition_text_or_metric: scoped assertion or measure
+  legal_schedule_id/version: adopting instrument reference
+  obligation_id: shared stable reference where applicable
+  action_id/effect_id/overlap_group_id: stable shared IDs where applicable
+  actor/beneficiary/cohort/domain: scoped entities and modality
+  observation_start/end / observed_at / issued_at: timestamps
+  baseline_id/version; methodology_id/version: stable references
+  status: VERIFIED | NOT_VERIFIED | INDETERMINATE | PENDING | CONTESTED |
+          WITHDRAWN | CORRECTED | NOT_APPLICABLE
+  native_unit: explicit unit or null if no numerical value
+  value_central/lower/upper: numeric or null
+  range_kind: EXACT | STATISTICAL | SCENARIO | NOT_APPLICABLE
+  evidence_refs: admissible, lawful references
+  assurance_tier / attesting_authority / signature_integrity_reference:
+      identified authority and mechanism
+  valid_scope / review_condition / data_access_tier:
+      assertion's limits and review conditions
+  requested_allocation: optional, explicit authorization reference required
+  related_assertions: references
+  correction_reason: when applicable
+
+All values shall be interpreted in accordance with the named source module's
+adopted definitions. Do not coerce a null value to zero or translate an
+indeterminate predicate as false. A time-limited credential is not itself
+a sunset of an underlying duty. Timestamps shall include timezone/offset
+and use a common authoritative log for deadlines.
+
+I.2 Ingestion pipeline:
+  1. Authenticate sender and permitted scope; validate schema/version.
+  2. Check stable ID/revision and idempotency; retain receipt.
+  3. Verify timestamp, authority, method and evidence reference.
+  4. Map status and units without changing their semantics; unresolved
+     mappings remain PENDING or INDETERMINATE.
+  5. Link legal schedule, obligation, effect and overlap group; compare
+     with current baseline and module coverage.
+  6. Run protected-interest, duplicate and attribution checks.
+  7. Record as an external assertion, not an applied allocation.
+  8. Authorized Ombulis reviewer interprets and determines gates/Q.
+  9. Journal custodian applies any authorized allocation atomically under A.5.
+ 10. Return the receipt, accepted/rejected/pending disposition and references.
+
+I.3 Receipt/error codes (illustrative required meanings):
+  ACCEPTED_AS_EVIDENCE; DUPLICATE_NO_CHANGE; UNKNOWN_VERSION;
+  UNAUTHORIZED_SOURCE; LEGAL_SCOPE_MISMATCH; EVIDENCE_UNAVAILABLE;
+  UNIT_MISMATCH; BASELINE_CONFLICT; OVERLAP_REVIEW; PROTECTED_SCOPE;
+  CORRECTION_PENDING; ALLOCATION_LIMIT; MODULE_UNAVAILABLE.
+Every code shall state affected IDs, reason, next action and responsible
+authority. Error codes do not establish legal non-compliance.
+
+I.4 Cross-module ownership table.
+  Assertion/predicate          Proposed producing role      Ombulis use
+  Action took effect            Ekamsaf / authorized source  fact gate
+  Evidence uncertain            Sichfasen / authorized source uncertainty gate
+  Processing time realized      Tecunia / time authority    time/native effect
+  Reviewer conflict signal      Nanmotai / independent audit agency integrity
+  Incremental recipient effect  Ombulis PRA                 eligible benefit
+  Grantor burden and safeguards Ombulis PRA                 burden gate
+  Reciprocal proportionality   Ombulis PRA                 scoped finding
+  Authorized allocation        designated joint journal     no double use
+  Benefit maintenance          duty owner + independent verifier continuity
+  Legal breach/remedy          competent legal authority/forum outside
+                                technical modules' independent authority.
+Other modules may be enabled only by written role mapping. A duplicate
+economic effect may be present as descriptive evidence in several modules
+but shall have only the one authoritative, conserved credit allocation trail.
+
+I.5 Example: an imported binary finding that a certification channel is
+operational supports a precisely scoped fact; imported forecast bounds
+support uncertainty assessment; actual processing-time evidence supports
+the quantity measure; independent reviewer clearance supports confidence
+in the review process. Ombulis then verifies baseline, causation, benefit,
+burden, allocation and agreed proportionality. No combination of four
+positive indicators automatically satisfies a missing legal gate.
+
+I.6 Integrity and failure recovery. Require authenticated, idempotent
+messages; do not accept out-of-order corrections that silently modify a
+closed assertion. Reconcile missing sequences with the originating authority.
+On module upgrade preserve old schema mapping, tests and historical
+assertions; require compatible version or manual review of legacy records.
+The shared custodian shall publish a cross-module allocation reconciliation
+to authorized Parties each quarter.
+
+===============================================================================
+ANNEX J — INITIAL PARAMETER REGISTER AND CHANGE CONTROL (NORMATIVE)
+===============================================================================
+
+J.1 The following values are starting proposals for a pilot, not empirically
+validated optimal parameters. They become operative only through valid
+adoption. Domain-specific legal deadlines prevail.
+
+ID       Parameter                              Initial proposal
+OMB-P01  Registration window                    15 BD
+OMB-P02  Initial completeness check             10 BD
+OMB-P03  Counterpart cost response               15 BD
+OMB-P04  Reciprocal standard response            30 BD
+OMB-P05  Calibration convening / finding         7 BD / 14 BD
+OMB-P06  TRP recommendation                     60 CD
+OMB-P07  Proportionality target rho              explicitly negotiated; none default
+OMB-P08  Relative tolerance tau                  0.10 pilot, unless configured
+OMB-P09  Max relative comparison width          0.25 pilot
+OMB-P10  Material imbalance persistence          2 completed quarterly reviews
+OMB-P11  Ordinary operational review             monthly
+OMB-P12  Strategic/continuity review              quarterly, continuously rolling
+OMB-P13  Forward planning horizon                12 months, rolled quarterly
+OMB-P14  Standstill recurring review             <=30 CD default
+OMB-P15  Enhanced standstill review              each 90 CD active
+OMB-P16  Proposed transition planning            >=90 CD default, lawful terms govern
+OMB-P17  Aggregate public report                 at least semi-annually
+OMB-P18  Independent audit and recovery test     at least annually
+OMB-P19  Administrative closed-file retention   7 years target, subject to law
+OMB-P20  Reviewer initial term                   3 years, staggered
+OMB-P21  Capacity denominator and burden caps     define in domain schedule
+OMB-P22  Materiality and evidence precision       define by domain/affected risk
+OMB-P23  Base currency / price year              CAD illustrative; expressly agree both
+OMB-P24  Confidence/range convention              method-specific, no assumed probability
+OMB-P25  Q rule                                  verified conservative lower quantity
+OMB-P26  Default extension limit per approval    15 BD / 30 CD per Annex D
+OMB-P27  Collective-project financing             none implied; explicit authority
+OMB-P28  Module integration                       disabled until valid role mapping
+OMB-P29  Critical protection and legal gates      always required; not tunable
+OMB-P30  No-Fade safeguards                       always required; not a review expiry.
+
+J.2 Parameter records shall identify owner, legal source, unit, version,
+effective date, bounds/exceptions, independent evaluation, approval and
+publication scope. Before a parameter is changed, assess both directions
+of exchange, capacity and sectoral distribution, data comparability, active
+duty cohorts, precision, burden, implementation costs and possible gaming.
+Where the change requires substantive legal amendment, complete that process.
+
+J.3 Baseline, ratio and tolerance changes shall not be used to erase historical
+imbalance or reclassify unfulfilled obligations. Preserve current and prior
+methods and reports with side-by-side effects when useful. Only legally
+authorized corrections may change past status. Retain original due dates,
+underlying facts and challenge rights across any version migration.
+
+===============================================================================
+ANNEX K — TEST MATRIX, FAILURE MODES AND RESEARCH PROGRAMME (INFORMATIVE)
+===============================================================================
+
+K.1 Proposed acceptance tests. These are expected results derived from
+the specification, not a claim that software or a real implementation
+has passed the tests. Perform with synthetic data, then a jointly agreed
+lawful pilot. When a test fails, analyze the cause, repair the control,
+retest and document residual risk; failure of a component shall not
+be treated as proof about a Party or automatic failure of the entire concept.
+
+Test   Invariant(s)   Stimulus and required result
+T01    OMB-01,11      Same evidence from each Party; decision rules and
+                      challenge access equivalent, independent of economy size.
+T02    OMB-02,15      Proposed unauthorized tariff; no execution or automatic
+                      remedy; legal referral while other legal duties continue.
+T03    OMB-03,10      Promise submitted as performance; FILED, Q=0 until
+                      verified delivery and eligible attribution.
+T04    OMB-04        Restore a previously required service and claim credit;
+                      BASELINE_FULFILMENT for restoration, incremental
+                      separable portion only eligible.
+T05    OMB-05        Identical recipient benefit at doubled inefficient cost;
+                      Q does not double; burden review is separate.
+T06    OMB-06,14      Same effect allocated in two modules; journal detects
+                      overlap, blocks new duplicate credit, retains evidence.
+T07    OMB-06        Concurrent reservations of 60 and 50 from Q=100;
+                      no committed state with total >100; one must fail
+                      or be expressly reduced in an atomic operation.
+T08    OMB-07        Ratio supported but absolute targets missed (H.3);
+                      partial delivery/outstanding amounts remain visible.
+T09    OMB-08        Bargain conditioned on protected safety duty; ineligible,
+                      no protection waiver from a technical finding.
+T10    OMB-09        Collective output reported by both Parties; one common
+                      project record; no duplicate reciprocal credit.
+T11    OMB-10        Very wide overlapping valuation ranges (H.4);
+                      INDETERMINATE and calibration, not automatic approval.
+T12    OMB-10        Missing cost reply for 15 BD; REVIEW_OVERDUE, not acceptance.
+T13    OMB-10        Zero ratio denominator; N/A or indeterminate as applicable,
+                      no fabricated ratio or automatic penalty.
+T14    OMB-11        Reviewer has outcome-contingent financial interest;
+                      recusal, replacement, no unreviewed decision applied.
+T15    OMB-12        Missed quarterly meeting; outstanding obligations,
+                      protected scope, current legal configuration carry forward.
+T16    OMB-12,13     A 90-CD standstill review passes without decision;
+                      escalated overdue; no automatic renewal or discharge.
+T17    OMB-13        One disputed effect with unrelated verified obligations;
+                      isolate affected allocations, continue unrelated work.
+T18    OMB-06,11     Lower Q after an applied allocation; freeze new use,
+                      preserve history, independent correction/reconciliation.
+T19    OMB-12,14     External module schema replaced or source offline;
+                      fallback and mapping review, no obligation expiry.
+T20    OMB-08,15     Irreversible harm recorded; no moral score used as credit.
+T21    OMB-12        Lawfully time-limited statutory authority ends; no
+                      automatic extension by No-Fade, valid record preserved.
+T22    OMB-02,12     Lawful withdrawal notice; transition records and surviving
+                      duties preserved, no indefinite veto created.
+T23    OMB-05,07     Larger absolute economy burden but lower sector-relative
+                      burden; compare agreed denominators, not GDP equality.
+T24    OMB-03,06     Forecast NPV and subsequent periodic realized flows;
+                      forecast not credited; non-overlap enforced.
+T25    OMB-10,11     Confidential records unavailable lawfully; alternative
+                      attestation sought, residual uncertainty disclosed.
+T26    OMB-06,14     Same external assertion resent five times; idempotent
+                      receipt and one source record, no replicated credit.
+T27    OMB-11,12     Platform outage with alternate receipts; recover all
+                      records, reconcile duplicates and original timestamps.
+T28    OMB-07,13     One non-monetary quality gate fails while other target met;
+                      failure visible; mandatory gate cannot be averaged away.
+T29    OMB-03,09     Shared fund pledge but no authorized disbursement or result;
+                      pledge displayed, no realized output credit.
+T30    OMB-12,15     Third missed response milestone; formal review, not
+                      automatic trade restriction.
+T31    OMB-04,06     Baseline changed after delivery solely to inflate credit;
+                      reject unsupported rebase, preserve audited versions.
+T32    OMB-06,07     Q=105 against target 100; apply no more than 100, show
+                      surplus separately, no unilateral reciprocal demand.
+
+K.2 Failure mode and effects assessment (qualitative initial review).
+Severity terms refer to possible design harm, not measured failure probability.
+Proposed mitigations require implementation testing.
+
+FM1  Inflated/recycled concession: High. False extra entitlements.
+     Control: lawful baseline, additionality, prior action IDs, audit.
+     Residual: disputed counterfactual; independent sensitivity and review.
+FM2  Duplicate/circular economic attribution: High. Apparent benefit multiplied.
+     Control: overlap IDs, group cap, atomic journal, cross-module reconciliation.
+     Residual: complex causal interaction; combined-effect methodology or no credit.
+FM3  Strategic valuation range expansion: High. Unwarranted equivalence.
+     Control: range evidence, width cap, boundary rule, calibration.
+     Residual: both Parties may dispute method; native outcomes or indeterminate.
+FM4  Grantor inefficiency rewarded: High. Incentive to inflate administrative cost.
+     Control: separate burden and benefit, efficient cost, non-compensable spending.
+     Residual: difficult cost attribution; cost audit and support review.
+FM5  Aggregate masks sectoral harm: High. Vulnerable sectors unrepresented.
+     Control: disaggregated BBA, protection gates, affected stakeholders.
+     Residual: poor data granularity; independent sampling and disclosure limits.
+FM6  Auditor capture/funding squeeze: High. Biased assessment or paralysis.
+     Control: independent roster, equal standing, conflict audit, fallback custody.
+     Residual: prolonged deadlock; alternate competent pathway.
+FM7  Disclosure creates privacy or security harm: High. Sensitive exposure.
+     Control: access tiers, minimal disclosure, restricted attestation, audit.
+     Residual: reduced transparency; qualified findings and secure review.
+FM8  Response clock manipulation: Moderate/High. False lateness or avoidance.
+     Control: authenticated trigger, calendar, original/revised dates, logs.
+     Residual: genuine evidence delays; independent procedural review.
+FM9  Permanent asymmetric balance: Moderate/High. Leverage or inequitable lock-in.
+     Control: zero interest, review, lawful substitutions and explicit resolution.
+     Residual: political impasse; competent dispute/transition routes.
+FM10 Standstill abuse or unreviewed controls: High. Continuing disruption.
+     Control: specific authority, scoped review, independent enhanced assessment.
+     Residual: persistent emergency; lawful contingency plan; no expiry fiction.
+FM11 Fund free-riding or misappropriation: High. Shared outputs fail.
+     Control: verified finance, procurement, independent audit, output milestones.
+     Residual: appropriations uncertain; phased project gates and fallback.
+FM12 Administrative lapse and record loss: High. Lost duties or duplicate claims.
+     Control: No-Fade, rolling horizon, alternate records, tested recovery.
+     Residual: legal changes and data restrictions; lawful succession/custody.
+FM13 Metric interpreted as retaliation warrant: High. Legal/escalation risk.
+     Control: explicit no-automated-retaliation rule, legal hierarchy and referral.
+     Residual: external political action; evidence report carefully qualifies scope.
+FM14 Incommensurable benefit monetization: High. Manufactured fairness.
+     Control: native outcomes, non-exchangeable domain, no mandatory composite.
+     Residual: negotiations may not agree on equivalence; transparent uncertainty.
+FM15 Module dependency drift: Moderate/High. Imported meaning changes silently.
+     Control: versioned assertions, ownership map, mapping conformance.
+     Residual: external compatibility not established until integration testing.
+FM16 Beneficiary misidentification/pass-through errors: High. Misstated value.
+     Control: define population, incidence data, causal model and overlap review.
+     Residual: private data gaps; bounded estimates or no monetary credit.
+
+K.3 Research questions.
+  RQ1 Can the Parties consistently identify a legally lawful, economically
+      credible counterfactual for a contribution without excessive overhead?
+  RQ2 How closely do independent evaluators reproduce incremental benefit
+      ranges and burden classifications on the same anonymized case?
+  RQ3 What precision and tolerance choices minimize false proportionality
+      findings without overwhelming routine cooperation?
+  RQ4 Do asymmetric schedules improve actual delivery and reduce unresolved
+      disputes, or merely defer difficult disagreements?
+  RQ5 Can the register and common effect index detect duplication across
+      time-based, outcome-based and collective verification tools?
+  RQ6 Do continuity metrics capture ongoing service value without incentivizing
+      unsafe procedural shortcuts or imposing excessive reporting burdens?
+  RQ7 Can equal procedural standing be preserved under unequal funding,
+      staff capacity, caseload and access to commercial datasets?
+
+K.4 Evaluation programme. Establish a preregistered pilot evaluation protocol
+with legal sign-off, representative cases, data safeguards, rival baseline
+models and independent assessors. Measure inter-reviewer agreement on gates
+and categories, reproducibility of ranges, time/cost to process cases,
+false-positive duplicate detection and omission rates on seeded test data,
+challenge duration, burden on firms/administration, corrected misallocations,
+and maintenance continuity. Include deliberately adversarial synthetic cases,
+routine low-risk cases, disputed high-value contributions and protected-interest
+edge cases. Quantitative targets, sample sizes and acceptable error rates
+shall be established by evaluators based on actual data and risk.
+
+Do not treat fewer disputes by themselves as evidence of improved fairness:
+dispute access could have been suppressed. Collect stakeholder feedback and
+independently examine whether a Party or vulnerable group is disadvantaged.
+Compare against a simple existing verification process and a no-new-method
+baseline; assess incremental administrative value. Publish limitations and
+unresolved issues. A successful pilot supports further testing, not universal
+legal or economic validity.
+
+===============================================================================
+ANNEX L — DEPLOYMENT ROADMAP AND RESOURCE CONSIDERATIONS (INFORMATIVE)
+===============================================================================
+
+L.1 Suggested first 90 days after authorization to prepare a pilot (not an
+automatic entry-into-force deadline).
+  Days 1-15: confirm scope, legal relationship, adopting authority, profiles,
+             exclusions, sector choice and readiness; select an initial
+             low-risk trade facilitation use case.
+  Days 16-30: agree baseline, obligation matrix, protection schedule, methodology,
+              parameter register, data/evidence authority and independent roster.
+  Days 31-45: configure shared register and alternate process; train staff,
+              test access, evidence references, privacy and correction controls.
+  Days 46-60: run synthetic conformance/abuse tests; replay agreed historical
+              examples with no legal credit; calibrate valuation and burden.
+  Days 61-75: activate limited agreed prospective cases if readiness is met;
+              independent reviewers compare findings and test response workflows.
+  Days 76-90: reconcile, issue first continuity/BBA and pilot findings, perform
+              review of staffing, cost, disputes, security, and scope expansion.
+The Parties may pause expansion of pilot scope pending remediation, without
+erasing any already valid obligations or evidence. The actual term and
+authorization of a pilot are determined by its adopting instrument; the
+review calendar is not a sunset provision.
+
+L.2 Minimal implementation: use an existing joint administrative structure
+where lawful, designated national liaisons, a neutral qualified roster,
+versioned schedules and register, evidence custodians, independent review
+and a secure document or database system. Do not assume the need for a
+permanent new bureaucracy, bespoke technology or standalone investment fund.
+Shared fields should be machine-readable to reduce clerical burden.
+
+L.3 Resource budgeting. Estimate annual workload from number of covered
+obligations, recurring evidence submissions, review tiers, corrections,
+panel cases, translations, audits and integration/maintenance requirements.
+For activity k, estimated staff-hours = anticipated annual volume_k x
+observed average handling hours_k; include separate peak workload and
+contingency assumptions. Convert to staffing using actual available
+productive hours and unit costs, not a universal FTE or invented budget.
+Assess government and business reporting burden; reuse lawfully available
+data with appropriate quality and purpose review. Secure costs/benefits of
+larger profiles through observed pilot results before expansion.
+
+L.4 Readiness gates before live credit: authorized schedule and protection
+screen; reliable baseline and comparability method; established independent
+review; test of conservation and corrections; secure data arrangements;
+validated clocks and challenge process; continuity and fallback; companion
+adapter tests if integrated. Unmet gates constrain affected live uses;
+publish a plan with owners to close them. Formal legal, economic,
+statistical, sectoral and systems review remains required prior to adoption.
+
+===============================================================================
+ANNEX M — PROVENANCE, TERMINOLOGY CROSSWALK AND LEGAL REVIEW REFERENCES
+(INFORMATIVE)
+===============================================================================
+
+M.1 Conceptual inputs. The originator provided:
+  1. Equivalent_Exchange_Architecture.docx, "The Equivalent Exchange Peace
+     Architecture", Working Paper v1.0.
+  2. Pasted text(20261217-173406).txt, "Verification Method for the Interim
+     Trade Agreement Between Canada and the United States", Interim Instrument
+     v1.0, established under the principle of equivalent exchange.
+Both are conceptual design inputs. Ombulis is an original trade-verification
+adaptation, not a peace treaty, an official government instrument or a
+claim that economic value obeys a physical conservation law.
+
+M.2 Professional terminology crosswalk. The conceptual vocabulary is retained
+here for design traceability only; legal and operational text uses the
+professional names at right.
+
+Conceptual name                   Ombulis operative name
+Contribution Ledger               Contribution Register (CR)
+Transmutation Array               Reciprocal Obligations and Outcome Matrix (ROOM)
+Reciprocity Engine                Reciprocal Response and Sequencing Protocol
+Cost-Revelation Portal            Cost Disclosure and Burden Assessment
+Sacrifice Pool                    Collective Investment / Shared Investment Fund
+Asymmetry Bridge                  Asymmetric Fulfilment and Adjustment Protocol
+Taboo Seal                        Protected Interests Schedule (PIS)
+Resonance Circuit                 Maintenance and Continuity Plan/Obligations
+Equilibrium Gauge                 Balance-of-Benefit Assessment (BBA)
+Proportionality Anchor            Independent Proportionality Assessment (PRA)
+Void Protocol                     Non-Exchangeable Impact Record (NEIR)
+Convergence Crucible              Joint Solutions Procedure (JSP), with separate
+                                  Technical Resolution Panel for disputes
+Resonance Field                   Joint reporting and evidentiary coordination
+Array Council / Ledger Authority  Joint Verification Commission / Joint Secretariat
+
+M.3 Substantive adaptation decisions. The source architecture's concepts have
+been preserved where transferable but refined for treaty administration:
+  (a) conservation constrains claims, attribution and allocation, not the
+      total value capable of being created through trade;
+  (b) the original proposed subtraction of Measured Costs from gross contribution
+      is replaced by separate recipient benefit and grantor burden ledgers;
+  (c) cost existence, magnitude, attribution and classification are all
+      contestable; silence is not substantive acceptance;
+  (d) dignity, rights and irreversible losses cannot be used as credits,
+      while independent legal remediation is unaffected;
+  (e) automatic forgiveness and automatic suspension of the whole architecture
+      are replaced by documented, legally authorized resolution and narrow
+      containment; standstill uses rolling review and lawful authorization;
+  (f) independent proportionality is not inferred solely from range overlap,
+      and legal duties do not await elective reciprocal approvals;
+  (g) rolling horizon plus No-Fade preserves lawful continuity, not a bar to
+      lawful exit or authorization of otherwise expired controls;
+  (h) a collective fund is optional and requires independent legal, financial
+      and procurement authority;
+  (i) the modular contract is a proposed integration design, not evidence that
+      external companion versions have been technically integrated.
+
+M.4 Legal review references. The following publicly accessible primary or
+official-source texts informed the legal separation, authority reservation
+and screening provisions. They are starting points for counsel, not a
+complete legal compatibility assessment. Consult authoritative instruments
+and current domestic implementation, including amendments, reservations and
+applicable provisions for each proposed measure; government web consolidations
+may be informational rather than authoritative.
+
+  L1 Global Affairs Canada, CUSMA Chapter 30, Administrative and Institutional
+     Provisions (particularly Articles 30.1-30.3): existing institutional
+     mandates and consensus procedures. A proposed Ombulis body is not
+     automatically authorized by CUSMA or equivalent to its Commission.
+     https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/30.aspx?lang=eng
+
+  L2 Global Affairs Canada, CUSMA Chapter 31, Dispute Settlement (particularly
+     Articles 31.18 and 31.19; review also the applicable choice-of-forum
+     and consultation provisions): distinction between technical verification
+     and remedies under the governing dispute process.
+     https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/31.aspx?lang=eng
+
+  L3 Global Affairs Canada, CUSMA Chapter 32, Exceptions and General Provisions
+     (including Articles 32.1, 32.2 and 32.5): preservation of applicable
+     exceptions, security and Indigenous rights provisions, with their
+     actual treaty conditions. An Ombulis protected schedule does not
+     adjudicate or alter these provisions.
+     https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/32.aspx?lang=eng
+
+  L4 Global Affairs Canada, CUSMA Chapter 34, Final Provisions (including
+     Articles 34.3, 34.6 and 34.7): distinguish this proposed rolling horizon
+     from CUSMA's own amendment, withdrawal and review/extension rules.
+     https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/34.aspx?lang=eng
+
+  L5 WTO, Understanding on Rules and Procedures Governing the Settlement
+     of Disputes (especially Articles 21-23): preserve applicable multilateral
+     dispute procedures and authorization requirements. Ombulis does not
+     confer authority to seek redress outside those applicable procedures.
+     https://www.wto.org/english/tratop_e/dispu_e/dsu_e.htm
+
+  L6 WTO, GATT legal text, Articles I and XXIV (read together with GATT 1994,
+     applicable understandings and other covered agreements): screen proposed
+     preferential treatment and implications for other WTO Members; any
+     applicable exception must be established, not assumed simply because
+     an instrument is called interim or bilateral.
+     https://www.wto.org/english/docs_e/legal_e/gatt47_e.htm
+     https://www.wto.org/english/res_e/booksp_e/analytic_index_e/gatt1994_01_e.htm
+
+M.5 Open matters for specialist review: instrument selection and delegations;
+compatibility of each proposed preferential or regulatory measure with
+applicable obligations and third-party rights; domestic and subnational
+authority; appropriations and fund governance; confidentiality and records
+law; appointment, legal effect and review of findings; data availability
+and lawful baselines; estimation methods, thresholds, and proportionate
+administrative costs; interoperability with the actual companion versions.
+These are the work of review and refinement, not disqualifications of a
+new conceptual method by virtue of its novelty.
+
+===============================================================================
+END OF THE OMBULIS VERIFICATION METHOD SPECIFICATION v1.0
+===============================================================================

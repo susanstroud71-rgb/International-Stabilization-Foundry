@@ -1,0 +1,2200 @@
+THE EKAMSAF VERIFICATION METHOD SPECIFICATION v1.0
+Binary Operational Governance, Localized Correction and Verified Restoration
+=========================================================================
+
+Version:                 1.0
+Date:                    17 December 2026
+Document class:          First-draft institutional and technical specification
+Intended application:    Canada–United States trade verification; adaptable to
+                         other bilateral and plurilateral economic agreements
+Design lineage:          The Binary Peace Architecture, Version 3.0:
+                         The Adaptive Constitution
+Release designation:     CC0 1.0 Universal public-domain dedication
+Distribution purpose:    Donation for consideration
+Implementation status:   Conceptual specification; not an enacted agreement,
+                         adopted standard, or empirically validated system
+
+The name Ekamsaf combines the Sanskrit-derived concept of one and a Persian-
+derived concept of zero, as coined by the originator. The name expresses the
+two operating conditions of the method. This is a coined hybrid name, not a
+claim that Ekamsaf is an established word in either language.
+
+RIGHTS AND STATUS NOTICE
+
+This original specification is intended for dedication under CC0 1.0
+Universal (https://creativecommons.org/publicdomain/zero/1.0/), to the extent
+the contributor has rights to dedicate. No endorsement, adoption, funding,
+legal effect, or participation by any government or organization is implied.
+The numerical thresholds and institutional arrangements in this document are
+proposed design defaults for evaluation. Parties must establish applicable
+legal authority, jurisdiction, implementing arrangements, resources, data
+access and safeguards before deployment. External rights, legal protections
+and remedies are not displaced by this specification.
+
+ABSTRACT
+
+Ekamsaf is a verification method for agreements that distinguish ordinary
+operation from exceptional corrective intervention. Every activated obligation
+is assigned exactly one operational state: State 0, ordinary governance, or
+State 1, corrective governance. State 0 is the intended default and destination;
+State 1 is a bounded-purpose channel for verified failure, repair, restitution,
+and restoration rather than an unrestricted license for retaliation. Evidence
+uncertainty, administrative capability, emergency relief, and participation
+status are tracked separately from the binary operational state. In particular,
+unknown evidence does not become proof of compliance or proof of breach merely
+because the system has only two operating states.
+
+A nested scope tree permits correction at the narrowest effective level,
+without automatically impairing unrelated obligations or sectors. An ongoing
+Verification Pulse checks performance against measurable predicates. An
+append-only verification history, a Technical Debt Ledger, a Legacy Lock for
+settled outcomes, and an independently reviewable Restoration Gate preserve
+institutional continuity and prevent repeated superficial repairs.
+
+Ekamsaf replaces time-triggered closure with a Rolling Horizon and No-Fade
+Continuity mechanism. Corrective obligations remain visible until their lawful
+and verified resolution. Extraordinary interventions, however, must be
+affirmatively justified at every review: continuity of an unresolved obligation
+is not authority to maintain a restrictive measure indefinitely. The method
+separates the durability of the case from the necessity of a remedy.
+
+Ekamsaf can operate alone or as the operational-state module of a larger
+verification architecture. It is designed to interoperate with Tecunia
+(time-accountability), Sichfasen (uncertainty and commitment), Nanmotai
+(capture resistance), and other methods without delegating away its own
+transition safeguards or imposing duplicate consequences.
+
+CONTENTS
+
+  1. Purpose, scope and boundaries
+  2. Architectural invariants and normative language
+  3. Definitions and independent axes of status
+  4. Activation and obligation predicate design
+  5. Scope architecture and isolation
+  6. Binary state machine and transition rules
+  7. Verification Pulse
+  8. Evidentiary architecture and pivotal obligation firewall
+  9. Compliance measurement and early warning
+ 10. Corrective State 1 and escalation
+ 11. Technical Debt Ledger
+ 12. Restoration Gate and anti-oscillation
+ 13. Rolling Horizon and No-Fade Continuity
+ 14. Good-faith relief, emergency pauses and extensions
+ 15. Legacy Lock and institutional continuity vault
+ 16. Institutions, authority and adjudication
+ 17. Dispute resolution lanes and appeals
+ 18. Independence, anti-capture and affected-party safeguards
+ 19. Economic cascades and proportional remedies
+ 20. Participation, dormancy, accession and lawful termination
+ 21. Transparency, confidentiality and local ownership
+ 22. Implementation profiles and funding
+ 23. Interoperability and hybridization
+ 24. Data contracts and operational integrity
+ 25. Adaptation, amendments and oversight
+ 26. Implementation roadmap and acceptance
+ Annex A. Proposed parameter register
+ Annex B. Transition decision logic and event examples
+ Annex C. Worked Canada–United States trade scenario
+ Annex D. Additional worked scenarios
+ Annex E. Failure mode and mitigation register
+ Annex F. Verification and acceptance test suite
+ Annex G. Model implementation schedules and record templates
+ Annex H. Source-concept traceability and design decisions
+ Annex I. Quick-reference operating rules and glossary
+
+=============================================================================
+1. PURPOSE, SCOPE AND BOUNDARIES
+=============================================================================
+
+1.1 Purpose. Ekamsaf provides a common operating discipline for verifying
+obligations, identifying material deviations, allocating corrective work,
+determining whether correction is sufficient, and returning affected activities
+to ordinary governance. The purpose is restoration of verified performance,
+not maximization of the number or severity of compliance proceedings.
+
+1.2 Scope. A deployment MAY encompass customs processing, permits, conformity
+assessment, sanitary and phytosanitary administration, quotas, market-access
+commitments, origin verification, procurement, regulatory cooperation,
+digital-trade obligations, dispute administration, and other agreed obligations.
+Each deployment SHALL define the exact instrument and provisions covered.
+Ekamsaf does not establish substantive market-access terms by itself.
+
+1.3 Sovereignty and authority. Parties establish the method by mutual consent
+and retain their underlying governmental responsibilities. A verification
+finding, internal case classification, or ledger entry is not itself authority
+to change national law, collect money, suspend trade, withhold an entitlement,
+or bind a third party. Such acts require separate authority established in the
+governing instrument and applicable implementation arrangements. If authority
+is contested, the case remains traceable while that question is determined.
+
+1.4 Applicability. The method is suited to recurring obligations that can be
+expressed as verifiable predicates and to one-time milestones whose continuing
+effects can be audited. It can support complex instruments with heterogeneous
+risk levels and multiple administrative agencies. It is less suitable for
+obligations with no agreed measurement standard, unavailable critical evidence,
+or no competent decision authority. Such obligations SHALL enter a definition
+or capacity-building queue before binary activation, not be assigned fictitious
+compliance.
+
+1.5 Non-goals. Ekamsaf does not guarantee agreement, eliminate legitimate
+political disagreements, determine the law independently, certify facts for
+which no adequate evidence exists, construct a mandatory sanctions system, or
+assert that a binary state adequately describes every aspect of international
+relations. It provides an operational control architecture for a defined scope.
+
+1.6 Relationship to existing procedures. The adoption instrument SHALL map
+Ekamsaf findings and decision bodies to competent domestic and agreement-level
+procedures. Existing review, judicial, arbitral, emergency, humanitarian,
+privacy and due-process protections remain applicable as provided by the
+governing instruments. In any conflict, competent authority determines the
+appropriate resolution. Ekamsaf does not claim jurisdiction over bodies not
+consenting to its use.
+
+=============================================================================
+2. ARCHITECTURAL INVARIANTS AND NORMATIVE LANGUAGE
+=============================================================================
+
+2.1 SHALL means a required property of a conforming Ekamsaf implementation.
+SHALL NOT means prohibited. SHOULD identifies a recommended implementation
+choice for which a reasoned alternative may be documented. MAY identifies an
+optional feature. Defaults are proposed values, not empirical optima. Terms
+such as day, business day, time zone and reporting period SHALL be defined in
+the adoption schedule.
+
+Invariant EK-01 — BINARY INTEGRITY
+Every activated scope has one and only one operational state in {0,1}.
+No implementation may add a third operational state. Unactivated or lawfully
+archived scopes are outside the active state domain, not third states.
+
+Invariant EK-02 — ORDINARY GOVERNANCE DEFAULT
+State 0 is the initial state of a validly activated scope and the destination
+of corrective work. Uncertain facts do not imply verified compliance.
+
+Invariant EK-03 — LOCALIZED CORRECTION
+Intervention SHALL apply to the narrowest scope that can resolve the verified
+problem. A descendant's State 1 does not automatically place ancestors,
+siblings, or unrelated obligations in State 1.
+
+Invariant EK-04 — RESTORATION PRIMACY
+Every State 1 case SHALL contain a measurable restorative objective, accountable
+owners, milestones, a review schedule, and explicit restoration criteria.
+
+Invariant EK-05 — NO-FADE CONTINUITY
+Elapsed time, personnel changes, capacity reductions, pauses, score improvement,
+and dormancy SHALL NOT independently erase unresolved duties or evidence.
+Case continuity SHALL NOT create perpetual authority for exceptional measures.
+
+Invariant EK-06 — VERIFIED TRANSITIONS
+Every transition SHALL be attributable, evidence-backed, versioned, reviewable,
+and authorized by the competent body. No score or timer alone transitions a
+scope. No remedy authorization may be inferred solely from State 1.
+
+Invariant EK-07 — EVIDENTIARY INDEPENDENCE
+Evidence sufficiency, findings, challenges and confidence SHALL be recorded
+apart from operational state. Missing evidence and disputed evidence are not
+automatically equivalent to verified substantive breach.
+
+Invariant EK-08 — PIVOTAL OBLIGATION FIREWALL
+High aggregate compliance SHALL NOT neutralize a material finding involving a
+pivotal obligation or bypass its restoration criteria.
+
+Invariant EK-09 — REMEDY PROPORTIONALITY AND PROTECTION
+A remedy SHALL have a lawful basis, defined scope, necessity assessment,
+protected-interest screening, bounded amount if applicable, and a review owner.
+No remedy may be expanded merely to induce unrelated concessions.
+
+Invariant EK-10 — AUDITABLE CONTINUITY
+Records SHALL preserve decisions, corrections, provenance, access controls,
+and the basis for every supersession. Historical findings may be corrected,
+but not silently overwritten.
+
+Invariant EK-11 — EQUAL STANDING AND INDEPENDENCE
+Participation, evidence challenges and restoration decisions SHALL be
+procedurally fair. Equal standing does not imply identical burdens where the
+underlying commitments, failures, capacity or protected interests differ.
+
+Invariant EK-12 — MODULAR NON-DUPLICATION
+External verification modules MAY provide inputs and authorized services.
+They SHALL NOT bypass Ekamsaf's evidence, scope, transition, appeal and remedy
+gates. A single economic injury SHALL NOT be counted twice.
+
+Invariant EK-13 — SAFE CONTINUITY DURING DISRUPTION
+A verification outage, institutional vacancy, or funding interruption SHALL
+not fabricate findings or extinguish existing cases. Ordinary lawful services
+and protected interests SHALL be preserved as far as authorized and feasible.
+
+Invariant EK-14 — NO UNAUTHORIZED EXPANSION
+Amendments, joinder, waivers, remedies, and new obligations SHALL NOT become
+binding merely through a ledger entry or institutional recommendation.
+
+=============================================================================
+3. DEFINITIONS AND INDEPENDENT AXES OF STATUS
+=============================================================================
+
+3.1 Scope: an identified node in the activated obligation hierarchy, with a
+competent authority, predicates or systemic trigger criteria, and jurisdiction.
+
+3.2 Operational state B(s): the binary value for scope s.
+    0 = ordinary governance, including routine monitoring, consultation,
+        minor correction, and authorized non-disruptive assistance.
+    1 = corrective governance, with one or more open qualifying intervention
+        cases directed to restoring that scope.
+
+3.3 Evidence assessment E: for each obligation and observation window record
+one of CONFIRMED-COMPLIANT, CONFIRMED-NONCOMPLIANT, INDETERMINATE, or
+PROVISIONALLY-SATISFIED. Record contestedness, freshness, quality, provenance,
+and review disposition separately. An indeterminate finding may be contested
+or uncontested; a confirmed finding can be challenged. A procedural reporting
+breach, if separately defined, must be assessed on its own predicate.
+
+3.4 Remedy authorization M: each measure is independently recorded as
+proposed, authorized, active, suspended, withdrawn, fulfilled or otherwise
+lawfully concluded. It is not a state of the scope.
+
+3.5 Case record C: a uniquely identified proceeding with qualifying finding,
+scope, owners, plan, linked debt items, review schedule, challenge and
+decision history. Case administrative labels include intake, assessment,
+intervention, restoration assessment, closed and superseded. These are
+workflow labels, not additional operational states.
+
+3.6 Participation P: active, restricted as lawfully authorized, dormant, or
+withdrawn under the governing instrument. Participation is never encoded as
+B=2 or as evidence of substantive breach.
+
+3.7 Capability K: Light, Standard or Full institutional profile. A profile
+indicates capacity, not compliance, state, or political standing.
+
+3.8 A relief flag R indicates an approved extension, emergency pause, force
+majeure adjustment, or monitoring accommodation. A recurrence flag Q indicates
+risk of repeated failure; a monitoring flag W indicates post-restoration
+surveillance. Neither is an operational state.
+
+3.9 Technical debt: the identified unfulfilled corrective work or unresolved
+consequence arising from a verified failure. Technical debt is not by itself a
+monetary liability, a tariff credit, or a debt enforceable in court.
+
+3.10 Pivotal obligation: a commitment predesignated as foundational to the
+covered agreement, or a legally mandated obligation identified in the
+adoption schedule as requiring heightened scrutiny. Pivotal status cannot be
+assigned retrospectively to punish a party.
+
+3.11 Status example (illustrative):
+    B=0 | E=INDETERMINATE | P=active | K=Standard | R=none | Q=false
+means ordinary governance with unresolved evidence; it is neither a finding of
+performance nor a finding of breach. A State 0 dashboard SHALL show unresolved
+evidence prominently and SHALL NOT label every State 0 scope "fully compliant."
+
+=============================================================================
+4. ACTIVATION AND OBLIGATION PREDICATE DESIGN
+=============================================================================
+
+4.1 Pre-Commitment Registry. Parties MAY agree to an Ekamsaf framework and
+begin drafting obligation predicates before operational activation. Record
+negotiating commitments, non-binding collaborative activities, outstanding
+terms, and the intended institutional profile. A proposed 90-day definition
+window is followed by documented 30-day review horizons where appropriate.
+No substantive predicate becomes binding by default because a negotiation
+window elapsed. Either party may end pre-activation negotiations according to
+the declaration terms; retain only records permitted by the declaration and
+applicable retention rules.
+
+4.2 Founding prerequisites. The method SHALL activate only after the adoption
+instrument, scope register, initial predicates, decision authority roster,
+funding plan, evidence-access arrangements, and review/appeal provisions have
+been approved. A baseline evidence assessment SHALL be recorded. Existing
+unresolved findings, if validly incorporated, shall be considered separately
+under the transition gate immediately following activation; initial B=0 is not
+an amnesty. When minimum neutral capacity is unavailable, do not activate
+obligations requiring it; register the gap and seek qualified capacity.
+
+4.3 Obligation register. Every activated obligation SHALL have:
+    a. immutable identifier; instrument and provision reference;
+    b. scope parent, responsible authority/party, beneficiary and owner;
+    c. duty, unit of measurement, population and covered geography;
+    d. measurement method, data source, schema and sampling rules;
+    e. baseline, threshold, tolerance, exception and attribution rules;
+    f. due window, pulse cadence and evidence freshness;
+    g. pivotal/material/routine criticality and verification tier;
+    h. cure period, relevant relief and procedural reporting duties;
+    i. activation criteria and restoration predicates;
+    j. dependencies, protected interests and possible authorized responses;
+    k. decision authority, appeal route, and effective predicate version.
+Set these before the observation window. Retain earlier versions.
+
+4.4 Predicate quality. Predicates SHALL be unambiguous, auditable and
+attainable in the sense that performance can be assessed. A predicate shall
+not rely exclusively on a party's discretionary assertion of success. Use
+explicit numerator, denominator and exclusions. Identify whether the duty is
+an outcome, a process, an effort obligation or a one-time milestone.
+An effort commitment shall not be transformed into a guaranteed outcome.
+
+4.5 Example: Customs processing. A hypothetical obligation may require at
+least 95% of eligible low-risk consignments to receive a release decision
+within the agreed processing window. The annex must define when the clock
+starts and stops, the eligible population, third-party delays, exceptions,
+whether release or decision is measured, and the sampling method. Evidence
+shall include counts and denominators, exclusions and timestamps. Improvement
+in the reported percentage without a valid denominator is not verified repair.
+
+4.6 Optional trust-building menu. Before activation, parties MAY exchange
+sample datasets, run reciprocal notification drills, test correction templates,
+hold agency workshops, and publish a joint baseline. Non-binding trial
+activities may create positive trust records but failure is not treated as
+violation of a substantive commitment.
+
+=============================================================================
+5. SCOPE ARCHITECTURE AND ISOLATION
+=============================================================================
+
+5.1 Scope forest. Each deployment SHALL define a rooted obligation tree for
+each agreement; a common registry MAY connect several agreements without
+merging their authority. Example:
+    Agreement A
+      / Agriculture
+          / Dairy market-access administration
+              / Quota allocation notice (O-AG-01)
+              / Eligible applications decision (O-AG-02)
+      / Automotive
+          / Origin certification (O-AU-01)
+      / Critical minerals
+          / Permit notification (O-CM-01)
+      / Cross-cutting administration
+          / Shared verification data availability (O-X-01)
+
+Every activated node has its own B value. Intermediate nodes may represent a
+defined systemic obligation or formally designated aggregation scope.
+
+5.2 Locality rule. Under ordinary conditions initiate correction at the leaf
+whose predicate failed. An intermediate or root node may enter State 1 only
+after a separate systemic finding and authorization. A node's child-state
+summary SHALL report open descendant cases, affected obligations and risk,
+without being substituted for that node's B value.
+
+5.3 Systemic activation. A systemic case requires a pre-established criterion,
+such as verified common-cause failure affecting multiple independent functions,
+or failure of a designated cross-cutting commitment; evidence that decentralized
+repair is substantively inadequate; impact and proportionality assessment; and
+an explicit systemic scope decision. Two affected children alone trigger a
+review, not an automatic ancestor transition. A systemic case SHALL name
+impacted obligations and exclude unaffected functions where feasible.
+
+5.4 Dependencies. Maintain a directed dependency graph distinct from the tree.
+A common infrastructure outage may impair two sectors. Record causality and
+affected flows; avoid opening redundant cases merely because graph edges
+exist. Each affected predicate is assessed independently. A common-root repair
+may address several cases, but closure is checked for each independently.
+
+5.5 Scope expansion and contraction. Expand a case only after a new
+jurisdiction, evidence and necessity decision. Record previously approved
+scope, new scope and reasons. Contract intervention as soon as narrower repair
+suffices. Do not reset review clocks or duplicate debt when recoding a case.
+Where one systemic case subsumes an existing remedy, merge remedy references
+with an auditable crosswalk and preserve original case histories.
+
+5.6 Parent restoration. A parent can restore to State 0 once its own systemic
+qualifying cases clear, even while properly localized child cases continue.
+It cannot restore if the child failures still satisfy its systemic qualifying
+predicate. Display the unresolved child cases; do not publish a misleading
+agreement-wide clean bill of health.
+
+=============================================================================
+6. BINARY STATE MACHINE AND TRANSITION RULES
+=============================================================================
+
+6.1 State 0. The normal verification pulse, substantive obligations, data
+exchange, support services, minor administrative cures and consultations
+continue. Each obligation can be assessed, challenged and monitored without
+requiring a State 1 transition. State 0 does not mean "no problems exist."
+
+6.2 State 1. A corrective channel is opened for a verified qualifying problem
+under the gate below. It may be described operationally as a dispute-focused
+or repair-focused channel, but these are case purposes, not extra states.
+Unrelated ordinary governance continues. A State 1 designation by itself
+imposes no economic consequence.
+
+6.3 Qualifying finding. A case qualifies for State 1 only if the competent body
+confirms a pivotal breach requiring intervention; a non-pivotal material
+failure remaining unresolved after its authorized cure period or objectively
+requiring immediate corrective work; or a separately defined verified systemic
+failure meeting Section 5.3. Agreed restoration predicates, approved relief,
+attribution and significance must be considered. A routine error is not
+automatically escalated simply because the routine label was assigned.
+
+6.4 Activation gate (AG).
+    AG-1  Valid activated obligation/scope and effective predicate version.
+    AG-2  Sufficient admissible evidence of qualifying failure, with reasons.
+    AG-3  Notice, disclosure sufficient for response, opportunity to respond,
+          and any required consultation/cure or authorized urgent route.
+    AG-4  Consideration of exemptions, pending relief, and attribution.
+    AG-5  Narrowest effective scope and necessity assessment.
+    AG-6  Repair objective, accountable owner, baseline restoration criteria,
+          support plan and first review date.
+    AG-7  Competent authorization recorded with votes, reasons and appeal route.
+All seven SHALL pass before a final activation, subject to any expressly
+authorized urgent procedural modifications under Section 14.5. A challenge
+does not necessarily invalidate an otherwise properly supported finding; the
+competent authority records whether the finding stands pending review.
+
+6.5 Transition table:
+
+ Current  Event / gate                                      Next
+ -------  ------------------------------------------------  ----
+ 0        Periodic pulse, compliant or indeterminate result  0
+ 0        Minor error or timely cure; no qualifying case     0
+ 0        Pending allegation or evidence inquiry             0
+ 0        AG passed; first qualifying intervention case      1
+ 1        New qualifying case or continuing unresolved case  1
+ 1        Case resolved; other qualifying cases remain       1
+ 1        Review date reached, incomplete restoration        1
+ 1        Restrictions withdrawn, original case unresolved   1
+ 1        All qualifying cases exit through valid gates      0
+ 0 or 1   Profile, pause or participation status changes    unchanged
+
+6.6 Formal consistency. Let Open(s,t) be the set of authorized qualifying
+intervention cases attached directly to s at time t that have not received a
+valid exit decision. For an activated scope,
+
+    B(s,t) = 1 if |Open(s,t)| > 0; otherwise B(s,t) = 0.
+
+Initial activation sets Open empty. An admission/closure transaction and any
+associated B change SHALL be atomic or deterministically recoverable from the
+event log. A case attached to an ancestor is not silently duplicated into
+descendants. Pre-activation drafting and archived scopes are not assigned B.
+
+6.7 Restoration and finding reversal. A case exits only through the
+Restoration Gate (Section 12), a recorded reversal of its qualifying finding
+after review, or an authorized lawful settlement/disposition satisfying the
+exit requirements. A reversal may invalidate the case and unwind remedies; it
+is not a declaration that performance had actually been restored. No such exit
+may be used to conceal outstanding debt or a continuing qualifying failure.
+
+6.8 Urgency and safety. Extraordinary protective actions may be legally
+available before final verification, but SHALL be recorded separately and
+shall not be represented as a proven State 1 finding. In urgent cases the
+review process may be expedited without lowering substantive proof standards.
+No automatic transition occurs on a claim, a missed review, a score, an
+emergency declaration, or a calendar interval.
+
+=============================================================================
+7. VERIFICATION PULSE
+=============================================================================
+
+7.1 Continuity. Verification is a recurring function rather than an occasional
+evaluation. For each obligation the secretariat maintains the cadence,
+submission windows, integrity checks, audit sampling, exceptions and
+measurement history. A "pulse" is evidence collection and assessment, not a
+new obligation due every time evidence is read.
+
+7.2 Recommended tiers (Annex A).
+  Tier 1: pivotal/high-impact commitments; daily evidence heartbeat when
+          relevant and practicable; target five independent qualified reviewers
+          for substantive contested determinations in Full profile.
+  Tier 2: material commitments; weekly heartbeat; target three independent
+          qualified reviewers for substantive determinations.
+  Tier 3: routine commitments; monthly heartbeat; self-report plus independent
+          risk-based and randomly selected audits, 10% default sample.
+Frequency may be tailored to the obligation's natural measurement window.
+Heartbeat, audit and adjudication are separate workloads. Five reviewers are
+not five daily field visits.
+
+7.3 Independence. Reviewers who relied on the same underlying source are not
+automatically independent observations. Record shared source and financial,
+organizational or technical dependencies. Variation of signatures or vendor
+names cannot manufacture corroboration.
+
+7.4 Sampling. Register the sample frame, strata, sample size, inclusion
+probability, selection method, exceptions and reproducibility record. Use
+risk-weighted supplements for unusually high harm or anomalous observations.
+A 10% rate is a starting point, not a guarantee of statistical power.
+Do not infer that unsampled units passed. Where statistical estimation is
+permitted, report estimate, uncertainty, sampling biases and limitations.
+
+7.5 Freshness and outages. Each evidence object has observation time, receipt
+time and freshness policy. Missed or stale submissions are recorded as such.
+The applicable assessment becomes indeterminate when the existing evidence no
+longer supports a current finding, not automatically non-compliant. An
+independent reporting duty may be separately assessed. Maintain a missed-pulse
+queue, fallback signed records, and a catch-up plan. Never synthesize missing
+observations. During outages keep ordinary services operating wherever
+authorized; do not presume that prior restrictions either renew or vanish.
+
+7.6 Intensification. State 1 may increase cadence or add checks, typically
+72-hour updates for material repair and 24-hour updates for urgent pivotal
+indicators if data are naturally available. Monitor the repair milestone at
+its meaningful due date. Relaxation for stable scopes shall be documented,
+risk-based and reversible; never below mandatory pivotal requirements.
+
+7.7 Quality assurance. Audit cadence and reviewer sufficiency at each profile
+review. Re-verify a risk-based sample of previously accepted records; an
+initial target of 10% quarterly for selected completed milestones is proposed.
+An error found later triggers the correction procedure, not invisible editing.
+
+=============================================================================
+8. EVIDENTIARY ARCHITECTURE AND PIVOTAL OBLIGATION FIREWALL
+=============================================================================
+
+8.1 Evidence record. Every material assertion shall point to verifiable
+objects: source identity, lawful access basis, measurement period, method,
+version, chain of custody, relevant limitations, corroboration and challenge
+path. Examples include authenticated administrative datasets, independent
+audits, public notices, controlled samples and mutually agreed primary records.
+
+8.2 Assessment rubric. Determine relevance, provenance, integrity, coverage,
+freshness, independence and consistency. The predicate-specific schedule
+SHALL define required evidence and an adequate sufficiency standard. Apply
+one standard to both parties. Evidence classifications are distinct from
+severity tiers. A single high-quality record may prove an agreed simple
+predicate; duplicated low-quality data may not.
+
+8.3 Conflicting records. Preserve both submissions and identify conflict
+dimensions (coverage, interpretation, timestamp, denominator, source identity,
+or alleged manipulation). Seek reconciliation, then independent assessment.
+Pending resolution, record indeterminate if the standard is not met. A
+verified obstruction of evidence access may itself be a separate breach.
+
+8.4 Provisional performance. A substantial but incomplete remediation plan,
+for example a verified 75% of weighted milestones completed with a supported
+remaining plan, may receive PROVISIONALLY-SATISFIED evidence status. This
+status indicates progress, not verified closure; it may permit expressly
+authorized non-disruptive operational accommodations. Pivotal safety or
+market-access minima may not be bypassed. State 1 remains if a qualifying case
+is still open. No retroactive fiction that a missed commitment was met on time.
+
+8.5 Firewall. Maintain a separate pivotal register and dashboard with every
+pivotal obligation, current assessment, qualifying failure, exception, owner
+and case. A confirmed pivotal failure requiring intervention is separately
+considered even if a reported composite score is 100. An indeterminate pivotal
+assessment generates priority evidence review; it does not, absent a proven
+separate qualifying failure, activate State 1. Aggregate score is never used
+as a shortcut around the firewall.
+
+8.6 External evidence. Third-party or other verification methods may submit
+signed or authenticated findings, including uncertainties. Ekamsaf shall map
+their scope, predicate version, time window, quality and authority and record
+any transformation. It shall not elevate an advisory finding to a binding
+decision without the formal gate.
+
+=============================================================================
+9. COMPLIANCE MEASUREMENT AND EARLY WARNING
+=============================================================================
+
+9.1 Purpose. Scores summarize trends and allocate attention. They are neither
+adjudications nor algorithms for penalties. Calculate scores per party and
+scope using predetermined weights, defined windows and audited denominators.
+Avoid multiplying unrelated rates or using recurrence to obscure current
+performance. Keep timeliness and recurrence as separately reported indicators.
+
+9.2 In an agreed rolling window let I be the unique applicable duty
+instances due in that window after lawful, documented exclusions. An instance
+is keyed by obligation ID, responsible party, predicate version and due
+window. Each has positive fixed weight w_i. Repeated pulses are observations
+of the same instance, not extra due instances. Let:
+    D = sum(w_i for i in I)
+    V = sum(w_i for i in I with final sufficient assessed result)
+    C = sum(w_i for i in I with confirmed compliant result)
+    U = D - V
+    Coverage (%) = 100 V / D
+    Assessed compliance (%) = 100 C / V
+    Evidence-supported lower bound (%) = 100 C / D
+    Possible upper bound (%) = 100 (C + U) / D
+If D=0, display "no applicable duties due" rather than 100. If V=0 and D>0,
+display coverage 0 and assessed compliance unavailable; bounds are 0 to 100.
+Do not report provisional progress as confirmed compliant. An approved
+modified due date changes the applicable window prospectively according to
+the annex; preserve before/after comparisons and original due dates.
+
+9.3 Timeliness. For unique assessed instances with an explicit deadline,
+publish on-time completion weight divided by total assessed deadline-instance
+weight, alongside coverage. An overdue instance still outstanding is not
+on-time. Recurrence indicators include qualifying case count, same-root-cause
+repeat count within lookback, and days between verified restoration and
+verified recurrent failure. Recurrence is not a multiplier on current
+compliance.
+
+9.4 Worked calculation. One reporting window contains 100 weighted points:
+85 confirmed compliant, 5 confirmed non-compliant, 10 indeterminate.
+D=100, V=90, C=85, U=10. Coverage is 90%; assessed compliance is 94.44%;
+evidence-supported bounds are 85% to 95%. A pivotal breach among the five
+non-compliant points is separately reported, and can qualify for State 1.
+The 94.44% score does not establish that all duties were met.
+
+9.5 Proposed early warning thresholds. Review automatically if assessed
+compliance below 60% persists for 90 calendar days; expedite review when
+below 40% persists for 30 calendar days. Low coverage (default below 80%)
+or a significant coverage drop triggers evidence-capacity review promptly,
+so apparent improvements caused by missing data are not rewarded. Threshold
+duration requires consecutive scheduled valid observations and no unsupported
+gaps. During a data gap the streak is marked indeterminate, not silently
+advanced. Findings, relief and decisions remain independently assessable.
+
+9.6 No gaming. Freeze weights prospectively and review composition changes.
+Do not subdivide an easy duty into many instances to swamp a pivotal duty.
+Report comparable periods with predicate versions and effective changes.
+Material changes require documented adjustment or separate historical series.
+No score automatically moves B, changes tariff levels, or grants waivers.
+
+=============================================================================
+10. CORRECTIVE STATE 1 AND ESCALATION
+=============================================================================
+
+10.1 Failure response. Routine errors receive notification, administrative
+cure and monitoring under State 0. A material failure is assessed against
+the agreed cure period and harm; a pivotal failure receives immediate priority
+review. Fourteen calendar days is a proposed default material cure window,
+not a grace period for a dangerous or legally urgent breach. Severity labels
+are predefined and revisable only prospectively, with exceptional adjustments
+reasoned and separately authorized.
+
+10.2 Case intake. Assign incident ID, affected predicates, source records,
+finding, owner, proposed scope, potential harm and related cases. Notify
+affected parties promptly; default two business days of verified intake.
+Provide an opportunity to rebut and correct evidentiary mistakes. A complaint
+or suspected breach is not an open qualifying intervention case until AG
+approval.
+
+10.3 Corrective plan. On activation, register:
+    - the failure and its established attribution;
+    - corrective objectives and baseline;
+    - immediate lawful mitigation, assistance and continuity requirements;
+    - root-cause investigation and causal uncertainty;
+    - deliverables, responsible owners, deadlines and resources;
+    - debt item references and remedy limits;
+    - objective restoration criteria and evidence plan;
+    - review dates and independent authority;
+    - appeal and communications route.
+An initial plan should be issued within ten business days of activation.
+A missing plan triggers governance review; it does not automatically clear B.
+
+10.4 Corrective progression. The secretariat coordinates repair; the competent
+authority certifies findings and remedy decisions. At each milestone distinguish
+verified complete, incomplete, indeterminate, modified and lawfully excused.
+A missed deadline may be a further failure only if the corrective duty and
+its authority were established. Avoid recursive escalation from administrative
+labels alone. Update the case without creating a new case for every pulse.
+
+10.5 Causal limits. A party accountable for a duty need not be blamed for every
+external event that affects it. Distinguish cause, degree of control, legal
+responsibility, remedy entitlement and residual harm. Good-faith assistance is
+not an admission that liability exists. Repair plans may include joint work
+or capacity support where attribution is shared.
+
+10.6 If State 1 lasts longer than expected, intensify diagnostic and adjudicative
+attention, not necessarily restrictions. The review body may replace an
+ineffective repair plan, divide the case by causality, seek independent
+technical help or transfer to agreed external adjudication. State 1 persists
+only while qualifying cases remain open; no automatic State 0 by elapsed time.
+
+=============================================================================
+11. TECHNICAL DEBT LEDGER
+=============================================================================
+
+11.1 Purpose. Track the remaining restorative work and verified consequences
+separately from operating state, raw violation counts and monetary claims.
+Debt is structured information, not automatically fungible currency.
+
+11.2 Each item records:
+    Debt ID, incident ID, case ID, obligation ID, accountable owner;
+    type = restoration work / residual harm / reconciliation / verification;
+    description and legal or agreed basis;
+    baseline, unit, reference interval, estimated uncertainty;
+    initial amount if quantifiable, verified completed amount, remaining;
+    qualitative acceptance criteria where quantity is inappropriate;
+    evidence, causal dependencies, deadlines and review history;
+    any authorized funding, remedy linkage, offsets and duplicate-risk IDs;
+    status, disposition reason, reviewer and related exit decision.
+
+11.3 Quantitative accounting. Within one item and defined compatible unit:
+    remaining = authorized baseline + approved adjustments
+                - verified remediation - authorized credits/disposition.
+No negative remaining balance; any excess performance is recorded separately
+and is not a general-purpose credit. Do not sum days, missing forms,
+economic loss estimates and quality corrections as if commensurate. Where
+uncertain, provide ranges and documented methodology; an estimate is not
+verified liability. A non-quantifiable item remains open until its
+acceptance criteria are met or lawfully disposed of.
+
+11.4 Ledger changes. A baseline change, correction or settlement requires an
+authorized event, explanation and supporting records. Reclassification shall
+not delete the original item. Deduplicate same event/harm across scope levels
+and external modules using a crosswalk and common incident ID. Do not create
+new debt every time a pulse re-observes an old failure.
+
+11.5 Blocking vs residual. Classify debt items as restoration-blocking or
+residual at plan formation. Blocking debt includes work necessary to restore
+the failed predicate, address its verified continuing cause, and meet required
+safeguards. Residual debt may persist after B=0 if it is legally and
+operationally separable, explicitly scheduled, enforceable where required,
+not itself an ongoing qualifying breach, and accepted through the gate.
+An unpaid independently material obligation can keep its own case in State 1.
+
+11.6 Anti-erasure. No-Fade applies to outstanding debt records and authorized
+duties regardless of B. A gate may lawfully settle a claim or establish that
+it never existed; record the disposition, never erase it. No automatic
+offset against unrelated benefits. No ratcheting charge merely because the
+case remains open. Publish aggregate debt types and progress with protected
+details removed.
+
+=============================================================================
+12. RESTORATION GATE AND ANTI-OSCILLATION
+=============================================================================
+
+12.1 Restoration Gate (RG). A qualifying case may close as verified restored
+only when the competent authority records that:
+    RG-1  The failed obligation satisfies its effective restoration predicates.
+    RG-2  Adequate independent, current evidence covers the required scope,
+          observation interval and relevant populations.
+    RG-3  The verified root cause is addressed or an equally reliable
+          substitute control is implemented and verified. Where no cause can
+          be established, documented risk controls meet the agreed criteria.
+    RG-4  All restoration-blocking debt items are verified resolved or
+          lawfully and expressly disposed of.
+    RG-5  Each residual item has an accountable owner, lawful disposition or
+          agreed schedule and evidence requirement; no continuing qualifying
+          breach is being relabeled as residual debt.
+    RG-6  Required pivotal safeguards, protected-interest checks and any
+          mandatory observation or stability period pass.
+    RG-7  Measures are reviewed and removed or narrowed; no corrective
+          restriction survives its authority or necessity. Remaining
+          independent measures have separate authority and review.
+    RG-8  Affected parties receive notice and opportunity to challenge;
+          competent authorization records reasons, evidence, vote and route
+          for review.
+    RG-9  Ledger reconciliation records the closure, and all other cases
+          attached directly to the scope are evaluated for continuing B=1.
+The result is case closure. B returns to 0 only if no qualifying case remains.
+
+12.2 Observation. The predicate annex SHALL identify when one observation is
+sufficient and when durable performance needs several independent windows.
+For recurrent or pivotal performance duties, an initial testing default is
+two complete measurement windows, at least as long as needed to observe
+normal demand. A one-time missed administrative notice may instead have a
+one-time verification and cause-control test. Do not extend State 1 merely
+for an arbitrary waiting period when the agreed gate is otherwise met.
+
+12.3 Reversal. If an appeal invalidates a qualifying finding, record
+FINDING-REVERSED, unwind unsupported action where lawfully required, and
+recompute B from remaining cases. Assess whether redress for wrongful
+intervention is due under the adoption instrument. Do not represent the
+reversal as proof that the party fulfilled the underlying duty.
+
+12.4 Settlement. A competent, lawful settlement or final disposition may close
+a case where the underlying duty is modified, extinguished, replaced or
+otherwise resolved according to the governing instrument. Record consent,
+authority, affected interests, obligations surviving, debt disposition and
+scope. A settlement cannot waive a protected or pivotal duty where the
+governing instrument forbids waiver. If a continuing failure remains under a
+binding predicate, it must be accounted for; closing a file is not restoration.
+
+12.5 Recurrence fingerprint. A case fingerprint includes stable obligation ID,
+party, administrative process, failure class and supported root-cause group.
+A repeated episode is distinct from repeated observations of one continuous
+episode. A default twelve-month lookback after restoration is proposed.
+A changed identifier or predicate version alone does not evade linkage.
+
+12.6 Anti-oscillation. Maintain recurrence counts and a flag after a verified
+repeat. On recurrence:
+    - investigate why earlier prevention measures failed;
+    - require independently verified control effectiveness;
+    - strengthen or extend observation where the risk justifies it;
+    - broaden diagnostic sampling, not automatically commercial restrictions;
+    - integrate outstanding related debt without double counting.
+Two distinct qualifying episodes linked by supported common cause within the
+lookback trigger enhanced review and consideration of an authorized remedy.
+Recurrence does not automatically establish liability or activate a broader
+scope. Reset neither history nor outstanding obligations at State 0.
+
+12.7 Post-restoration monitoring. For a risk-based monitoring period (default
+90 days for repeated or pivotal cases), use W=true while B remains 0.
+Review at the period boundary: justify continuation, adjust or cease extra
+monitoring, preserving ordinary pulse and history. Discovery of new material
+failure requires AG, even if the fingerprint is identical. Monitoring alone
+is not State 1, is not a benefit suspension and is not an admission.
+
+12.8 Restoration communication. Publish a factual closure record, restored
+equal standing, applicable obligations and residual items. An optional joint
+administrative acknowledgement may support cooperation; political ceremonies
+or public apologies are not conditions of verified commercial restoration
+unless separately and lawfully agreed.
+
+=============================================================================
+13. ROLLING HORIZON AND NO-FADE CONTINUITY
+=============================================================================
+
+13.1 Principle. Ekamsaf includes no automatic time-triggered closure of an
+unresolved qualifying case. A horizon is a scheduled decision point, not a
+sunset. A review is a substantive renewal, modification, replacement,
+contraction, escalation consideration or termination decision for the specific
+intervention being reviewed. It is not a mechanism to conceal failure.
+
+13.2 Case horizon. Each case records h_start, h_review, reviewer, evidence
+requirements and milestones. Initial proposed review cadence: every 30
+calendar days, with a formal structural review by day 90. Higher-risk cases
+or measures require shorter intervals where appropriate. Set a subsequent
+h_review after each completed review. If repair succeeds before the horizon,
+process the gate without waiting.
+
+13.3 At each review establish:
+    a. whether the qualifying finding remains valid and within jurisdiction;
+    b. whether the restorative objective and active scope remain appropriate;
+    c. verified progress, remaining blocking and residual debt;
+    d. effect, burden, alternatives and necessity of each active remedy;
+    e. protections, relief, disputes and consequences for affected parties;
+    f. decision with reasons, evidence, owner and next horizon.
+The reviewing authority shall expressly decide which elements continue,
+change, end or transfer. If the case no longer qualifies, apply a valid
+exit decision and reconcile the log.
+
+13.4 No-Fade. An unresolved duty, valid finding or debt SHALL remain traceable
+through every horizon, pause, review delay, amendment, change of leadership,
+capability change, dormancy and any lawful termination subject to the governing
+instrument. No review omission creates fictional compliance, an amnesty, or
+a new claim. Historic records shall remain auditable under applicable retention
+and rights requirements. No-Fade does not override limitation periods,
+lawful settlement, governing law or rights of withdrawal.
+
+13.5 Extraordinary measures. A measure's authorization is separate from case
+persistence. Each measure requires a specific mandate, permitted duration or
+review interval, scope, limits, evidence burden, necessary conditions and
+authorized fall-back. An affirmative substantive determination SHALL support
+continued application at each required review. If review is overdue or current
+support is insufficient, the implementation SHALL immediately flag the
+authorization failure, block automatic renewal or intensification, and refer
+the measure for urgent competent review. The pre-agreed lawful fall-back
+shall suspend or narrow the unsupported exceptional restriction pending review,
+unless a separate independently justified and legally mandatory protection
+requires continuity. The underlying case and debt persist. This is a
+fail-closed control on unsupported extraordinary authority, not a sunset of
+the case. Restoration of authority requires a fresh recorded decision.
+
+13.6 Missed review. A review deadline is a procedural obligation of the
+secretariat and deciding authority. If missed, mark overdue, notify parties,
+engage reserve decision capacity, and complete an expedited review. Do not
+roll the date forward as if review occurred. An overdue-review escalation
+should begin within two business days. Ordinary monitoring and lawful repair
+continue. No restriction may be sustained solely because the reviewing body
+failed to convene.
+
+13.7 Distinction from expiry-based systems:
+    Calendar reaches day 90; case incomplete and restriction unjustified:
+       Phase closure? No.
+       State 0? No, if a qualifying case remains.
+       Continued restriction? No, absent current authority/justification.
+       Debt erased? No.
+       Required action? Record review, remove or narrow measure, revise plan,
+       set next horizon, preserve appeal and restoration path.
+
+=============================================================================
+14. GOOD-FAITH RELIEF, EMERGENCY PAUSES AND EXTENSIONS
+=============================================================================
+
+14.1 Good-Faith Exception. A party may submit evidence of events outside its
+reasonable control, impact on specific duties, mitigation efforts and an
+alternative plan. The competent body shall evaluate causal links, protected
+interests, feasible performance, and legal authority. Approval records exact
+duties, adjusted windows, monitoring and review dates; denial states reasons
+and appeal route. Consider interim procedural relief while urgent evidence is
+assessed; no automatic finding arises from making a good-faith request.
+
+14.2 Extensions. A proposed initial extension may be up to 50% of the
+original performance interval, ordinarily no more than two consecutive
+extensions under delegated authority. Further extension requires a new
+substantive higher-authority review, not automatic failure or automatic
+renewal. Preserve original and amended deadlines, rationale, and evidence.
+Delay unrelated to the relief is separately assessable. An extension affects
+future duty timing but does not extinguish a prior confirmed failure unless a
+competent decision lawfully modifies that finding.
+
+14.3 Humanitarian and essential-services pause. A natural disaster, severe
+infrastructure outage, public-health emergency or comparable disruption may
+justify adjustment of specified deadlines and monitoring burdens. Proposed
+initial review interval: 30 days or sooner for high-impact measures. Review
+continuation on evidence of ongoing necessity; no blanket suspension by
+calendar and no unreviewed automatic extension. Retain pulse where practicable
+with explicit data gaps. Preserve protected humanitarian, food, medical,
+essential safety and other designated lifeline flows in accordance with the
+governing instrument. Nothing here authorizes bypassing safety checks.
+Pre-existing findings, cases and debt remain documented.
+
+14.4 Quiet periods. Elections, administrative transitions or comparable
+capacity constraints MAY warrant narrowing non-pivotal administrative
+reporting or rescheduling meetings. Use targeted accommodations rather than
+blanket waivers. Initial review no later than 30 days; proposed ordinary
+maximum approved interval of 60 days requiring affirmative reassessment and
+higher-level review for continuation. Core verification, complaints, appeal,
+necessary protective actions and anti-capture safeguards continue. No
+suppression of reporting on the basis of political embarrassment.
+
+14.5 Urgent route. The adoption schedule may establish narrowly specified,
+lawfully authorized protective action before final AG conclusion when delay
+would materially threaten protected interests. Record contemporaneous grounds,
+scope, authority, alternatives, review date, and prompt notice where possible.
+A proposed 48-hour initial independent review is a design target. Final
+findings and remedies still require their applicable procedures. Urgent action
+is not a third state or automatic proof of substantive violation; do not
+transform a protective action into a punitive measure.
+
+14.6 Abuse. Deliberately false relief evidence may constitute a separately
+defined violation after a fair finding. No automatic double penalty. Use
+proportionate, authorized and reviewable responses, correction of records,
+and increased verification if necessary. Do not discourage legitimately
+uncertain or mistaken claims through punitive presumptions.
+
+=============================================================================
+15. LEGACY LOCK AND INSTITUTIONAL CONTINUITY VAULT
+=============================================================================
+
+15.1 Completed outcomes. Establish a Legacy Lock entry for finally accepted
+performance milestones, gate decisions, lawful settlements, resolved disputes
+and adopted amendments. The entry preserves the agreed outcome, operative
+predicate version, evidence references, finality status, legal scope and
+surviving duties. Finality and external effect are determined by the governing
+instrument, not the storage mechanism.
+
+15.2 Protection. Entries are append-only in ordinary operation. A change
+requires a linked superseding event, recorded authority and reasons.
+A locked entry is not evidence that a recurring obligation will always be met;
+each new measurement window has its own assessment. No automatic reopening
+for mere change of government or political preference. A lawful review for
+fraud, mistake, jurisdiction, due process, or other applicable grounds remains
+available; do not make error permanent.
+
+15.3 Vault. Maintain replicated authoritative event histories, signed
+checkpoints, authenticated manifests, custody logs, durable formats and
+documented institutional succession. Replicas SHOULD be controlled by
+organizationally independent custodians where permitted. Encryption, access
+control, backup testing, restore drills and key rotation are required.
+Cryptographic hashes detect changes when trusted reference copies remain
+available; they do not prove factual truth or legal validity.
+
+15.4 Data protection. Preserve auditability while respecting confidentiality,
+lawful deletion, retention and individual rights. Store sensitive evidentiary
+payloads off the public ledger with authorized access references. Where
+payload correction or deletion is legally required, preserve a minimal lawful
+event acknowledging the disposition; do not retain prohibited personal data
+in immutable public fields. Record any resulting limits on re-verification.
+
+15.5 Evidence conflict and record correction. A substantiated record error
+shall receive an attributable correction and notification, with linked
+decision reconsideration and score recomputation when appropriate. Maintain
+the original decision as historical fact of what was decided, not as a
+currently valid determination. Do not rewrite the chain to conceal mistakes.
+
+15.6 Succession. The custodian and secretariat shall maintain a continuity
+package containing active scope register, case/debt inventory, review dates,
+verifier roster, access mandates, funding balance, latest signed checkpoints
+and critical operational manuals. Incoming personnel acknowledge transfer;
+outgoing personnel lose access with continuity maintained. A new
+administration does not reset the state machine.
+
+=============================================================================
+16. INSTITUTIONS, AUTHORITY AND ADJUDICATION
+=============================================================================
+
+16.1 Parties. Each party designates an accountable implementation authority,
+agency contacts, evidence custodian, budget representative and appeal
+contact. Parties retain equal procedural standing, may challenge evidence
+and shall be given adequate information to respond, subject to protected
+information procedures. Parties implement authorized corrective work within
+their own competence.
+
+16.2 Joint Verification Secretariat (JVS). The JVS administers the registry,
+pulse, technical assistance, evidence handling, case intake, debt accounting,
+dashboard, meetings, continuity vault, and review scheduling. The Executive
+Director is responsible for continuity but cannot unilaterally determine a
+material breach, impose a remedy, or certify restoration. Staff with a
+conflict shall recuse. Existing treaty bodies may perform JVS functions
+where formally designated; a new permanent bureaucracy is optional.
+
+16.3 Ekamsaf Council (EC). Proposed bilateral composition: one representative
+per party and three independent neutral members, with staggered twelve-month
+terms and documented appointments. Neutrals shall be selected by jointly
+approved criteria and a qualified roster, not ex parte discretion. A neutral
+cannot be an employee or agent of a party for the matter under review.
+A quorum for substantive decisions is five eligible seats filled, including
+approved substitutes. Recusal triggers prompt substitution.
+
+16.4 Voting defaults.
+    Procedural decisions: 3 of 5 including at least one neutral.
+    Substantive decisions (AG, RG, finding reversal, material relief, remedy
+    authorization and rolling reviews): 4 of 5 including at least two
+    neutrals, subject to the agreed external-review route.
+    Ordinary Lane 2 resolutions: unanimity of two party representatives and
+    one neutral, within expressly delegated jurisdiction.
+    Amendments, withdrawals, new substantive commitments and other matters
+    requiring state consent: competent legal approval under the governing
+    instrument; votes alone cannot bind parties.
+No executive casting vote on findings, remedies, eligibility to appeal, or
+restoration. For a purely procedural simple-majority tie due to an abstention,
+the antecedently designated chair MAY resolve a scheduling or routing matter
+within delegated authority, with an auditable explanation; no substantive
+quorum rule is relaxed. No interested party veto over whether evidence is
+entered, a complaint is heard, or an independent review may proceed.
+
+16.5 Deadlock. A failed vote is not a positive finding, not a release and not
+a remedy renewal. Record votes and reasons; refer substantive deadlock within
+five business days to the competent independent panel or agreed external
+decision mechanism. The adoption instrument SHALL specify in advance its
+jurisdiction, appointment fall-back, decisional standard, binding or advisory
+effect, and service deadlines (default 30 calendar days to decision, where
+practicable). If no empowered independent decision-maker is available, do not
+pretend the dispute has been decided; maintain traceable uncertainty and
+existing case status, apply the remedy fall-back under Section 13.5, and
+escalate to the parties' competent authorities. Resolve the institutional gap
+before activating new high-stakes obligations dependent on that authority.
+
+16.6 Independent verifier roster and Reserve Corps. Maintain qualified
+verifiers with expertise across customs, economics, data quality and
+administrative procedures. Initial target for a large Full deployment: a
+reserve of 25–50 trained persons or equivalent contracted capacity subject to
+demand. Joint vetting, rotating assignments, recusal, ownership checks and
+substitution shall prevent a single contributor from controlling the evidence
+chain. No automatic immunity is created; any privileges require legal authority.
+
+16.7 Community and stakeholder advisory function. Create a Trade Legitimacy
+Forum or designate an existing representative body. Include balanced affected
+small and large businesses, workers, consumers, essential-service and
+regional voices, with appropriate Indigenous participation when relevant.
+Use published nominations, conflict disclosures, transparent selection and
+staggered terms; provide confidential routes for vulnerable complainants.
+The forum may submit evidence, challenge publication omissions, request
+review and issue impact opinions. It does not determine compliance or veto
+state transitions. JVS/EC shall respond in writing to formal opinions,
+default within 30 calendar days.
+
+16.8 Adoption of an independent remedy authority. The EC's approval is
+sufficient only to the extent that the adoption instrument delegates the
+relevant decision. A competent domestic or agreement-level actor implements
+authorized measures and records its separate legal decision where required.
+No unauthorized levy, preference suspension or asset deduction follows from
+a database update.
+
+=============================================================================
+17. DISPUTE RESOLUTION LANES AND APPEALS
+=============================================================================
+
+17.1 Lane 1 (technical). Methodology, record reconciliation, data format,
+sampling and measurement disagreements within delegated technical authority.
+JVS specialists provide a reasoned determination or recommendation; proposed
+target seven calendar days. They cannot authorize material State 1 transitions
+or sanctions. Unresolved material facts or consequences escalate.
+
+17.2 Lane 2 (operational). Timing, routine cures, reporting accommodations and
+small-scope mutually acceptable operational adjustments. Two party seats plus
+one neutral may decide unanimously as authorized. Proposed target 21 calendar
+days. Deadlock or an issue outside delegation transfers to Lane 3.
+
+17.3 Lane 3 (strategic). Material and pivotal findings, systemic scope,
+activation and restoration, contested relief, significant remedies and
+substantive appeals. The full EC or empowered independent panel considers the
+record. Proposed target 45 calendar days, with accelerated handling for
+protected-interest risks and remedy-review deadlines.
+
+17.4 Routing and notice. JVS assigns a lane and provides reasons. A party
+can challenge routing (default within seven calendar days of notice).
+Misrouting shall not forfeit the underlying claim or reset the case calendar.
+Each decision includes issues, applicable predicate and version, evidence,
+material submissions, rationale, effective date, dissent where permitted and
+appeal route. Default ordinary appeal filing target: 15 business days;
+allow justified accommodation and applicable external deadlines.
+
+17.5 Appeals. Final substantive review shall be conducted by an authority
+not materially involved in the original disputed decision, as established
+in the adoption instrument. Record pending effect: stay, proceed in part,
+or proceed subject to safeguards, with reasons. A case still open stays in
+B=1 unless the finding is reversed or another valid exit occurs. An appeal
+from State 0 remains B=0 absent authorized admission. An appeal does not
+automatically renew or prolong extraordinary measures. Provide expedited
+review where trade harm would be difficult to reverse.
+
+17.6 Corrections. Apply any binding review decision, record a supersession
+event, reconcile debt and remedies, and notify affected parties. Audit
+changes to scores and published status. Never delete the history of how a
+disputed decision was reached. Legal remedies outside Ekamsaf are preserved
+by their governing procedures.
+
+=============================================================================
+18. INDEPENDENCE, ANTI-CAPTURE AND AFFECTED-PARTY SAFEGUARDS
+=============================================================================
+
+18.1 Independence controls. Separate evidence producers, assessment reviewers,
+decision authorities, remedy implementers and ledger custodians to the extent
+feasible; when resource constraints require role overlap, disclose it and add
+independent review for significant matters. Publish selection criteria and
+rotation, conflicts, recusal process, ownership links and funding categories.
+No party may appoint all reviewers for a case or block a roster replacement
+solely because a finding is unwelcome.
+
+18.2 Structural protection. A multi-year pooled budget, independent audit and
+protected continuity reserve support the JVS. No contributor controls its
+specific investigations through earmarked payments or withholding. Restrict
+changes to credentials, access policy, verifier assignment, register
+definitions and log-retention controls to authorized, auditable decisions.
+Provide secure whistleblowing and independent complaint handling.
+
+18.3 Capacity fairness. The source concept's weaker-party safeguard is
+translated into a right to request review of disproportionately burdensome
+new procedures, access to technical assistance, and a consent requirement
+for new substantive obligations. A narrowly scoped safeguard may stay a
+disputed non-essential additional procedural burden pending review where
+authorized. It SHALL NOT prevent submission of evidence, ordinary adjudication,
+verified breach determination or existing protected duties. No blanket veto
+over all later State 1 cases. A party's ability to afford verification must
+not determine the evidentiary standard applied to it.
+
+18.4 Affected economic actors. Before a significant measure, document impacts
+on uninvolved firms, workers, consumers, regions, essential flows and smaller
+enterprises. Provide accessible information and confidentiality-preserving
+complaint channels. Where possible use narrower beneficiary, product, route,
+time, or agency scope and less disruptive alternatives. Relief offered to
+one party shall be evaluated under the same criteria for the other.
+
+18.5 Optional guarantor arrangement. Independent organizations or other
+participants MAY supply facilitation, evidence services, audit capacity or
+other expressly agreed economic support. They gain no status merely because
+listed in this specification. They may not unilaterally authorize measures,
+veto findings or enforce commitments without authority. No coercive security
+or military mechanism is part of Ekamsaf's trade design.
+
+=============================================================================
+19. ECONOMIC CASCADES AND PROPORTIONAL REMEDIES
+=============================================================================
+
+19.1 Help-first principle. Corrective governance begins with the least
+disruptive available means that can restore the duty. Examples include
+technical assistance, data reconciliation, staff training, shared process
+diagnosis, targeted audit, regulatory clarification and process redesign.
+Authorizations for financial or market-access measures remain separate.
+
+19.2 Proposed stages of case response (not operational states):
+    Stage A: consultation, routine cure, evidence clarification.
+    Stage B: targeted State 1 corrective work, assistance and verification.
+    Stage C: independently reviewed enhanced repair plan, including common
+             cause and repeat-case analysis.
+    Stage D: considered proportionate authorized non-essential measures
+             when support has proved insufficient, or an independently
+             justified urgent legal route applies.
+At each stage record necessity, alternatives and protected-interest impact.
+A stage may be bypassed only with explicit governing authority and reasons
+for urgency, not merely because a party's score is low.
+
+19.3 Second distinct qualifying episode or documented failure of a properly
+supported restorative milestone may trigger consideration of escalation.
+The second-episode rule is a proposed ordinary threshold inspired by the
+concept document, not an automatic consequence. A single continuous episode
+does not become two by changing case numbers. Technical or humanitarian
+support shall not be withheld merely to force concessions.
+
+19.4 Measure register. Each measure identifies:
+    legal basis, deciding and implementing authorities, affected duty and
+    case, purpose, permitted mechanism, assessed incremental injury if
+    relevant, currency/unit and valuation window, ceiling, duplication checks,
+    affected economic actors, exclusions, implementation and return criteria,
+    authorized review date, fall-back, and appeal route.
+If exact harm is unavailable, do not invent a tariff equivalent. Use
+documented ranges or authorized non-monetary measures; uncertainty affects the
+choice and defensibility of a remedy.
+
+19.5 Non-duplication. Where remedies quantify the same injury in compatible
+units over the same authorized period, define a common agreed ceiling H and
+recognized amounts m_j across Ekamsaf and other modules. Additional relief is
+bounded by max(0, H - sum(m_j)) if the governing instrument authorizes that
+form of calculation. H is not supplied by Ekamsaf and may not be inferred
+from a score or generic trade volume. Do not combine incomparable units such
+as time credits and monetary measures without an agreed defensible mapping.
+Resolve overlap before authorizing a new measure; cross-module disagreement
+triggers review.
+
+19.6 Protected-interest firewall. The adoption annex SHALL enumerate
+humanitarian, medical, essential food and designated lifeline services,
+safety-related procedures, protected individual rights and applicable
+protected categories. Corrective measures shall not target such interests
+as leverage. Preserve lawful safety and regulatory requirements and perform
+a check for indirect impacts. Urgent legal protections independently required
+are handled under their own authority. Exemptions and impact screening are
+not optional for a proposed trade-restrictive measure.
+
+19.7 Earn-back by verified restoration. Narrow or remove measures when their
+individual necessity ends; record partial recovery and authorized adjustments.
+At RG, remove measures whose basis ended and document any separate lawful
+measure. State 1 may persist without an active economic restriction. Remedies
+are not automatically reinstated on a later report; reauthorization follows
+the relevant gate. No automatic transfer of unrelated trade advantages.
+
+=============================================================================
+20. PARTICIPATION, DORMANCY, ACCESSION AND LAWFUL TERMINATION
+=============================================================================
+
+20.1 Participation axis. Active participation covers meetings, pulse, evidence
+submissions and decision rights as agreed. A party that cannot or will not
+participate may enter dormant or restricted participation status according to
+the instrument. No unilateral declaration of dormancy changes B, proves a
+breach, extinguishes outstanding duties, or authorizes punitive action.
+
+20.2 Dormancy procedure. Notify the party, identify its participation
+difficulty and evidence, distinguish funding/capacity problems from refusal,
+invite a cure or accommodation, obtain competent decision, and register
+effects on functions and voting. Participation restrictions must have their
+own authority and review; minimum access to records and opportunities to
+challenge should continue. If a decision cannot be made fairly without
+participation, use the agreed neutral route or record the limitation rather
+than manufacture consent. Continue available pulse and retain open cases.
+Classify unsupported present findings as indeterminate.
+
+20.3 Re-entry. Require verified contact and authority, data restoration
+where possible, reconciled participation obligations, outstanding case/debt
+review, conflicts and credential revalidation. Resume appropriate rights
+under the instrument. Re-entry does not require the renegotiation of valid
+historical outcomes, nor does it reset B, automatically close a corrective
+case, or erase debt. A qualifying case still requires its exit gate.
+
+20.4 Accession. A third party may join only through the agreed legal process.
+Record consent, applicable obligations, baseline predicates, evidence access,
+independent decision arrangements, cost schedule and transition date.
+Historical locked results apply to the new participant only where lawfully
+incorporated; no retroactive liability is imposed by default. Where voting
+structure expands, revise jurisdiction and neutral composition before new
+scopes activate. Accommodate differing capacities without reducing evidence
+standards for consequential decisions.
+
+20.5 Optional phased participation. Observer access may be public-only.
+Observer-Plus may submit evidence, raise procedural challenges and access
+authorized information, but has no decisional vote or automatic right to
+confidential trade records. Access follows the adoption instrument and data
+rights, not the category label.
+
+20.6 Waivers and archival. A non-pivotal obligation may be prospectively
+amended, waived or archived through lawful consent and affected-interest
+review. No passage of five or ten years, number of reviews, or quantity of
+reconsideration requests automatically removes an obligation. The archive
+records what was validly completed, modified or terminated, with surviving
+rights, liabilities, disputes and record-retention arrangements. Pivotal
+commitments cannot be waived under delegated routine authority; a lawful
+substantive amendment or termination follows the governing instrument.
+
+20.7 Termination. Ekamsaf rejects automatic sunset of the verification
+architecture and unresolved corrective duties, but does not make sovereign
+participation literally inescapable. Parties may lawfully withdraw or
+terminate under the governing instrument and applicable authority. Require
+documented notification, final account, surviving-obligation schedule,
+open-case transfer or settlement path, records custodian and appeal
+continuity to the extent legally permitted. In a dissolved or archived scope,
+B is no longer an active variable; last valid state is preserved historically.
+No-Fade is a continuity design within lawful competence, not a claim that
+all substantive duties survive every form of withdrawal regardless of law.
+
+=============================================================================
+21. TRANSPARENCY, CONFIDENTIALITY AND LOCAL OWNERSHIP
+=============================================================================
+
+21.1 Public dashboard. Provide scope identifiers, ordinary/corrective
+operational state and separately labeled descendant summary, assessed
+compliance and coverage, pivotal indicators, material findings and challenges,
+restorative work status, review dates, renewal/removal of significant measures,
+and decisions where publishable. State 0 with evidence indeterminate must not
+be color-coded or described as unqualified compliance. Explain score weights
+and predicate versions. Update promptly after decisions, with weekly or
+monthly summary cadence appropriate to the implementation profile.
+
+21.2 Restricted ledger. Commercial secrets, personal information, protected
+customs data, sensitive security or privileged information shall be held
+under lawful role-based access, minimum-use principles and access auditing.
+Public disclosure shall not be a condition of fair review where confidential
+alternatives exist. Provide parties with sufficient reasoned summaries and
+protected disclosure arrangements to challenge consequential findings.
+
+21.3 Local expertise. Invite qualified independent local or sector monitors
+for data quality, impact checks and consultation. Weight observations by
+methodological quality, relevance, independence and corroboration rather than
+fixed nationality-based percentages. Legitimate independent local evidence
+can be as probative as an international audit. Pay qualified monitors on
+transparent terms, not according to the number of findings.
+
+21.4 Official communications. Label claims as allegation, assessment,
+authorized finding, pending challenge or settled decision. Provide correction
+mechanisms for demonstrably inaccurate official dashboard entries and
+communications. Do not prohibit independent media, public criticism, or
+lawful political speech. The secretariat publishes factual clarifications,
+not sanctions for dissent. False evidence and official record manipulation
+are processed under applicable agreed procedures.
+
+21.5 Complaint handling. Publish routes for technical corrections, protected
+complaints, stakeholder impact submissions and formal party challenges.
+Anonymous reports can trigger inquiry but are not sufficient by themselves
+for material adverse findings. Protect confidential sources where lawful,
+and retain enough disclosed reasoning to ensure fair challenge.
+
+=============================================================================
+22. IMPLEMENTATION PROFILES AND FUNDING
+=============================================================================
+
+22.1 Light profile. For a limited obligation set and low-risk pilot, target
+three core roles: coordination, evidence/records and facilitation. At least
+two independently accountable evidence contributors may support routine
+checks. An independent reviewer or agreed external panel must be available
+for consequential determinations; lack of neutral capacity limits scope
+rather than justifying unreviewable decisions. Use signed paper or offline
+records with dual custody, monthly summaries and tested migration procedures.
+
+22.2 Standard profile. Target 10–12 staff or equivalent shared capacity:
+director, verification lead, analysts, roster coordinator, dispute facilitator,
+dashboard custodian, accountant, stakeholder liaison and field/data
+coordination. Maintain three qualified independent reviewers available for
+material assessments and access to heightened Tier 1 capacity. Weekly
+reporting and tier-appropriate pulse. Existing administrative institutions may
+supply some roles under separation safeguards.
+
+22.3 Full profile. Target 20–28 staff or equivalent service capacity with
+five independent reviewers available for high-stakes determinations, surge
+capacity, cross-sector expertise, technical and legal support, secure
+infrastructure, and reserve verifier arrangements. Establish evidence burden
+and cadence from actual load, not from headcount alone.
+
+22.4 Capability review. Initial twelve-month review (or earlier on request,
+material case or capacity failure) considers upgrade, lateral allocation,
+retention or safely reduced profile. Upgrade is triggered by demonstrated
+need and operational readiness, not mere passage of time. No downgrade below
+active obligations' required independent decision and evidence capacity;
+arrange shared/external support or pause new activation. Profile migration
+preserves cases, debt, evidence windows, authorizations and B.
+
+22.5 Funding schedule. Parties agree a multi-year budget, contribution formula,
+eligible costs, independent financial oversight, reserve policy and
+contingency. A proposed bilateral example divides costs 60/40, subject to
+negotiated capacity and benefit considerations. Amounts are planning
+parameters, not mandated shares. An initial technical-assistance reserve
+allocation of 0.5% of annual verification-system costs is a concept-derived
+starting point subject to adequacy review; budget actual support separately
+from trade value. Do not assume all corrective work can be funded by this sum.
+
+22.6 Reserve. Target a funded six-month core continuity reserve, sized through
+stress testing. Protect impartial operations against contributor withholding.
+Notify and review a contribution shortfall, propose cure, resolve any dispute
+via competent procedure, and activate reserve or reallocation where authorized.
+A default 90-day persistent shortfall review considers capacity,
+participation and funding protections; it does not itself cause dormancy or
+automatic deductions, sanctions or loss of benefits.
+
+22.7 Service scaling. Staff and infrastructure budget should be estimated using
+number of activated duty instances, sample sizes, audit hours, languages,
+evidentiary complexity, active cases, review load and data-sharing security.
+Publish ranges and realized workload at review. A profile is not a universal
+claim about costs; validate staffing through pilot load tests.
+
+=============================================================================
+23. INTEROPERABILITY AND HYBRIDIZATION
+=============================================================================
+
+23.1 Module boundary. Ekamsaf governs operational classification, authorized
+case admission, restorative work tracking, state exit and review continuity.
+An external module may specialize in one or more of evidence, time,
+commitment, capture resistance, economics, or legal determination. Use the
+modular contract rather than hard-code any other method as compulsory.
+
+23.2 Compatibility matrix (conceptual mappings; exact cross-specification
+interfaces must be ratified against the relevant versions):
+    Tecunia: time-accountability events, measured delays, valid time-unit
+    balances and authorized time adjustments. Ekamsaf retains case/state
+    control; a time deficit is not automatically material breach. Keep
+    time balances separate from technical debt unless a mapping is agreed.
+    Sichfasen: uncertainty classification, evidence conflicts, commitment
+    status and resolution events. Ekamsaf imports qualified assessments with
+    provenance and determines whether its own AG or RG is satisfied.
+    Nanmotai: organizational independence, capture signals, neutral
+    selection, conflict-of-interest decisions and continuity controls.
+    Ekamsaf may route contested cases to independently authorized capacity;
+    capture suspicion alone does not prove a trade-performance breach.
+    Other modules: evidence, remediation, harm analysis or authority events
+    are accepted only through an explicit authorized adapter.
+
+23.3 Shared registry. Implementations SHOULD use stable obligation, incident,
+case, evidence, debt, remedy and decision identifiers across modules.
+Each event includes emitting module and version, originating authority,
+schema version, unique event ID, correlation ID, time, scope, predicate
+version, references, access classification and integrity record. Define
+common units, business-day calendar, clock and due-window conventions.
+
+23.4 Authority contract. Registry identifies which module is authoritative
+for each field and decision. Ekamsaf's authority over B in its deployment
+shall not be inferred to grant authority over another module's financial,
+temporal, legal or evidentiary determinations. "Module says pass" is
+insufficient for a state exit unless applicable predicates and decision
+authority are established. Only authorized events can be promoted to
+consequential findings.
+
+23.5 Conflict resolution. If modules disagree on scope, version, units or
+classification, retain both in the audit record and create a reconciliation
+item. No adapter can overwrite another module's signed source. Block
+automatic transition if a required input is contradictory or unverified.
+If authoritative independent evidence already satisfies the gate, the
+decision may proceed with documented resolution of the inconsistency.
+During adapter failure, keep pulse and manual authorized pathways available;
+never fabricate approvals.
+
+23.6 Single-injury and single-duty rules. Correlate incident families and
+economic impact IDs across modules. Different modules may independently
+verify one fact without creating multiple failures, extra due instances,
+additional debt or duplicative remedies. Check remedy register plus external
+commitment/benefit registers before any measure. No repeated imports may
+increase a count or balance.
+
+23.7 Example hybrid sequence. A customs delay signal from Tecunia identifies
+an unusual time-accountability pattern; Sichfasen-like assessment resolves
+competing denominator evidence; an authorized independent reviewer selected
+under Nanmotai-like controls confirms a qualifying failure; Ekamsaf opens
+localized State 1 using AG and tracks repair. If an authorized time adjustment
+already remedies part of the same harm, the measure review explicitly
+accounts for it. Ekamsaf returns to State 0 through RG, not because one
+external ledger becomes balanced. Residual lawful obligations may persist.
+
+23.8 Conformance: an implementation is standalone conforming if it meets
+Ekamsaf invariants and gates without any external proprietary dependency.
+A hybrid implementation additionally requires field mappings, authority
+matrix, version negotiation, conflict handling, privacy screening, idempotent
+import tests and double-counting tests. Compatibility is a design objective,
+not a claim that these modules have already been formally integrated.
+
+=============================================================================
+24. DATA CONTRACTS AND OPERATIONAL INTEGRITY
+=============================================================================
+
+24.1 Minimum record families:
+    Scope            scope_id, parent_id, activation_ref, active, B, version.
+    Obligation       obligation_id, scope_id, owner, predicate_version,
+                     criteria, tier, cadence, weights, calendar_id.
+    Observation      observation_id, duty_instance_id, evidence_refs,
+                     time_window, E, coverage, reviewer, challenge_status.
+    Evidence         evidence_id, origin, observed_at, received_at, format,
+                     digest_ref, custody, access_class, quality, limits.
+    Case             case_id, incident_id, scope_id, AG_ref, plan_ref,
+                     blocking_debt_refs, residual_debt_refs, horizon, status.
+    Debt             debt_id, case_id, baseline, unit, remaining, criteria,
+                     disposition, authority_ref, impact_id.
+    Measure          measure_id, case_id, legal_basis, ceiling, scope,
+                     approval_ref, review_due, fallback, status, impact_ids.
+    Decision         decision_id, type, body, eligible_members, votes,
+                     reasons, predicate_version, evidence_refs, appeal_route.
+    Event            event_id, schema_version, issuer, issuer_role, action,
+                     entity_id, prior_version, effective_at, recorded_at,
+                     correlation_id, decision_ref, signature_or_attestation.
+These are logical contracts, not a prescribed software stack. Implementers
+may use a relational database, compatible event log or validated manual
+records. Do not require blockchain or a particular commercial vendor.
+
+24.2 Event integrity. Append events in an authoritative, monotonically ordered
+record for each entity; preserve both effective and recording times and
+normalize machine timestamps (UTC or documented equivalent). Require
+optimistic version checks or serial transactions for competing updates.
+Identical event ID and content is idempotent; identical ID with differing
+content is quarantined as an integrity conflict. Authenticate issuer and
+validate role, schema, predicate version and decision references.
+
+24.3 Allowed actions include REGISTER_SCOPE, ACTIVATE_SCOPE, SUBMIT_EVIDENCE,
+ASSESS_DUTY, OPEN_CASE, SET_HORIZON, APPROVE_MEASURE, REVIEW_MEASURE,
+RECORD_DEBT, UPDATE_DEBT, APPROVE_RELIEF, REVERSE_FINDING, CLOSE_CASE,
+UPDATE_PARTICIPATION and ARCHIVE_SCOPE. Any explicit state-change event is a
+derived projection of authorized case events, not an arbitrary direct edit.
+Do not expose an unrestricted SET_STATE operation.
+
+24.4 Offline continuity. Use witnessed sequential logs, unique temporary
+record IDs, custody receipts, reference copies and reconciliation when systems
+return. Preserve both original entry and digitized counterpart. Detect gaps,
+duplicate events and clock ambiguity; do not reorder effective facts without
+reasoned reconciliation. A material transition requires authorized
+attestation even offline.
+
+24.5 Access and integrity. Use least privilege, separate production and audit
+roles, multi-person approval for consequential registry or credential changes,
+encrypted transmission/storage where appropriate, access logs, tested backup
+and restore, incident notification and reviewed key succession. Public views
+exclude sensitive payloads. Test restoration of both B projections and
+underlying case/debt records from checkpoints and subsequent events.
+
+24.6 Reporting consistency. The dashboard must derive State 0/1, open case
+counts and descendant summaries from the same consistent snapshot, publish
+snapshot time and version, and show delayed or unavailable data honestly.
+Never overwrite a newer lawful decision with an older replicated event.
+Provide a reconciliation report when replica consistency fails.
+
+=============================================================================
+25. ADAPTATION, AMENDMENTS AND OVERSIGHT
+=============================================================================
+
+25.1 Continuity Amendment. Proposed changes include obligation predicates,
+weights, scope topology, agency procedures, evidence thresholds, staffing,
+calendars and remedies. Publish rationale, affected parties, operational
+impact, compatibility analysis, applicability date and version mapping, and
+obtain the lawful authority required. Test changes against all invariants.
+Do not retroactively redefine a duty to convert old compliance into breach.
+Historical assessments retain their applied versions unless a legitimate
+correction or lawful disposition expressly applies.
+
+25.2 Structural rules. Ordinary amendments cannot introduce a third state,
+turn scores into automatic sanctions, permit unreviewed extraordinary
+intervention, remove the gates, erase open debt by calendar, or abolish
+independent challenge. If the parties replace these foundational properties,
+the resulting system should not be represented as conforming Ekamsaf v1.0.
+
+25.3 Review. Annual operating review assesses performance, false findings,
+unnecessary interventions, durable restoration, coverage, review timeliness,
+burden, costs, data security and affected-party impact. A proposed five-year
+strategic conference reviews institutional fitness, interoperability,
+sampling, governance and amendment needs. Recommendations are not automatic
+amendments. Neither review is a sunset or a reopening of all locked outcomes.
+
+25.4 Performance indicators. Report case count and duration by severity,
+time from supported finding to decision, time to verified restoration,
+renewal-review adherence, reopened and reversed findings, recurrence rate,
+coverage, sampled audit discrepancy rate, number of unauthorized transitions
+(target zero), duplicate remedy incidents (target zero), and protected-flow
+impact. Avoid optimizing closure time at the expense of adequate verification.
+Compare profiles only after adjusting for scope and workload differences.
+
+25.5 Independent evaluation. Provide a safely de-identified test and audit
+dataset and a process for independent red-team evaluation. Mark simulated
+results distinctly from field evidence. Publish methodological limitations
+and changes. No claim of superiority over existing trade verification
+systems is established by this first draft.
+
+=============================================================================
+26. IMPLEMENTATION ROADMAP AND ACCEPTANCE
+=============================================================================
+
+26.1 Phase A — Design. Agree scope, legal authority map, decision/appeal
+jurisdiction, protected interests, data permissions, cost schedule, capacity
+profile, predicate and parameter annexes, module boundaries and evaluation
+criteria. Run stakeholder consultations. Exit only with approved design
+artifacts and independent access assurances.
+
+26.2 Phase B — Shadow pilot. Test a limited non-pivotal administrative
+obligation set, using synthetic and legally available historical records.
+Run simulated case admissions and exits; no real restrictions or automatic
+economic consequences. Validate coverage, replay, evidence quality, capacity,
+scope isolation, reviewer independence, and restoration criteria.
+Suggested planning window 60–90 calendar days, rolling review until readiness.
+A missed target triggers adaptation, not automatic operational launch.
+
+26.3 Phase C — Controlled activation. Activate mutually approved low-risk
+obligations in Light or Standard mode under established authority. Provide
+notice and appeals; perform independent audit and capacity check. Keep
+consequential remedies disabled unless specifically authorized and readiness
+demonstrated. Expand only after passing the required acceptance tests and
+meeting evidence capacity.
+
+26.4 Phase D — Scale and hybridization. Expand to material and pivotal
+obligations with adequate expertise and protection, connect approved adapters,
+test common injury boundaries, escalate neutral capacity, and validate
+failover. No time or political milestone alone justifies expansion.
+
+26.5 Acceptance package. Requires approved authority map, complete predicate
+register, parameter register, verifier independence dossier, cost and
+continuity plan, privacy and security assessments, model interoperability
+tests where applicable, test results, signed decision logs and residual risk
+register. Declared conformance must specify scope, profile, version, accepted
+deviations, authorities and limitations. Failed invariant tests block the
+affected activation. Correct deficiencies and re-test; untested capabilities
+must be declared unverified, not passed.
+
+=============================================================================
+ANNEX A. PROPOSED PARAMETER REGISTER
+=============================================================================
+
+The following values are proposed for pilot design. D = calendar day unless
+explicitly BD = business day. The adoption annex SHALL define calendars,
+effective-date conventions and exceptions. No review date closes a case
+automatically. Change values through documented authority and version control.
+
+ID       Parameter                              Suggested v1.0 default
+-------- -------------------------------------- -------------------------------
+P-01     Predicate definition planning horizon  90 D; subsequent 30 D reviews
+P-02     Routine cure threshold                 72 h where appropriate
+P-03     Material cure window                   14 D; urgency-specific variant
+P-04     Tier 1/2/3 pulse                       Daily / weekly / monthly
+P-05     Tier 3 audit target                    10% random + risk-based sample
+P-06     Enhanced pivotal/material updates      24 h / 72 h as meaningful
+P-07     Rolling score window                   90 D; publish trend weekly
+P-08     Low assessed score review              <60% for 90 D valid coverage
+P-09     Very low assessed score urgent review  <40% for 30 D valid coverage
+P-10     Coverage review threshold              <80% or material drop
+P-11     Provisional milestone signal           75% weighted + supported plan
+P-12     Intake notice                          2 BD
+P-13     Initial corrective plan target         10 BD
+P-14     Ordinary case horizon                  30 D; structural review by 90 D
+P-15     Missed-review escalation               2 BD; urgent where required
+P-16     Recurrence lookback                    12 months following restoration
+P-17     Enhanced recurrence consideration     2 distinct linked episodes
+P-18     Repeat/pivotal monitoring review       90 D after restoration
+P-19     Stability evidence                     2 complete windows when warranted
+P-20     Good-faith ordinary relief review      30 D
+P-21     Ordinary delegated extension           <=50% original interval each;
+                                               after 2, higher-level review
+P-22     Emergency pause review                 <=30 D; earlier for urgent needs
+P-23     Quiet period review                    <=30 D; substantive higher-level
+                                               review for continuation past 60 D
+P-24     Urgent protective action review target 48 h
+P-25     Lane 1 / 2 / 3 targets                 7 / 21 / 45 D
+P-26     Lane routing challenge target          7 D
+P-27     Ordinary appeal filing target          15 BD; accommodate governing rules
+P-28     Substantive deadlock referral           5 BD
+P-29     Independent deadlock decision target    30 D where practicable
+P-30     Stakeholder opinion response            30 D
+P-31     Full neutral rotation                   12 months, staggered
+P-32     Light / Standard / Full staff           3 / 10–12 / 20–28 equivalents
+P-33     Material / high-stakes reviewers        3 / 5 target, capacity-specific
+P-34     Full profile reserve roster             25–50 persons or equivalent
+P-35     Profile review                          12 months or earlier on trigger
+P-36     Core continuity reserve                 6 months of essential costs
+P-37     Technical assistance allocation seed    0.5% annual system costs
+P-38     Persistent funding shortfall review     90 D
+P-39     Re-verification audit target            10% selected milestones/quarter
+P-40     Operating / strategic review            Annual / every five years
+P-41     Shadow pilot planning window            60–90 D, readiness-gated
+P-42     Bilateral funding example               60/40; negotiated, not automatic
+
+P-08 and P-09 require valid comparable assessment observations; low coverage
+instead triggers the P-10 route. P-14 is a case-review horizon, not the
+authorization duration of every extraordinary measure. A measure may require a
+shorter review. P-16 through P-19 guide verification, not economic penalties.
+P-28 through P-29 do not delay a more urgent protected-interest or remedy
+review. Values are inherited or adapted where appropriate from the conceptual
+lineage; none is claimed calibrated through empirical testing.
+
+=============================================================================
+ANNEX B. TRANSITION DECISION LOGIC AND EVENT EXAMPLES
+=============================================================================
+
+B.1 Implementation-neutral pseudocode. All named decision predicates represent
+validated authorized decisions, not merely applicant-supplied booleans.
+
+    on_observation(o):
+        validate_source_scope_window_version(o)
+        append_observation_once(o)
+        assess_using_registered_predicate(o)
+        update_coverage_and_pivotal_dashboard()
+        if supported_qualifying_failure_candidate(o):
+            create_or_link_intake(o.incident_id)
+            request_AG_review()
+        else:
+            schedule_ordinary_followup()
+        # no direct assignment of B from an observation
+
+    admit(case, ag_decision):
+        require(scope_active(case.scope))
+        require(valid_AG_pass(ag_decision, case))
+        require(unique_qualifying_case_or_authorized_link(case))
+        atomic:
+            append(case_opened(case, ag_decision))
+            B[case.scope] = (count_direct_open_cases(case.scope) > 0 ? 1 : 0)
+        notify_affected_parties()
+        schedule_horizon(case)
+        # measures require separate authorization
+
+    review(case, review_decision):
+        validate_authority_evidence_and_scope(review_decision)
+        append(review_decision)
+        evaluate_each_measure_separately()
+        if valid_restoration_or_other_lawful_exit(case):
+            close(case, exit_decision)
+        else:
+            record_next_horizon_and_plan()
+        # passage of time cannot close case
+
+    close(case, exit_decision):
+        require(valid_RG_or_reversal_or_lawful_disposition(exit_decision))
+        reconcile_debt_and_measures(case, exit_decision)
+        atomic:
+            append(case_closed(case, exit_decision))
+            B[case.scope] = (count_direct_open_cases(case.scope) > 0 ? 1 : 0)
+        publish_change_with_reason_and_residuals()
+
+    on_review_due(measure):
+        if no_current_authorized_review(measure):
+            append(overdue_event)
+            block_automatic_renewal_and_intensification()
+            execute_preagreed_lawful_fallback()
+            refer_to_competent_review()
+        # case and debt untouched except for recorded lawful effects
+
+B.2 Sample event sequence (fictitious IDs):
+  E001 ACTIVATE_SCOPE    S-DAIRY version 1, B=0
+  E002 ASSESS_DUTY       O-DAIRY-01, confirmed noncompliant, evidence X-17
+  E003 OPEN_CASE         C-01, AG decision D-08, S-DAIRY B=1
+  E004 RECORD_DEBT       TD-01, restore validated application processing
+  E005 APPROVE_MEASURE   M-01, narrowly authorized enhanced audit
+  E006 REVIEW_MEASURE    M-01, narrow audit scope after evidence improvement
+  E007 REVIEW_CASE       C-01, incomplete; next horizon H-02
+  E008 UPDATE_DEBT       TD-01, verified complete
+  E009 CLOSE_CASE        C-01, valid RG D-19; S-DAIRY B=0
+  E010 UPDATE_MONITORING W=true; no change of B
+Replay E003 without new event content: ignore duplicate. Replay E003 with
+different content: quarantine conflict, do not create an additional case.
+
+=============================================================================
+ANNEX C. WORKED CANADA–UNITED STATES TRADE SCENARIO
+=============================================================================
+
+This scenario is invented for design testing. It does not report actual
+Canadian or United States policy, conduct, treaty entitlements or trade
+statistics.
+
+C.1 Adoption. Both parties agree a narrowly scoped hypothetical trade
+administration schedule with dairy quota notices, low-risk application
+processing, automotive origin certification and critical-mineral permit
+notifications. The Dairy Processing obligation O-D02 requires a decision on
+95% of eligible applications in its agreed period, with a validated denominator.
+The schedule designates O-D02 material; a separate pivotal obligation
+O-D01 concerns an expressly agreed non-discriminatory allocation requirement.
+The parties activate all four sector scopes in State 0 using Standard profile.
+Weights, evidence windows and authority are registered before collection.
+
+C.2 Initial signal. In window 1, the reported O-D02 result is 78 of 100
+eligible decisions on time (78%). A denominator challenge is filed because a
+batch of applications might be excluded under an agreed exception. O-D02
+remains State 0 while assessment is indeterminate; there is no automatic
+tariff consequence. The JVS reconciles the batch using signed source records
+and independent review. The final validated result is 80/100 = 80%; the
+meanings of eligibility and due date are agreed. A separate, verified
+routine late-report error in automotive is corrected under State 0.
+
+C.3 Corrective admission. After the authorized cure period, the qualifying
+material processing problem remains verified. The competent EC approves
+AG for O-D02 at the narrowest applicable scope S-D02. Open case C-D02 changes
+S-D02 from 0 to 1. Dairy sector parent B=0 with descendant alert; automotive,
+critical minerals and agreement root B=0. Pivotal O-D01 is assessed separately
+and no qualifying breach is found. No agreement-wide corrective action.
+
+C.4 Debt plan. The case records a verified 20 overdue application instances
+(TD-A: count of those specific instances, not a monetary debt), systematic
+routing-control repair (TD-B, qualitative acceptance test), and independent
+backlog reconciliation (TD-C). Technical support is provided to correct
+routing conditions. Hypothetical cost and impact estimates are marked
+estimates; no amount is inferred from the 15 percentage-point shortfall.
+A temporary enhanced audit is separately authorized and reviewed.
+
+C.5 Day 30 review. Twelve of the original 20 late instances have now been
+processed and verified: TD-A remaining 8. They remain late in historical
+timeliness metrics. Routing-control repair is incomplete. State stays 1,
+and the next horizon is recorded. The audit narrows to the failed routing
+path; unaffected agencies remain on normal verification cadence.
+
+C.6 Structural review by day 90. All original overdue instances have now
+been processed, but one of two required full normal-demand measurement
+windows has passed. The other still lacks sufficient observation. The
+case remains 1 while verification continues. If enhanced audit is no longer
+necessary, it is withdrawn on its own review. This is not an automatic
+State 0 or a reason to extend a measure unsupported by necessity.
+
+C.7 Restoration. In the next two agreed complete qualifying measurement
+windows, valid results are 96/100 and 97/100. Independent review confirms
+corrected routing controls, backlog closure, and successful reconciliation.
+The competent authority confirms RG and closes C-D02. All other direct cases
+on S-D02 are absent: S-D02 moves to 0. The dashboard records prior late
+performance and restoration, no retroactive alteration of historic metrics.
+If a separable verified claim remains, it is tracked under the competent
+authorized residual-debt schedule and not allowed to conceal an ongoing breach.
+
+C.8 Recurrence. Four months later a verified new breakdown in the same routing
+control again produces material failure after cure requirements are satisfied.
+AG is applied anew. Link the recurrence fingerprint to C-D02 and increase
+independent control validation. Consider, but do not automatically impose,
+any additional lawful non-essential measure. A new case ID is not a means of
+double-charging the prior injury. Automotive and mineral functions remain
+ordinary unless their own qualifying findings or a separately proven
+systemic predicate warrant activation.
+
+=============================================================================
+ANNEX D. ADDITIONAL WORKED SCENARIOS
+=============================================================================
+
+D.1 Pivotal firewall. A party has 99 of 100 weighted points confirmed
+compliant and one pivotal duty confirmed materially breached. Its assessed
+score is 99%, coverage 100%. The firewall triggers priority AG review and
+permits localized State 1 if AG passes. A high score does not protect a
+confirmed pivotal breach. Conversely, if the pivotal duty is indeterminate,
+the evidence review is prioritized without pretending breach was proved.
+
+D.2 Systemic outage. Three sectors rely on a joint certification portal.
+The portal fails, evidence is incomplete, and two agencies cannot transmit
+their reports. Available evidence shows a shared cause but not the status of
+all substantive duties. Record evidence gaps and assess the separate
+cross-cutting availability predicate. If the availability obligation is
+verified to have materially failed, and localized remedies cannot address
+the shared cause, authorize a systemic case for that cross-cutting scope.
+No automatic root transition merely because two child scopes are flagged.
+After portal repair close the systemic case if its RG passes. Any independently
+verified material sector failure remains open at its own scope.
+
+D.3 Disaster relief. A flood damages an administrative facility. A party
+documents the impact and requests deadline adjustment for affected permits.
+The EC grants a narrowed accommodation with 30-day review. Core protected
+flows and safety procedures remain. One previously open case predates the
+event and remains traceable. The pause modifies permitted schedules, but
+neither deletes debt nor creates new proof of noncompliance. On review,
+renew justified accommodations and withdraw unnecessary ones.
+
+D.4 Institutional capture allegation. A verifier has an undisclosed financial
+relationship with a supplier. Suspend that assignment under authorized
+procedure, preserve its evidence, and recruit an independent reviewer.
+Reassess affected findings, notify parties and record corrected conclusions.
+Do not infer a substantive market-access breach from capture suspicion.
+If an original qualifying finding is invalidated, use the reversal procedure;
+if independent evidence supports it, retain it with revised provenance.
+
+D.5 Overdue remedy review. A State 1 case has an active commercial remedy with
+a required review on day 30. The EC is unavailable. The system flags the
+overdue review, activates the authorized fail-back that narrows or suspends
+unsupported extraordinary action, refers urgently to neutral capacity and
+leaves the case B=1. The outstanding duty and its debt are not lost. At day 34
+the competent authority may authorize an appropriately justified measure
+afresh; this is not a backdated assertion that review occurred on day 30.
+
+D.6 Multiple cases. Scope S has two qualifying cases. One passes RG. S
+remains 1 because the other is open. The first case's measures are removed
+as appropriate and its debt disposition retained separately. When the second
+case passes RG, S=0. An unrelated case on sibling T remains in T=1.
+
+D.7 Appeal reversal. A party challenges a finding based on a duplicated
+dataset. The independent panel determines material breach was not adequately
+established and reverses the only qualifying case. S returns to State 0
+through recorded reversal rather than restored-performance certification.
+Unsupported measures are unwound as authority requires. The evidence may
+still be indeterminate; corrective accounting and public records distinguish
+this result from a successful repair.
+
+D.8 Dormancy. Participation is interrupted after a funding dispute. JVS
+continues available functions from reserve, applies documented access and
+review rules, and preserves existing qualifying cases. A scope in B=1 remains
+1; another in B=0 remains 0. Where evidence is unavailable, current assessment
+is indeterminate. Re-entry reconciles the record and does not create blanket
+amnesty or immediate extra penalties.
+
+=============================================================================
+ANNEX E. FAILURE MODE AND MITIGATION REGISTER
+=============================================================================
+
+ID     Failure mode                         Required mitigation / detection
+------ ------------------------------------ -----------------------------------
+FM-01  State 1 contaminates whole agreement Local scopes; separate systemic AG.
+FM-02  Unknown treated as proven breach     Separate E; enforce evidence gate.
+FM-03  State 0 marketed as verified pass    Display coverage, E and descendants.
+FM-04  Aggregate score masks pivotal breach Independent pivotal register.
+FM-05  Score inflated by denominator changes Version weights; inspect coverage.
+FM-06  Timer clears unresolved case         Invariant EK-05; horizons no fade.
+FM-07  Unreviewed restraint persists        Separate authority; lawful fallback.
+FM-08  Cosmetic repairs repeat              Root-cause test; linked recurrence.
+FM-09  Same failure counted every pulse     Stable duty instance and incident.
+FM-10  Duplicate charges across modules     Injury IDs; authority/ceiling check.
+FM-11  Ledger mistaken for proof of truth   Provenance review, corroboration.
+FM-12  Captured verifier or custodian        Rotation, recusal, independent audit.
+FM-13  Council deadlock blocks fair review  Neutral referral; measure fallback.
+FM-14  High-cost verification excludes party Profile scaling; funded support.
+FM-15  Provisional progress closes case      RG, blocking debt, pivotal checks.
+FM-16  Historical error becomes immutable   Signed supersession, appeal.
+FM-17  Data loss erases state                Replicas, replay and custody checks.
+FM-18  Altered schema silently resets state Version tests; migration crosswalk.
+FM-19  Dormancy as liability erasure         Separate participation; continuity.
+FM-20  Forced permanent membership           Lawful withdrawal and disposition.
+FM-21  Broad trade remedy harms essentials   Protected-interest firewall.
+FM-22  Emergency becomes permanent waiver    Review, limited scope, No-Fade.
+FM-23  Indefinite procedural extension       Higher-level review; original dates.
+FM-24  Case closed with material ongoing debt Blocking vs residual RG test.
+FM-25  Simulated performance cited as real   Status labeling; independent pilot.
+FM-26  Affected parties lack challenge access Notice, protected disclosures,
+                                            independent appeal, advisory forum.
+FM-27  Backdated approvals                   Separate effective/recorded time.
+FM-28  Obligation replaced to erase findings Version mapping; prior record intact.
+FM-29  Module outage blocks all operation    Standalone/manual fallback.
+FM-30  Restriction created by state update   Separate case and remedy authority.
+FM-31  Retention conflicts with privacy      Controlled payloads; lawful deletion.
+FM-32  Staff numbers substitute for capacity Workload tests; authority readiness.
+
+Residual risk remains even with controls, including bad-faith non-cooperation,
+limited jurisdiction, institutional deadlock, correlated evidence sources,
+data access restrictions, funding insufficiency and unforeseen economic
+effects. A real pilot must test those conditions rather than assuming them
+away.
+
+=============================================================================
+ANNEX F. VERIFICATION AND ACCEPTANCE TEST SUITE
+=============================================================================
+
+These are proposed acceptance tests, not executed field tests. Use controlled
+datasets and a deterministic event log, together with institution-level
+tabletop simulations. A passing implementation must produce the expected
+observable result and supporting decision/evidence audit trace.
+
+ID     Test input / action                   Required result
+------ ------------------------------------- ----------------------------------
+AT-01  Activate valid scope                 B=0; no false compliance claim.
+AT-02  Attempt unsupported B=2              Reject; record invalid operation.
+AT-03  Missing evidence on active scope     E indeterminate; B unchanged.
+AT-04  Verified minor error, cure succeeds  B remains 0; actual history kept.
+AT-05  AG missing any required component    Admission denied/pending; B unchanged.
+AT-06  Complete localized AG                Only subject scope B=1.
+AT-07  Child B=1, no systemic finding       Ancestor B=0 with descendant flag.
+AT-08  Valid systemic AG                    Specific systemic node B=1;
+                                            unaffected nodes unchanged.
+AT-09  Two direct open cases, one closes    B stays 1.
+AT-10  Last qualifying case passes RG       B=0, closure decision recorded.
+AT-11  Blocking debt remains                RG fails; case stays open.
+AT-12  Lawfully separable residual debt     RG can pass if all criteria pass;
+                                            residual remains recorded.
+AT-13  Day 90 reached, no valid exit         B unchanged; review event required.
+AT-14  Measure review overdue                No unsupported renewal; fallback;
+                                            debt and case remain.
+AT-15  All 100 weighted duties due: 85 pass,
+       5 fail, 10 unknown                   Coverage 90%; assessed 94.44%;
+                                            bounds 85–95%.
+AT-16  No applicable duty instances         Score unavailable, not 100%.
+AT-17  All duty instances indeterminate     Coverage 0; bounds 0–100%.
+AT-18  99% score plus pivotal verified fail Priority AG review; no masking.
+AT-19  Recurrence with changed case ID      Same-root review and dedup checks.
+AT-20  False claim of recurrence based on
+       repeated pulse for same event         No new distinct episode.
+AT-21  Deliver duplicate identical event    Single accepted event/effect.
+AT-22  Deliver same event ID differing data Quarantine; no overwriting.
+AT-23  Attempt unsupported SET_STATE        Reject; B derives from cases.
+AT-24  Recover from checkpoint plus log     Matching B, debts, cases, measures.
+AT-25  Authorized good-faith extension       Updated future due date; old history.
+AT-26  Dormancy followed by re-entry         B, prior cases/debt persist.
+AT-27  Adjudicator recuses; no quorum        No fabricated decision; reserve/appeal.
+AT-28  Two modules claim same injury         Duplicate authorization prevented.
+AT-29  Confidential payload in public view   Block/ redact; test access logs.
+AT-30  Appeal invalidates sole finding       B=0 via reversal, not restoration.
+AT-31  Pivotal E indeterminate              Urgent evidence review; no automatic AG.
+AT-32  Per-instance pulse repeats           Denominator unchanged.
+AT-33  Material remedy lacks legal basis    Reject measure regardless of B.
+AT-34  Profile upgrade during open case     Case, debt, B and clocks preserved.
+AT-35  Unlawful retrospective weight change Reject or flag invalid; no breach.
+AT-36  Verified disaster pause               Duties affected only as authorized;
+                                            essential and applicable pulse remain.
+AT-37  Failed rollout readiness at deadline  No automatic launch; new review.
+AT-38  Treaty legally terminates             Archive historical B, disposition
+                                            and surviving rights; no active B.
+AT-39  Score decline triggers 30-day route   Review only; no automatic sanction.
+AT-40  Concurrent closure and new admission  Serial or atomic result; B reflects
+                                            current direct qualifying cases.
+AT-41  Parent repair complete; child case
+       remains but systemic predicate ends  Parent may return 0; child stays 1.
+AT-42  Parent repair incomplete because
+       child maintains systemic failure     Parent RG fails.
+AT-43  Late historical duty completed       Debt work credited; historic on-time
+                                            metric still records lateness.
+AT-44  Restriction ends before restoration  Measure inactive, case may stay 1.
+AT-45  Proposed relief reused indefinitely  Require reasoned renewed approval;
+                                            overdue requests do not grant relief.
+AT-46  Formal settlement beyond jurisdiction Reject exit; existing record remains.
+AT-47  Protected lifeline impact flagged    No harmful corrective measure
+                                            approved; redesign or decline.
+AT-48  Evidence source shares same dataset  Correlation disclosed; no fake
+                                            independent corroboration.
+AT-49  Misrouting appeal upheld              Correct lane; preserve original time.
+AT-50  Lawful payload deletion required      Perform authorized disposition;
+                                            retain only permitted audit metadata.
+
+Acceptance criteria: all invariant-critical tests pass in the configured
+scope, with independent review of outputs. Verify practical throughput and
+service continuity separately. Failure to pass a required test prevents
+claiming readiness for affected use; it is an implementation deficiency to
+be corrected, not a verdict that the architectural concept cannot work.
+
+=============================================================================
+ANNEX G. MODEL IMPLEMENTATION SCHEDULES AND RECORD TEMPLATES
+=============================================================================
+
+G.1 Required adoption schedules:
+    S-A  Legal authority and linkage to underlying agreement and appeal routes.
+    S-B  Scope tree, dependencies, duty/predicate register and tier assignments.
+    S-C  Evidence access, assurance standards, pulse and sampling design.
+    S-D  Decision body composition, voting, recusal and deadlock alternatives.
+    S-E  Corrective plans, restorative predicates and protected-interest rules.
+    S-F  Remedy authority, limits, review fall-back and overlapping relief.
+    S-G  Cost-sharing, reserve, staffing and technical assistance.
+    S-H  Privacy, record retention, continuity vault and emergency operations.
+    S-I  Interoperability, identifier registry and module authority boundaries.
+    S-J  Activation, evaluation, change control and lawful exit.
+
+G.2 Predicate form:
+    Obligation ID / clause / owner:
+    Parent scope / dependencies:
+    Duty and population:
+    Numerator / denominator / unit / exceptions:
+    Threshold / comparator / deadlines / calendar:
+    Method / provenance / coverage / sufficiency standard:
+    Severity / tier / weight / cure:
+    Qualifying criteria / restoration predicates:
+    Decision authority / challenge / data protection:
+    Approved version / effective date:
+
+G.3 Case and corrective plan form:
+    Case and incident IDs / scope / authority:
+    Qualifying finding / evidence / disputed issues:
+    AG-1 through AG-7 outcome and reasons:
+    Initial state / event reference:
+    Objectives / blocking and residual debt:
+    Owners / resources / milestones / assistance:
+    Measures (separate approvals) / protected impacts:
+    Restoration evidence / next review / appeal status:
+
+G.4 Rolling review form:
+    Case ID / horizon number / actual review timestamp:
+    Valid finding and authority / updated scope:
+    Progress / unmet restoration criteria / debts:
+    For each remedy: authority, evidence, necessity, burden, alternatives,
+                     protected interests, disposition, next review/fallback:
+    Relief / challenge / independent reviewer:
+    Decision: continue case, adjust, contract, transfer, or valid exit:
+    Reasons / next horizon / notice / signatures:
+
+G.5 Gate certificate:
+    Scope / case ID / predicate version / decision body:
+    RG-1 ... RG-9 each pass or fail, with evidence and explanation:
+    Blocking debt disposition:
+    Residual schedule / continuing obligations:
+    Measures terminated/narrowed/independently authorized:
+    Appeal and service record:
+    Remaining direct qualifying cases:
+    Derived B after decision:
+    Locked event reference / monitoring plan:
+
+G.6 Public notice form:
+    Affected obligation and scope:
+    B and meaning (ordinary or corrective governance):
+    Current assessed evidence result and uncertainty:
+    Descendant notices (if relevant) / pivotal indicator:
+    Finding and decision date / challenge status:
+    Corrective objective / milestone summary / next review:
+    Current authorized measures and protections, where publishable:
+    Restoration, reversal or other lawful disposition, if applicable:
+    Residual obligations / reporting coverage / snapshot version:
+
+=============================================================================
+ANNEX H. SOURCE-CONCEPT TRACEABILITY AND DESIGN DECISIONS
+=============================================================================
+
+Primary design source supplied by the originator:
+    The Binary Peace Architecture, Version 3.0: The Adaptive Constitution.
+    Internal concept document, sections 1–38 and appendices.
+The source is an institutional peace framework. Ekamsaf adapts its structural
+principles for trade verification instead of importing conflict-specific
+obligations, security measures, or institutional claims wholesale.
+
+Source concept                           Ekamsaf adaptation
+---------------------------------------  --------------------------------------
+0-default and 1-exception                Binary states per activated scope.
+Verification Pulse                       Risk-tiered recurring evidence.
+Legacy Lock                              Outcome finality with lawful corrections.
+Distributed Verification Ledger          Authenticated event history and vault.
+Corrective 1 / technical debt            Structured debt and repair gate.
+Economic Cascades                        Help-first, independent remedy authority.
+Light / Standard / Full                  Capacity profiles, readiness-led scaling.
+Pre-Commitment Registry                  Nonbinding definition and activation gates.
+Proportional compliance                  Severity and locality, not blanket response.
+Rolling Compliance Scores                Coverage-aware score and pivotal firewall.
+Good Faith / pause / quiet period        Narrow, reviewable relief, no case expiry.
+Provisional Compliance                   Separate evidence status; not a third state.
+Dispute Resolution Lanes                 Delegated technical/operational/strategic.
+Integrity Layer and Reserve Corps        Independence controls and backup capacity.
+Legitimacy Council and local monitors    Trade-focused advisory and local expertise.
+Reputation Ledger and Media Protocol     Factual public reporting, correction rights.
+Weak Party Veto                          Capacity protection and fair review, no
+                                         blanket veto over verified findings.
+Symbolic symmetry restoration            Factual joint restoration acknowledgment.
+Joinder and Observer-Plus                Consent-based accession and access.
+Failsafe and dormancy                    Participation axis; records and case continuity.
+Continuity Amendment                     Prospective version control and review.
+Mortality and partial termination        Lawful consent/withdrawal, not time expiry.
+Quinquennial Review                      Structured five-year learning review.
+Cost-Sharing and Guarantor Annex         Audited funding and optional support roles.
+
+New design elaborations for Ekamsaf v1.0:
+  1. A nested obligation tree with direct case-count state projection and
+     separately assessed systemic activation.
+  2. Independent evidence, participation, capability, temporary relief and
+     monitoring axes to maintain a true binary operational architecture.
+  3. Formal AG and RG checklists and independently reviewable case exit paths.
+  4. Technical Debt Ledger with blocking/residual classification and units.
+  5. Recurrence fingerprints and anti-oscillation procedures.
+  6. Rolling Horizon + No-Fade replacing auto-sunset and maximum-duration
+     phase clearance; affirmative continuation required for restraints.
+  7. Coverage and uncertainty-aware scores, pivotal obligation firewall,
+     stable duty-instance denominators and authority-separated remedies.
+  8. Interoperability boundary, shared identifiers, deduplication and
+     event-level audit contracts.
+  9. Trade-focused worked scenarios, failure-mode register and acceptance tests.
+
+Some peace-specific features are deliberately not imported: transitional
+justice, military/security enforcement, prisoner-release activities, mandatory
+ceremonies and conflict-related institutional roles. The aim is structural
+translation, not transplantation. Fixed nationality weights for evidence,
+automatic punitive multipliers, automatic funding deductions, automatic
+capability upgrades, and time-triggered case clearance are replaced by
+evidence, proportionality, readiness and authorized decision procedures.
+All implementation parameters, authority choices, scoring formula,
+neutral-vote fallback and quantitative examples warrant review and pilot
+calibration. No empirical results or external legal compatibility assessment
+are claimed.
+
+=============================================================================
+ANNEX I. QUICK-REFERENCE OPERATING RULES AND GLOSSARY
+=============================================================================
+
+I.1 Operating rules.
+  01. Start each valid activated scope at 0; assess legacy failures separately.
+  02. Verify the duty before classifying the failure.
+  03. Uncertainty is evidence status, not proof or a third operational state.
+  04. Admit only a qualifying case through the activation gate.
+  05. Localize correction; do not contaminate independent obligations.
+  06. Offer support and define measurable restoration and debt.
+  07. Keep remedies separate, proportionate, lawful and reviewable.
+  08. At every horizon decide on evidence; neither forget nor renew blindly.
+  09. Restore only after a valid gate or lawful alternative exit.
+  10. A scope remains 1 while any direct qualifying case remains open.
+  11. Retain the history and separable unresolved debt after restoration.
+  12. Investigate repeated breakdowns rather than cycling through cosmetic cures.
+  13. Preserve participation fairness, independent evidence and appeal.
+  14. Integrate modules without duplicate effects or loss of invariant checks.
+  15. Validate before live activation and never infer readiness from a timer.
+
+I.2 Glossary.
+  AG                 Activation Gate.
+  B(s)               Binary operating state of activated scope s.
+  Case               Authorized corrective proceeding, or pre-admission intake
+                     clearly distinguished in the workflow record.
+  Debt               Tracked restorative work or consequence, not automatic
+                     financial liability.
+  EC                 Ekamsaf Council.
+  E                  Independent evidence assessment status.
+  Ekamsaf            Binary operational governance and restoration method.
+  Horizon            Scheduled substantive decision point, not a sunset.
+  JVS                Joint Verification Secretariat.
+  Legacy Lock        Protected historical outcome record, subject to lawful
+                     supersession or correction.
+  No-Fade            Continuity of unresolved obligations and records; not
+                     automatic indefinite renewal of measures.
+  Pulse              Recurring evidence collection and assessment.
+  Qualifying case    Open intervention case admitted through AG.
+  RG                 Restoration Gate.
+  Root cause         Verified causal defect or process inadequacy.
+  Scope              Activated node with defined authority and predicates.
+  State 0            Ordinary governance, not blanket proof of compliance.
+  State 1            Corrective governance, not automatic restriction.
+  Systemic case      Independently authorized wider scope with proven common
+                     failure and need for wider repair.
+  Vault              Custodied, authenticated, resilient institutional record.
+  W                  Post-restoration monitoring flag, not state.
+
+CONCLUSION
+
+Ekamsaf is intended to establish a stable ordinary operating condition while
+making corrective intervention both effective and inherently directed toward
+its own eventual resolution. It converts the binary philosophical primitive
+into a scope-aware, evidence-driven governance mechanism: two operational
+states; multiple non-state descriptors; continuous verification; proportionate
+repair; durable records; and a verified return to ordinary operation.
+Its central proposition is that a trade relationship can preserve stability
+without denying uncertainty and can maintain accountability without converting
+every failure into a wider confrontation. No-Fade preserves what remains to
+be repaired. Rolling reviews determine what is still justified. Restoration,
+rather than punishment or mere calendar closure, is the organizing goal.
+
+END OF SPECIFICATION — EKAMSAF v1.0

@@ -1,0 +1,971 @@
+THE NANMOTAI VERIFICATION METHOD SPECIFICATION v1.0
+何も持たない | Nani mo motanai
+Institutional Non-Appropriation, Anti-Capture and Continuous Verification Architecture
+For bilateral interim trade instruments and modular verification systems
+
+Document control
+Version: 1.0
+Date: 17 December 2026
+Status: First specification draft for technical, institutional and legal evaluation
+Classification: Public / Unclassified
+Release designation: CC0 1.0 Universal public-domain dedication of the original contributions, consistent with the Open Idea Foundry donation model; donation for consideration, not a formal governmental proposal.
+Reference deployment: Canada–United States interim trade agreement
+Design lineage: The Muichimotsu Peace Architecture v1.0; Non-Appropriation Architecture for Bilateral Instruments (working verification-method concept supplied with the source document).
+Naming and philosophical inspiration: Nanmotai, a coined method name derived from the Japanese expression 何も持たない (Nani mo motanai), and the non-attachment philosophy as explored in Saiyuki.
+Normative convention: SHALL declares a required property of a conforming implementation; SHOULD declares a recommended default that may be modified with written justification; MAY declares an authorized option. The specification is a design for adoption, not an operative treaty, enacted rule, or assertion of established effectiveness. All quantitative parameters are initial design values unless identified as negotiated configuration.
+
+FOUNDATIONAL MAXIMS
+
+Authority may be exercised, but never possessed.
+Knowledge may accumulate, but control must not.
+Institutions may be replaced, but obligations must endure.
+
+Nanmotai does not seek to abolish institutions, expertise, accountability, or cooperation. It seeks to detach them from exclusive control. It treats administrative authority as a transferable, purpose-bound mandate, verification knowledge as a protected shared resource, and the agreed obligations as independent of the instruments that administer them. Capture reduction is the objective; the architecture does not assume capture can be rendered literally impossible.
+
+CONTENTS
+
+ 1. Purpose, scope and non-goals
+ 2. Philosophical translation and design thesis
+ 3. Terminology and invariants
+ 4. Four-layer architecture
+ 5. Candidacy, deployment profiles and adoption
+ 6. Rolling Horizon and No-Fade continuity
+ 7. Joint Administration Mandate architecture
+ 8. Governance, appointments and succession
+ 9. Concentration-of-Control Audit
+10. Metrics, evidence quality and threshold model
+11. Release Cycle and controlled reconfiguration
+12. Functional Succession and Reversion Protocol
+13. Financial non-appropriation and multi-key escrow
+14. Stabilisation and Continuity Protocol
+15. Evidentiary independence and interpretive pluralism
+16. Dormant influence and anti-reconstitution controls
+17. Due process, challenges and emergency procedures
+18. Interoperability and modular hybridization
+19. Provisional Stability Index and monitoring dashboard
+20. Implementation, testing and conformance
+21. Risk register, trade-offs and evaluation agenda
+22. Amendment, lawful termination and surviving obligations
+Annex A. Baseline parameter register
+Annex B. JAM and operating record templates
+Annex C. Evidence and interface schema
+Annex D. Worked bilateral simulation
+Annex E. Verification and acceptance test matrix
+Annex F. Source-to-specification concordance and provenance
+
+======================================================================
+1. PURPOSE, SCOPE AND NON-GOALS
+======================================================================
+
+1.1 Purpose
+
+Nanmotai verifies the structural independence, continuity and non-appropriation of institutions administering a trade instrument. Conventional compliance verification asks whether an obligation has been met. Nanmotai additionally asks who controls the means by which compliance is established, interpreted, funded, communicated and contested, and whether that control can be safely transferred. The method applies whether concentration develops through coordinated conduct, habitual administrative practice, asymmetrical capacity, vendor dependence, financial leverage or simple procedural accumulation. A concentration finding is not, by itself, a finding of intent, corruption, treaty breach or misconduct.
+
+The design hypothesis is that reversible administrative allocations, distributed access to evidence, independent examination, succession readiness and constrained financial authority can reduce opportunities and incentives for institutional capture without sacrificing the durability of obligations. The method is both a standalone governance assurance instrument and an optional protective module for other verification systems.
+
+1.2 Primary scope
+
+The reference implementation covers joint administration and verification of an interim trade instrument between Canada and the United States, hereafter Party A and Party B when used generically. It can be adapted to additional parties through a negotiated voting and independence configuration. A conforming deployment identifies its precise scope rather than treating all domestic institutions as subject to the method. Candidate domains include cross-border data exchange, joint border performance measurement, agreed trade facilitation pilots, regulatory-cooperation administration, common reporting procedures, verification of evidence repositories, escrow management and appointment of common verification personnel.
+
+Domestic customs decisions, lawmaking, national security decisions, adjudication of substantive disputes, tariff setting, market access, revenue allocations and sovereign regulatory powers remain within their applicable legal arrangements. Nanmotai SHALL NOT claim jurisdiction over them merely because they affect verification. It can record a verification dependency or refer an allegation to a competent authority, but it SHALL NOT create a substantive trade remedy, redefine a trade obligation, transfer sovereign powers or impose a tariff. Specific legal authority, confidentiality and expenditure provisions must be established in the adopting instrument and implementing arrangements.
+
+1.3 Distinct failure mode
+
+A verification system may be technically sound yet become unreliable because one participant effectively controls who can inspect evidence, which interpretations are accepted, when reports are produced, or whether a verifier is funded. This is a different failure mode from non-compliance with the underlying agreement. Nanmotai examines the architecture rather than presuming that an adverse substantive finding is proof of capture. Both Parties, external participants, contractors, auditors, administrators and coordinated combinations of actors are within its structural threat model.
+
+1.4 Objectives
+
+a. Keep agreed duties effective across personnel and institutional changes.
+b. Detect control concentration, including informal and cross-domain influence.
+c. Remove unilateral vetoes over essential verification access and continuity.
+d. Preserve the ability to reassign administrative authority without deleting evidence or transferring advantage to the other Party.
+e. Maintain sufficient competence, legal accountability and operational capacity.
+f. Restrict the anti-capture mechanism itself from becoming an unreviewable authority.
+g. Permit reproducible scoring, independent challenge and proportionate response.
+h. Support transparent, replaceable modules with no dependency on a particular proprietary platform.
+
+1.5 Non-goals
+
+Nanmotai is not a mechanism for compulsory relinquishment of national sovereignty or property; it does not require shared ownership of all records; it does not equate economic asymmetry or national origin with capture; it does not replace competent adjudicators; it does not authorize punitive retaliation; it does not erase lawful historical records; and it does not treat the age, success, or continuity of a body as a fault in itself. Long-lived functions and durable obligations can be legitimate. The key question is whether exclusive leverage can accumulate around their administration.
+
+======================================================================
+2. PHILOSOPHICAL TRANSLATION AND DESIGN THESIS
+======================================================================
+
+2.1 From non-attachment to non-appropriation
+
+The Muichimotsu Peace Architecture supplies the conceptual geometry of the Void Core, Flow Layer, Scaffold Layer and Canopy. Its distinctive idea is that a structure can be made less attractive to actors seeking to possess it by separating the work performed from the accumulation of authority around that work. Nanmotai translates this idea into verifiable trade-governance rules. The Japanese expression behind the coined name and the Saiyuki-derived philosophical inspiration establish the design metaphor, not an evidentiary claim.
+
+2.2 Five translations
+
+Original non-possession: No actor receives a presumptive proprietary entitlement to a joint verification function. The adopting agreement defines who performs a function, for what purpose and under which restrictions.
+
+Non-attachment: Mandate-holders SHALL maintain the ability to release authority safely. Their continuity case is based on continuing need and competence, not entitlement.
+
+Impermanence: Authority allocations SHALL be periodically reviewed, bounded by scope, and transferable. No review date extinguishes the underlying obligation or function.
+
+Interdependence: Independent actors hold differentiated capabilities; no node is the exclusive controller of evidence, appointments, funds, interpretation and review.
+
+Return to zero: The Release Cycle returns selected authority allocations toward a neutral baseline through removal of unnecessary privileges, recompetition, rotation and orderly reconstitution. Zero refers to exclusive appropriation, not zero institutional capacity, zero records or zero obligations.
+
+2.3 Controlled release
+
+The original conceptual architecture placed strong emphasis on routine dissolution. Nanmotai preserves its anti-entrenchment logic but rejects date-driven disappearance. A body may be merged, replaced, narrowed or retired through a documented decision and a successful handover. An administrative privilege can be restricted immediately on a verified safety condition while its essential function continues through independent custody. Rotation dates are reassignment checkpoints rather than the expiration of agreed duties. Renewal is a periodic demonstration of legitimacy and functional need, not a new ratification of the existence of verification.
+
+2.4 Capture-resistance rather than capture-proofing
+
+Distributed control can still be captured by collusion, shared dependencies or informational monopolies. Rotation can shift influence rather than eliminate it; independence can be formal rather than substantive. The architecture shall therefore be evaluated against observable independence and recovery, not solely against organizational charts. Every major safeguard itself receives a capture audit.
+
+======================================================================
+3. TERMINOLOGY AND INVARIANTS
+======================================================================
+
+3.1 Definitions
+
+Actor: A Party, organizational unit, individual, contractor, affiliate, external provider or independently identifiable coalition with material influence over a verification function.
+
+Capture: Established structural dependence or disproportionate effective control that compromises an agreed independence, access or accountability safeguard. A risk signal is not equivalent to a confirmed finding.
+
+Control surface: A capability through which an actor can affect appointments, personnel, budgets, records, technical access, agendas, interpretations, processes, providers or succession.
+
+Function: A required verification capability defined by the adopting instrument, with a stable identifier even when administrators change.
+
+Essential function: A function whose interrupted performance would create material evidentiary loss, violate an applicable duty, prevent access to required review, or create unacceptable continuity risk. Essential classification does not enlarge substantive powers.
+
+Authority allocation: A revocable permission, role or mandate to perform specified administrative acts; not ownership.
+
+Joint Administration Mandate (JAM): The registered instrument allocating a defined administrative function under scope, access, sequencing, succession and independence conditions.
+
+Provisional Arrangements Register (PAR): Versioned authoritative inventory of functions, allocations, conditions, evidence references, scores, review dates, handovers and lawful decisions. The custodian maintains the register but cannot unilaterally determine a contested outcome.
+
+Rolling Horizon (RH): A continuously maintained prospective period for planning, audit, funding and successor readiness, extended at scheduled review checkpoints without automatic loss of authority, obligations or safeguards.
+
+No-Fade (NF): A continuity rule under which agreed obligations, evidence integrity, competent review, and essential verification services do not lapse through passage of time, administrative inaction, personnel rotation, obstruction, funding disputes or review delay, subject to the lawful termination provisions in Section 22.
+
+Release: The documented relinquishment or reassignment of an administrative privilege, not release from the substantive obligations associated with the function.
+
+Reversion: Conversion from a compromised authority allocation to a predefined restricted or continuity allocation.
+
+Cleared space: A documented set of relinquished privileges that may be reassigned only through the normal constitution procedure; never unallocated legal obligations or uncontrolled records.
+
+External Reference Body (ERB): A consenting, suitably qualified existing external institution providing narrow roster, publication and procedural assurance functions. The ERB does not become a supranational administrator.
+
+Concentration-of-Control Audit (CCA): Independent review of actual rather than nominal control and dependencies.
+
+Continuity Cell: Prequalified, restricted service arrangement that maintains essential functions during reassignment or dispute. It is not a new unrestricted governance body.
+
+3.2 Normative invariants
+
+NM-01 NON-POSSESSION. No Party, auditor, ERB, contractor, individual or coalition may have exclusive discretionary control over an essential jointly administered verification function.
+
+NM-02 NO-FADE. Neither a date, silence, failed appointment, missing meeting nor outstanding ordinary challenge extinguishes an agreed duty or extinguishes access to essential verification.
+
+NM-03 MINIMUM AUTHORITY. All powers SHALL be explicit, necessary, reviewable, and confined to the least scope required to perform the function. Unspecified powers remain unassigned.
+
+NM-04 SEPARATION. Collection, evaluation, adjudicative referral, custody, approval of extraordinary expenditure and challenge review SHALL not be monopolized by a common controlling actor.
+
+NM-05 TRANSFERABILITY. An essential function SHALL have a tested safe successor path before an active administrator may be retired. A compromised administrator's access may nevertheless be restricted without waiting for retirement.
+
+NM-06 EVIDENCE CONTINUITY. Records, reasons, dissent, active claims and verified provenance remain intact during organizational changes. No release is a destruction or evidence-reset event.
+
+NM-07 NEUTRAL RESPONSE. Control restrictions SHALL be proportionate, reversible where feasible, independent of nationality and not designed to enrich or empower a rival.
+
+NM-08 INDEPENDENT REVIEW. Findings, extraordinary controls, score calculation and alleged capture of the auditors or ERB SHALL be subject to an accessible, conflict-screened independent review path.
+
+NM-09 NO OBSTRUCTION ADVANTAGE. Withholding consent, access, funding or registration SHALL not confer exclusive control, secure unrelated concessions or remove obligations.
+
+NM-10 FAIL-SAFE LIMITS. Where reliable verification cannot continue lawfully, report degraded or unavailable service, preserve records and rights, activate continuity arrangements, and refer the gap to the competent authorities. Never mark unverified performance as verified.
+
+NM-11 ANTI-RECONSTITUTION. A replacement allocation SHALL not reproduce the prohibited effective-control network under a new name, contract, credential or organizational form.
+
+NM-12 RECIPROCITY AND ACCOUNTABILITY. Equivalent structural risks receive equivalent treatment, while differences of criticality, capacity and applicable law are documented. Independent audit and equal procedural standing do not imply identical resource requirements.
+
+NM-13 HORIZON CONTINUITY. Rolling review checkpoints advance automatically; obligations and safeguards persist subject to Section 22. Extraordinary controls require reasoned review and cannot become permanent by neglect.
+
+NM-14 NON-EXPORT OF POWER. Module interfaces convey evidence and status, not unrestricted authority or automatic remedies.
+
+These invariants take precedence over convenience defaults, thresholds and ordinary procedural schedules within this specification. A conflict with an applicable legal requirement is documented and referred for formal resolution; this specification does not purport to override that requirement.
+
+======================================================================
+4. FOUR-LAYER ARCHITECTURE
+======================================================================
+
+4.1 Void Core: Non-appropriative foundation
+
+The Void Core is not a governing entity or database. It consists of the invariants, agreed scope, No-Fade commitments, limits on institutional possession, evidence rights, and neutral review guarantees. The Core contains no discretionary budget or appointment power. Changes require formal joint amendment and an assessment confirming preservation of essential continuity, equal standing and the available legal remedies. A Party cannot opt out selectively from an invariant after adoption and continue to label the affected deployment conformant.
+
+4.2 Flow Layer: Operating processes
+
+The Flow Layer performs scheduled and event-triggered CCA, Rolling Horizon review, Release Cycles, continuity verification, reversion, succession certification, risk scoring and challenges. These processes activate from registered conditions rather than discretionary political permission. Activation creates a duty to follow the applicable procedure; it does not bypass verification of the triggering evidence. The same review checkpoints remain scheduled even when the current administrator changes.
+
+4.3 Scaffold Layer: Provisional administration
+
+The Scaffold consists of JAM holders, the Verification Panel, Register Custodian, independent audit providers, restricted Continuity Cells and financial custody arrangements. The Scaffold supplies sufficient infrastructure for performance but shall not possess the duties it administers. Each allocation has a minimum operational scope, documented access permissions and a replaceable provider. The functions outlast any one provider.
+
+4.4 Canopy: Narrow external shelter
+
+The Canopy consists of the ERB, independent challenge roster, escrow trustee and backup participants agreed at adoption. Roles must be separately assigned to avoid a common controlling organization. The Canopy maintains a qualified roster, witnesses appropriate selection and procedural checks, publishes validated notices, and supports continuity on request within its agreed competence.
+
+The ERB SHALL NOT adjudicate substantive trade disputes, amend obligations, control domestic processes, direct open-ended expenditure or independently exercise broad discretionary powers. Its access is purpose-limited. It is itself examined for capture. A backup ERB or independent procedural panel must be prepared before the reference deployment begins. Participation by any real institution is contingent on its willingness, legal authority and agreed terms.
+
+4.5 Conceptual structure
+
+                    CANOPY
+       Narrow shelter, independent checks, backups
+          +--------------------------------+
+          |          SCAFFOLD              |
+          |  Mandates, panels, custody     |
+          |    +----------------------+    |
+          |    |        FLOW          |    |
+          |    | Audit, review, release|   |
+          |    |  +----------------+  |   |
+          |    |  |   VOID CORE    |  |   |
+          |    |  | Limits + NF    |  |   |
+          |    |  +----------------+  |   |
+          |    +----------------------+   |
+          +--------------------------------+
+
+The geometry is conceptual. No layer is exempt from scrutiny by claiming to sit closer to the Core. The Core is rules, not power.
+
+======================================================================
+5. CANDIDACY, DEPLOYMENT PROFILES AND ADOPTION
+======================================================================
+
+5.1 Candidacy screen
+
+Before adoption, document whether (i) concentration of verification control is a material risk; (ii) the Parties accept non-exclusive joint administration; (iii) essential legal functions and boundaries can be enumerated; (iv) data handling, evidence exchange and access can be authorized; (v) sufficient independent candidates and funding are available; (vi) successor capacity exists; and (vii) the anticipated benefit justifies institutional overhead. If access, independence or continuity cannot be supported, the affected compulsory modules remain in design or shadow-testing status, not falsely certified as active.
+
+5.2 Deployment profiles
+
+Light Vessel / NM-L: Baseline inventory, shared evidence access, conflict disclosure, advisory CCA and periodic review; default 24-month Release Cycle. Suitable for limited domains and learning. No automated coercive authority or reliance on unfunded escrow. Essential functions still require lawful continuity provisions.
+
+Clear Vessel / NM-C: Default bilateral profile; 18-month Release Cycle, independent CCA, tiered JAMs, continuity reserve, succession exercises, and binding procedural restrictions where adopted.
+
+Open Vessel / NM-O: High-capture-risk profile; default 12-month Release Cycle, quarterly cross-domain analysis, enhanced independent testing, preauthorized restricted recovery, and additional resilience providers. Higher cost requires explicit justification.
+
+Each profile is subject to the same foundational invariants. Profiles differ in monitoring intensity and authorized implementation, not in permission to discard obligations. A hybrid deployment may assign different profiles by domain provided dependencies and uniform minimum safeguards are documented.
+
+5.3 Adoption prerequisites
+
+The joint adopting authority signs the scope schedule, approved parameter register, evidence-sharing and privacy schedule, roster eligibility rules, financial agreement, reserve limits, succession map and dispute-routing schedule. All core roles are filled with screened primary and alternate providers. The Auditor creates a baseline with actual evidence; unknown baselines are marked UNKNOWN, never assumed zero-risk. A six-month shadow phase is recommended: simulate threshold responses and compare independent assessments without automatically changing real trade treatment. Actual rights, safeguards and pre-existing obligations remain unaffected. Activation requires an explicit readiness determination; elapsed time does not activate a deployment that has failed its criteria.
+
+======================================================================
+6. ROLLING HORIZON AND NO-FADE CONTINUITY
+======================================================================
+
+6.1 Rolling Horizon mandate
+
+The default planning horizon is 36 months, refreshed every six months; the Release Cycle is 18 months under NM-C. Each active function has a next review date, named primary provider, at least one qualified alternative or tested manual continuity route, a projected resource requirement, risk assumptions, and explicit conditions for scope adjustment. At each refresh, the prospective planning endpoint advances to at least 36 months from the refresh date. The movement of that endpoint is a planning event, not a vote on whether the Agreement remains effective.
+
+The custodian records scheduled and actual reviews. A late review automatically generates an overdue notice after seven calendar days, independent escalation after thirty days and a targeted continuity review when essential services are threatened. A missed review does not reset the risk history or unassign the function.
+
+6.2 No-Fade clause (model adoption text)
+
+Unless and until modified or lawfully terminated in accordance with the governing instrument, all obligations, verification rights, safeguards, evidentiary requirements, confidentiality duties and essential continuity functions covered by this Method shall continue in force and effect notwithstanding the expiry of any planning interval, completion of any review cycle, change of office-holder, funding renewal dispute, non-response by a Party, reassignment of an administrative mandate or reconstitution of a joint body. No such event shall of itself suspend, diminish, waive, satisfy, reset or extinguish an obligation or verified finding.
+
+Administrative authority shall remain purpose-limited and capable of controlled transfer, restriction or retirement under the Method. No-Fade preserves the function and the applicable obligation, not the incumbent's privilege to administer it. A continuation mechanism shall not renew powers beyond their registered scope, nor create new substantive obligations. Essential services shall transfer to a certified successor or authorized continuity arrangement with equivalent access and accountability safeguards. Any inability to maintain lawful service shall be recorded and addressed without deeming compliance or waiving rights.
+
+6.3 Continuation states
+
+ACTIVE: normal scope; future review scheduled.
+REVIEW_DUE: routine checkpoint reached; existing lawful scope continues pending review.
+REVIEW_OVERDUE: checkpoint missed; flag, escalation and additional examination.
+RESTRICTED: identified risky control surface frozen or subject to independent approval; safe services continue.
+CONTINUITY: primary risky allocation removed; predefined alternate provides essential services.
+TRANSFER_PENDING: planned handover has begun; current authorized scope is maintained only where safe.
+TRANSFER_CERTIFIED: successor operates; prior credentials and discretionary authority revoked.
+RETIRED: superseded allocation closed; associated duties traced to successor or lawfully concluded function.
+DEGRADED: service unavailable in whole or part, with incident notice, recovery plan and no unsupported compliance conclusion.
+LEGALLY_CLOSED: function no longer required under an authorized legal decision; surviving duties mapped in Section 22.
+
+Statuses apply to the function and the allocation separately. A function can be ACTIVE under a successor while its former allocation is RETIRED. Each transition preserves an event identifier, reasons, evidence and authorized signers.
+
+6.4 Role review and rotation
+
+Default role checkpoints: JAM provider 36 months; Verification Panel member four months; Independent Auditor eighteen months; Register Custodian eighteen months. Preparations for replacement must begin well in advance. A new accountable holder takes over on a documented transfer, and the previous holder's write and approval credentials are revoked. No individual may serve consecutive full assignments in the same high-impact domain; institutional affiliates count when effective control is common. Role-rotation rules are not permission for a function to lapse. If a replacement is not ready, authority narrows to a predefined continuity allocation with reasoned review at least every thirty days; no indefinite incumbent holdover or automatic extension of broad discretion.
+
+6.5 Extraordinary control review
+
+Every exceptional restriction, independent co-signature, emergency recovery allocation or continuity assignment is reviewed after at most thirty days and every thirty days thereafter. Review must examine necessity, alternatives, proportionality and progress toward restoration. A control persists only to the extent still justified; a reviewer orders relaxation or replacement for any unjustified component. A missed review immediately triggers alternate independent review, while essential protections remain in force at their least intrusive safe level. Neither automatic removal on a date nor unexamined permanence is permitted.
+
+======================================================================
+7. JOINT ADMINISTRATION MANDATE ARCHITECTURE
+======================================================================
+
+7.1 Mandatory constitution
+
+A JAM is valid only if its annex identifies its domain, legal authority, exclusions, function identifiers, tier, current holder and controlling affiliates, specific decision permissions, prohibited acts, service standards, data custody, audit access, funding authorization, roll-forward dates, recovery triggers and successor route. Annex B serves as a template. The holder may administer the domain but may not alienate its powers, select its own reviewer, delete or exclusively hold shared records, change its own budget cap, appoint its own successor, or enlarge its scope.
+
+7.2 Tiers and reference triggers
+
+Tier I / Vigilant: high criticality or high leverage, e.g. administration of joint border performance evidence, revenue-sensitive reporting or access to core verification records. Trigger: confirmed CRS >= 40 or a hard control failure. Immediate affected-surface restriction and succession readiness assessment; 48-hour decision target.
+
+Tier II / Adaptive: sectoral regulatory-cooperation verification, trade-facilitation pilot reporting, infrastructure performance measurement. Trigger: confirmed CRS >= 60; proportionate restricted mode, corrective plan and review within thirty days.
+
+Tier III / Light: non-binding statistics studies, liaison or joint research administration. Trigger: confirmed CRS >= 75; formal corrective/reallocation assessment. A lower score may justify advisory monitoring; a hard control failure overrides tier.
+
+All tiers observe essentiality separately. A Tier III activity can host critical evidence and receives the stronger controls on that dependency. Classification is fixed by the joint adopting authority on independent recommendation and reviewed if the mandate changes. A holder SHALL NOT downgrade its own tier.
+
+7.3 Constitution sequence
+
+1. Parties submit an agreed scope, authority and resource schedule.
+2. Custodian checks completeness and dependencies; auditor examines baseline concentration, operator independence, successors and data access.
+3. ERB performs a narrow non-objection check against process and tier safeguards within seven days. Failure to respond is not approval and routes to an independent procedural alternate.
+4. Joint authorized signers approve the allocation; no inter-cycle fast path waives scrutiny.
+5. PAR records function, mandate, scope, approvals, baseline, configuration and next audit date within 48 hours.
+6. Operational access is granted only after role-based credential and continuity tests pass; first full CCA at six months.
+7. Reclassification or material scope expansion repeats the relevant checks; mere amendments cannot conceal reconstitution.
+
+7.4 Asymmetric capability
+
+An allocation may allow one Party to provide more technical staff or hosting because operational needs differ. Equality is procedural and substantive in access and challenge, not a mandated 50:50 division of every task. Any unavoidable concentrated dependency is documented, time-reviewed, bounded by independently testable access, and accompanied by a transfer plan. Control concentration is assessed based on practical ability to interfere, not staff nationality.
+
+======================================================================
+8. GOVERNANCE, APPOINTMENTS AND SUCCESSION
+======================================================================
+
+8.1 Segregation of functions
+
+Joint adopting authority: sets authorized scope and resources, appoints screened roles by established procedure, considers lawful amendments and receives escalation. It cannot rewrite an individual audit finding.
+
+JAM holder: provides the allocated service, preserves records, reports incidents and prepares handover. It cannot score its own independence conclusively.
+
+Verification Panel: samples transactions, inspects procedures and produces evidence observations. Members rotate in staggered cohorts to avoid loss of expertise. Findings and dissent are signed separately.
+
+Register Custodian: maintains the PAR, verifies receipt and formal completeness, schedules review and publishes appropriately classified records. It cannot delete findings, settle disputes or suppress dissent. Replicated journals permit verified notices to reach both Parties if the custodian is obstructed.
+
+Independent Auditor: calculates concentration scores, certifies indicators, assesses evidence confidence, and issues procedural notices. It cannot decide substantive trade remedies, approve its own discretionary budget or adjudicate a challenge to its own conclusions.
+
+Independent Review Panel (IRP): three conflict-screened members from a separate roster; majority decision with recorded dissent. Reviews procedural and evidentiary matters only within delegated jurisdiction.
+
+ERB: provides limited external shelter and procedural witnessing, maintains roster administration and arranges independent alternates. It is not itself the review tribunal.
+
+Escrow trustee: validates payment authorization, beneficiary, purpose, caps, duplicate prevention and receipts. Custody of money gives no interpretive or verification power.
+
+Continuity Cell: executes a narrow, preapproved service scope under separate oversight. It can maintain records and baseline verification, but not create policy, add new mandates, or grant trade advantages.
+
+8.2 Appointment protocol
+
+Maintain at least five eligible independent audit institutions and a separate review roster of at least five eligible providers or individuals, with effective-control relationships mapped. Eligibility requires competence, relevant language and procedural abilities, demonstrated independence, lawful access, conflicts disclosure, financial viability, and ability to protect records. Disclose disqualifying conflicts before the draw. Cross-affiliated candidates count as one independence group.
+
+The initial candidate roster is jointly accepted through documented objective qualification criteria. Each Party may exclude one independent group per appointment round without asserting wrongdoing, by a simultaneous sealed submission. An unused exclusion does not block the round. After valid exclusions, at least three eligible independent groups must remain. If fewer remain, replenish through the established qualification process, use a pre-screened acting provider if necessary, and record the delay. No eligible roster size is manufactured by listing affiliates separately.
+
+A publicly witnessed, auditable random draw selects the provider from the remaining eligible groups. A separately witnessed backup draw selects a non-affiliated alternate. The draw record includes candidate identifiers, exclusions, conflicts checks, method and result. Any discovery of material ineligibility triggers the independent challenge path; it does not authorize unilateral replacement by the discovering Party. Panel, custodian, continuity and review appointments use comparable methods or a jointly approved rotation schedule that meets NM-01 through NM-14.
+
+8.3 Independence of the independent reviewers
+
+Neither a Party nor the ERB nor the Auditor may unilaterally dismiss an Auditor. A documented material conflict, verified obstruction, misconduct, inability to perform, or incapacity may initiate independent removal review. Pending that review, proportionate protective restrictions may be applied by the IRP; the alternate maintains audit access. Removal determinations and reasons are recorded. The Auditor may not vote on its own removal or appointment, and ordinary disagreement with results is not grounds for removal.
+
+Auditor independence is tested by an alternate audit group selected independently of the incumbent. The ERB is assessed by the same separation logic; an ERB scope-creep or conflict signal routes to the IRP and backup provider, not to the ERB for final determination. No actor certifies the sufficiency of its own safeguards. The review chain terminates at the legally designated dispute route, rather than creating an endless recursive hierarchy of reviewers.
+
+8.4 Distributed knowledge continuity
+
+Working methods, score rubrics, data dictionaries, case states, evidence metadata, service runbooks and transition records must be available to authorized successors in documented interoperable formats. Subject to lawful confidentiality, two independently controlled repositories shall retain consistent verified copies of critical journals and access metadata; a separately controlled recovery copy or alternate lawful access mechanism is required. Access must be limited to what is necessary. Sensitive original records may remain with their lawful source if equivalent independent access is demonstrably available.
+
+Staggered Panel changes, shadowing of incoming staff, controlled overlap, cross-training and independent exercises preserve expertise. No outgoing holder may use undisclosed methods, personal accounts, inaccessible credentials or proprietary dependencies to retain practical control. Confidentiality, legal preservation, data minimization and security obligations survive rotation.
+
+======================================================================
+9. CONCENTRATION-OF-CONTROL AUDIT
+======================================================================
+
+9.1 Audit schedule
+
+A baseline is required at constitution, followed by a six-month initial full assessment and full CCA every twelve months independent of Release Cycle dates. Tier I review occurs at least quarterly; routine monitoring may be monthly or more frequent. Event-triggered CCA is required after material scope change, provider consolidation, sustained access denial, unexplained funding interruption, successor concern, inconsistent records, or credible independence complaint. A pending challenge does not stop observation or record preservation.
+
+9.2 Control dimensions
+
+D1 Administrative: agenda control, workflow privileges, operational staffing, technical administration and ability to prevent normal action.
+D2 Financial: discretionary payment control, funding starvation, vendor and beneficiary dependency.
+D3 Evidentiary: withholding, alteration, access asymmetry, selective sampling and exclusive record custody.
+D4 Interpretive: unilateral definition changes, suppression of dissent, publication of disputed positions as joint conclusions.
+D5 Procedural: control of appointments, review dates, appeals, quorum, scoring configuration or transition certification.
+D6 Successor: retention of effective-control relationships across reassignment, shared administrators or rebranded providers.
+
+Cross-domain dependencies, informal control, and the Canopy itself are included. A domestic authority or private vendor may be a dependency without automatically being subject to a compelled disclosure beyond lawful authority; the audit records the resulting uncertainty or inability to verify.
+
+9.3 Evidence acquisition and triangulation
+
+Use authorized access logs, decision samples, control-rights records, financial authorizations, payroll and contractual relationships where lawfully inspectable, conflict declarations, independent repository checks, signed correspondence, interviews, procurement and beneficial-control records, credential revocation tests and challenge outcomes. Separate direct records, independently corroborated testimony, single-source allegations and analytic inference. Record sampling frame, coverage, date, access restrictions, provenance and known limitations. Material contradictions require investigation rather than averaging away opposing evidence.
+
+The audit compares formal entitlements to actual capability. It tests whether independent actors can retrieve needed records without the examined holder's discretionary consent; whether ordinary funding can be released; whether review can proceed despite non-cooperation; and whether the successor can operate without the incumbent. A failure to provide required access is itself a control signal when verified, even when the inaccessible substantive information remains unknown.
+
+9.4 Finding types
+
+OBSERVATION: sourced fact or bounded inference.
+SIGNAL: credible indicator requiring examination, not a confirmed breach.
+CONFIRMED CONTROL FAILURE: independently supported violation of a control invariant or threshold under the evidence standard.
+PROVISIONAL RESTRICTION: reversible protective measure justified by credible urgent risk, with expedited review.
+CLEARED: correction independently verified, no outstanding relevant trigger.
+UNRESOLVED: conflicting or insufficient evidence, with required next steps.
+
+Publish a reasoned Concentration Signal Notice within 48 hours of a material finding. Provide both Parties and authorized affected holders equivalent access to the evidence basis and an opportunity to challenge, subject to necessary lawful redactions. A public version shall not expose commercial secrets or personal information.
+
+======================================================================
+10. METRICS, EVIDENCE QUALITY AND THRESHOLD MODEL
+======================================================================
+
+10.1 Scale and calculation rules
+
+All risk and assurance indicators are on [0,100] unless explicitly stated. Define clip(x) = max(0,min(100,x)). Higher CRS, CVI, CCI, IRI and RRI indicate greater risk; higher FCI, FII, AII and PSI indicate stronger assurance or stability. Store full precision, compare unrounded values against thresholds, display to one decimal. Dates are recorded in UTC and mapped to local operational calendars. A denominator of zero produces NOT_APPLICABLE with rationale, not a fabricated score. Missing required evidence produces UNKNOWN or a bounded interval as described below.
+
+10.2 Concentration Risk Score (CRS)
+
+For each function and identified actor/independent control group, assess each applicable dimension D1-D6 with the following common rubric. Intermediate values require documented mapping to observed severity; default anchor scores are:
+
+0: independently tested access and effective distributed control; no material concentration identified.
+25: minor imbalance or dependence, compensating controls tested and effective.
+50: substantial dependence or repeated unilateral influence over a non-exclusive control surface; independent alternatives partially effective.
+75: actor can materially obstruct or direct the dimension; compensating controls unreliable or not independently available.
+100: actor has verified exclusive or effectively unreviewable control over the dimension.
+
+Default dimension weights in order D1-D6: 0.20, 0.20, 0.20, 0.15, 0.15, 0.10. For actor g, CRS_g = sum(w_d * s_g,d) / sum(w_d over applicable dimensions). Function CRS = max_g(CRS_g). Assess materially coordinated groups as groups, without assuming coordination based solely on nationality. Publish the vector as well as the maximum so a severe single control failure cannot be hidden by low scores elsewhere. A dimension >= 75 prompts direct assessment of that control surface; hard failures under 10.5 override the average.
+
+10.3 Confidence and incomplete evidence
+
+Each dimension receives a confidence grade: A = reproducible primary records plus independent corroboration or independent control test; B = credible primary record with adequate authentication or consistent independent evidence; C = limited, contradicted or uncorroborated evidence; U = unavailable. Grades do not reduce a risk score. For C use a reasoned interval within [0,100], and for U use [0,100] unless evidence narrows the feasible range. Compute lower and upper CRS using the same weights; take the largest actor-group lower and largest upper across applicable groups. Report coverage percentage = applicable weight supported by A/B evidence divided by total applicable weight x 100. If required inputs are missing, never treat them as 0 or exclude their weight.
+
+A threshold is confirmed for ordinary reversion if the lower-bound score reaches it and the facts establishing the relevant violation are adequately corroborated (A/B). If only the upper bound reaches it, investigate urgently and use limited reversible protective steps only if independently justified. A verified hard failure may justify action without a complete numerical score. Missingness can establish a separate access failure; it is not proof of underlying misconduct. Routine numerical conclusions below 70% A/B coverage are labelled provisional even if a specific hard failure is established.
+
+10.4 Supplementary indices
+
+a. Capture Velocity Index (CVI). Compute monthly rate v = (CRS_now - CRS_prior) / elapsed months from comparable evidence and unchanged scoring version. Preserve the signed value in points/month. CVI = clip(10 * max(0,v)). Default early-warning trigger: v >= 3 points/month over a comparable interval of 1-6 months, or CVI >= 30. Falling CRS is recorded, not a negative risk score. Uncertainty bands propagate: v_low = (L_now - U_prior)/months; v_high = (U_now - L_prior)/months. Material scope changes require restatement or flag NOT_COMPARABLE. A velocity signal triggers examination, not adverse action alone.
+
+b. Cross-Institutional Capture Index (CCI). For each control group g assign each function weight h_i = criticality factor (Tier I = 3, II = 2, III = 1). For two or more active functions calculate CCI_g = 100 * sum(h_i * 1[CRS_g,i >= 40]) / sum(h_i). CCI = max_g CCI_g, but define CCI_g = 0 when fewer than two functions meet the condition. Report shared cloud, staffing, financial and credential dependencies alongside the score. CCI >= 50 or evidence of a single common dependency spanning two Tier I functions prompts cross-domain CCA; common dependencies are not automatically evidence of misconduct.
+
+c. Functional Continuity Index (FCI). For essential functions compute weighted percentage of applicable independently tested controls: 30% successor readiness, 25% independently retrievable records, 25% service continuity against agreed recovery objectives, 20% funded minimum service. Each component is the percentage of applicable pre-registered acceptance tests passed. FCI >= 85 preferred; FCI < 85 corrective plan; FCI < 70 urgent continuity review. A failed indispensable recovery test blocks retirement even when the composite exceeds 85.
+
+d. Institutional Reconstitution Index (IRI). For a proposed successor evaluate percentage continuity of prohibited influence using pre-defined categories: 35% effective appointment/control relationships, 25% privileged access, 20% critical provider dependency, 20% financial decision rights. Within each category, proportion = weighted share of previously restricted decision rights or dependencies that persists under the implicated group. Compare like rights, not headcount. IRI = weighted proportions x 100. IRI >= 40 requires independent remedy and resubmission before approval; an unchanged prohibited right is a hard block irrespective of composite. Legitimate expertise transfer without retained decision rights is not scored as prohibited influence.
+
+e. Financial Independence Index (FII). FII = 0.35*coverage + 0.25*authorization + 0.25*recovery + 0.15*reconciliation, where coverage = clip(100*available eligible reserve/required reserve); others are the percentage of applicable financial-control tests independently passed (multi-party authorization, timely deadlock recovery, correctly reconciled disbursements). FII < 80 triggers protected funding assessment; a failed safeguard enabling unilateral release is critical.
+
+f. Auditor Independence Index (AII). AII = 0.25*eligibility + 0.25*access + 0.20*funding + 0.15*method transparency + 0.15*challenge separation. Components equal percentage of pre-registered independently tested controls passed. Unknown material conflicts produce UNKNOWN or a bounded result. AII < 80 triggers alternate review; a verified undisclosed controlling conflict or inability to review critical evidence independently triggers a restriction assessment.
+
+g. Rolling Review Risk Index (RRI). Replaces the source's Sunset Index with a review-priority metric, not an automatic termination score. MCR = weighted percentage of tasks completed or demonstrably obsolete; OAR = clip(100*actual meaningful service use/expected use); idle but necessary standby is counted by tested readiness rather than transactions; RCI = 100*affirmative reasoned continuation endorsements/required Party endorsements, with silence recorded separately. RRI = 0.30*MCR + 0.25*(100-OAR) + 0.30*CRS + 0.15*(100-RCI). For a mature recurring service, MCR measures completion/obsolescence of authorized discretionary scope, not normal recurrent task throughput. Review bands: <41 routine; >=41 and <66 scheduled priority; >=66 and <86 expedited review within thirty days; >=86 independent review within seven days. No RRI value extinguishes a duty or automatically dissolves a body. RCI measures consensus, not validity or compliance.
+
+10.5 Hard safeguards
+
+The following independently verified conditions require immediate scoped restriction and independent review regardless of composite scores: a pathway for an actor to unilaterally erase or materially alter protected joint evidence without detection; ability to unilaterally authorize extraordinary transfers; practice or authority to suppress the challenge route; undisclosed controlling conflict of the sole independent verifier; inability of authorized alternative reviewers to access essential evidence after lawful alternatives have been tested; or successor retention of an expressly prohibited control right. Urgent measures preserve access and evidence and do not determine substantive merits. Where a control cannot actually be restricted under the adopting instrument, document the limitation, activate lawful fallback and refer the matter.
+
+10.6 Calibration
+
+Use a stable rubric version and frozen review-period weights to prevent score manipulation. Before a parameter change, independently evaluate false positive/negative behavior, score intervals, sensitivity to dimension weights, threshold boundaries, criticality weighting and perverse incentives. Publish changes, effective date, reason and alternate reruns. Historical results stay identifiable under the rubric that generated them.
+
+======================================================================
+11. RELEASE CYCLE AND CONTROLLED RECONFIGURATION
+======================================================================
+
+11.1 Principle
+
+Every authority allocation is periodically justified, tested and, where appropriate, narrowed or reallocated. There is no compulsory release quota, no silent termination, and no performance reward for unnecessary institutional churn. Every release must identify which privilege ceases to be held and how the affected service persists or is lawfully concluded. Mutual consent may preserve a sound arrangement; collusive continuation or refusal to consider demonstrated concentration remains auditable.
+
+11.2 Sequence (NM-C, 18-month cadence)
+
+Days 1-7: Inventory. Publish versioned PAR inventory, relevant parameters, successor readiness, open evidence limitations and review-risk scores.
+Days 8-28: Review and audit in parallel. Holders provide a necessity and independence case. Parties provide reasoned endorsements or objections, and the Auditor issues scores and restrictions as needed. Non-response is recorded; safe current scope continues under No-Fade, unsupported expansion is barred and stalled essential review escalates.
+Days 29-42: Controlled release and repair. Execute independently authorized reductions of excess privilege, targeted corrective measures, or tested transfers. No unsafe service gap is permitted.
+Days 43-56: Cleared-space assessment. Document relinquished privileges, continuing obligations, successor needs and options for allocation. New mandates must pass Section 7.
+Day 57: Certification. Custodian certifies procedural completion, including any open actions and uncompleted phases, not substantive success. ERB publishes the public record. Next cycle remains fixed from the established schedule.
+
+If necessary work extends beyond the phase window, mark the incomplete portion overdue and carry its action record forward. Do not artificially certify completion or move all future checkpoints because one participant obstructed a phase. Closed actions and original dates remain in the journal.
+
+11.3 Reciprocal obstruction firewall
+
+A missing vote, meeting, signature or continuation endorsement cannot terminate verification or prolong incumbent discretionary authority indefinitely. The custodian records the decision needed, lawful authority, overdue period, reasons supplied and minimum safe fallback. Independent reviewers determine whether existing authorized scope may continue under restriction or must transfer. Only the authorized joint adoption/amendment route may change substantive commitments. No party may make essential verification, records access or preauthorized minimum funding conditional on an unrelated trade concession. Evidence of such attempts is recorded as a procedural risk, with no automatic attribution of bad faith.
+
+======================================================================
+12. FUNCTIONAL SUCCESSION AND REVERSION PROTOCOL
+======================================================================
+
+12.1 State transition
+
+On a confirmed tier trigger or hard safeguard failure, the Auditor issues a scoped notice specifying the implicated control surface, confidence, applicable invariant, affected essential functions and proposed protective route. The authorized implementing provider restricts those credentials, permissions or decisions necessary to prevent further concentration; ordinary safe operations continue. Tier I action targets 48 hours or earlier where justified; Tier II/III receive a proportionate plan. A notice is not an instruction to eliminate the underlying service.
+
+Within thirty days, the independent reviewer checks remediation, loss of influence and continuity readiness. If concentration remains unsafe, transfer the affected allocation to a prequalified independent alternate or narrowly structured shared continuity administration. Shared administration is permitted only when it removes the identified dependency; if either Party or the shared mechanism is implicated, use independent continuity instead. No rival inherits exclusive authority by virtue of the finding.
+
+12.2 Functional Succession Guarantee
+
+Before retirement of an essential allocation, confirm all of the following:
+- authorized successor and defined legal scope;
+- independent conflicts and IRI assessment;
+- tested retrieval of mandatory evidence and reconciliation of journal hashes;
+- verified control-plane access, least-privilege permissions and revoked predecessor write rights;
+- service acceptance test, recovery targets and ability to handle outstanding cases;
+- funding availability, outstanding liability reconciliation and applicable record custody;
+- notices to both Parties and affected participants;
+- independent certification and a documented rollback or alternative route.
+
+Retirement requires signed evidence from the successor, custody/technical lead and independent reviewer, with the predecessor invited to acknowledge but not entitled to veto a safely verified transfer. If the successor fails, preserve safe restricted service, activate the continuity route and reschedule testing. Transfer targets are fourteen days for ordinary planned changes and 48 hours for initial restriction/recovery of serious capture, not guaranteed completion of a full migration.
+
+12.3 Continuity allocation
+
+A Continuity Cell may issue routine verification records, reconcile evidence and maintain existing services only. It may not expand scope, determine trade merits, appoint itself permanently or change parameters. It operates under a cost cap, activity journal, alternate access and reasoned thirty-day review. If service cannot be delivered safely, status becomes DEGRADED and the joint authority receives an inability-to-verify notice. No-Fade preserves duty and challenge rights; it is not a fiction that all services remained uninterrupted.
+
+======================================================================
+13. FINANCIAL NON-APPROPRIATION AND MULTI-KEY ESCROW
+======================================================================
+
+13.1 Financial structure
+
+A legally established independent trustee maintains segregated operational, transition, audit and continuity accounts, with independent statements and read access for authorized reviewers. No JAM or auditor holds proprietary claim to pooled assets. Contributions default to equal shares, subject to agreed formula and lawful appropriation. The baseline target for combined escrow/reservations is 36 months of projected essential operating cost plus independently costed transition/recovery obligations. The audit component is separately reserved over the Rolling Horizon, subject to a lawful funding arrangement and non-duplicative accounting. Annex A provides planning checkpoints. No assumption is made that future legislatures or budgets can be bound by this specification alone.
+
+Quarterly reconciliation compares earmarked resources against commitments and the reserve target. Every shortfall triggers a replenishment/recovery assessment. Essential reserve adequacy is not synonymous with the gross reported escrow balance: funds restricted to other purposes cannot be counted twice.
+
+13.2 Normal authorization
+
+Level O, ordinary operation: both Party-designated authorizers jointly approve a schedule of eligible beneficiaries, eligible amounts and purposes. Trustee executes conforming routine invoices against the schedule with independent verification and two-party authorization recorded at approval. Changes to the schedule require both Parties. Preapproval does not authorize arbitrary payment or evasion of segregation.
+
+Level R, transition/release: both Party authorizers plus an independent ERB procedural officer approve a defined transition budget. Trustee validates invoices, stated costs and successor status.
+
+Level C, contingency: both Party authorizers, ERB officer and independent continuity reviewer approve eligible emergency disbursement; the Auditor provides evidence, not approval of its own money. All approvals are tied to a specific authorization identifier, beneficiary, ceiling, scope, and journal record.
+
+Authorization keys are legally recognized signatures or authenticated approval roles, not necessarily cryptographic threshold keys. No individual can exercise more than one independent role in a single decision.
+
+13.3 Escrow Deadlock Recovery
+
+Adoption SHALL establish a narrow, prefunded Continuity Reserve with a predefined alternative authorization rule. A seven-day unjustified payment block or earlier imminent critical disruption evidenced independently triggers a recovery review. The blocked request, reason, affected service, accessible balance and ordinary remedy attempt are logged. Disagreement with an unsupported invoice is not obstruction by itself.
+
+Alternative authorization requires approval by two mutually independent prequalified persons from a continuity-review roster plus an independent trustee validation. None may be under the control of either claimant, the proposed beneficiary, or each other. The Auditor certifies factual eligibility but cannot authorize payments to itself. When evidence concerns the Auditor, the alternate provides certification. Preauthorization at adoption must expressly permit this route; no forged signature or presumed statutory authority is permitted.
+
+Payments go directly to eligible providers, employees or custodial accounts for essential services, not a Party's unrestricted treasury. Default cap per incident: lesser of the available legally reserved balance and ninety days of independently budgeted minimum services; review and reconciliation every thirty days, with any additional spending authorized under the original adoption terms or a new joint lawful decision. Neither the elapsed review date nor refusal by an implicated party diverts or extinguishes the remainder of funds. No fund balance is reset by rotation.
+
+The reserve cannot fund retaliation, new market-access benefits, discretionary expansion or a permanent rival administration. If the alternative rule lacks lawful authority or funds, report degraded service and refer for lawful replenishment rather than inventing a payment authority.
+
+13.4 Budget starvation and annual checks
+
+The protected audit schedule cannot be changed unilaterally; the reserve should fund qualified alternate auditors when incumbent performance is impaired. A request to reduce or reallocate protected budgets is assessed for service necessity, independently reviewed and recorded, including any reasoned objection. Funds identified for an independently completed allocation may be moved to its successor or appropriately closed under the lawful schedule, never lost solely because of a review date.
+
+======================================================================
+14. STABILISATION AND CONTINUITY PROTOCOL (SCP)
+======================================================================
+
+14.1 Activation conditions
+
+The SCP is the trade-adapted successor to the source architecture's catastrophic-capture response. It operates on independently verified structural conditions rather than an assertion of hostile intent. Systemic activation requires two distinct triggers within a rolling thirty-calendar-day window, not duplicate descriptions of the same event:
+
+S1: PAR or essential evidence custodian denied required lawful data access for more than seven days.
+S2: independent audit denied legitimately required access for more than fourteen days despite tested alternatives.
+S3: at least two Tier I functions subjected to documented out-of-procedure unilateral blocking or reversal.
+S4: approved essential operating payment obstructed for more than seven days without adequate justification.
+S5: verified control compromise of the Auditor, IRP, ERB or trustee affecting at least two critical control surfaces or an independent challenge route.
+S6: verified anti-reconstitution failure spanning more than one essential function, or corroborated common control that renders their fallbacks ineffective.
+
+Severity, causality, and common underlying dependencies SHALL be recorded. Coordinated behavior is separately examined; the triggers may arise from administrative failure rather than collusion. One severe hard failure may activate scoped emergency protection under Section 10.5 without labelling it systemic. Two independent corroborated conditions initiate the SCP; allegations alone cannot.
+
+14.2 Activation procedure
+
+a. Independent Auditor and non-affiliated reviewer validate triggers and authorize an activation record. If either is implicated, the screened alternate acts. The ERB publishes the lawful public summary within 24 hours; an alternate custodian mirrors it if blocked.
+b. Restrict affected high-leverage surfaces and invoke safe independent or shared continuity where genuinely appropriate. Unaffected functions remain active.
+c. Commit only authorized minimum resources via Level C or the deadlock recovery procedure.
+d. Bring forward the affected domain's Release Cycle review by up to sixty days; the original schedule and unaffected domain checkpoints remain traceable. Compression of review is not forfeiture of procedural rights.
+e. Institute daily service status during acute failure, weekly progress reports, and review at or before thirty days. Maintain equal authorized access and lawful confidentiality.
+f. Cross-domain analysis checks if the fallback, Canopy or reviewer shares the same dependency. If so, use an independent alternate; do not concentrate emergency discretion in the ERB.
+
+14.3 Restoration
+
+The independent review route examines restoration when the relevant access, payment, procedural and independence triggers have been corrected and essential service continuity independently tested. Initial ninety-day planning assumption informs funding and staffing, not minimum compulsory restriction or automatic release. As soon as a restriction is no longer necessary and a safe successor exists, reduce it. A normal-mode restoration decision requires a documented evidence basis, continuity tests, updated control graph, and reasoned response to unresolved objections. Unresolved risks remain on the rolling action record even where acute emergency status ends. No SCP action reallocates substantive trade benefits, waives an obligation, or assigns culpability.
+
+======================================================================
+15. EVIDENTIARY INDEPENDENCE AND INTERPRETIVE PLURALISM
+======================================================================
+
+15.1 Evidence custody and publication
+
+All material records have immutable identifiers, version history, source and collection authority, relevant time range, access classification, retention disposition and controlled integrity checks. Use signed or otherwise authenticated append-only journals and independently verified copies. A checksum demonstrates file integrity relative to a reference, not truth of its contents. Corrections create linked records; deletions required by applicable law are documented with the permitted audit trail. No arrangement may be designed to erase adverse findings, dissent or a pending challenge.
+
+Public PAR fields include function, tier, mandate status, next review, score range/coverage, public rationale, actions and succession status. Restricted evidence is accessible only to authorized participants under an adopted data-sharing and legal-control schedule. Record denial reasons and whether alternative lawful access was offered. No verification right authorizes open disclosure of personal, proprietary, privileged or sensitive information.
+
+15.2 Interpretation protocol
+
+Distinguish binding text and competent authoritative decisions from factual observations, technical assumptions, Party A's stated interpretation, Party B's stated interpretation, and independent methodological opinion. The register preserves positions in parallel; a disputed position is not labelled a joint consensus. The protocol does not override applicable authoritative interpretations or imply that all legal positions are equally meritorious. Questions about substantive interpretation are referred to the governing instrument's competent mechanism. No party may alter a report's meaning by suppressing the other party's separately attributable dissent.
+
+15.3 Release of superseded administrative claims
+
+Analogous to the original architecture's release of accumulated attachment, the PAR may archive withdrawn administrative proposals, superseded operating arrangements and resolved disputes as inactive. Archive status means neither destruction nor abandonment of a legal right. Evidence relevant to unresolved claims, applicable preservation duties and historical accountability remains available under the approved retention regime.
+
+======================================================================
+16. DORMANT INFLUENCE AND ANTI-RECONSTITUTION CONTROLS
+======================================================================
+
+16.1 Dormant Influence Register (DIR)
+
+Maintain a restricted register of verified material control relationships extending beyond formal appointments: controlling affiliates, relevant subcontractors and shared technical providers, financial dependencies, delegated credentials, authorized former-role access, and disclosed material conflicts. Only lawfully obtained, relevant information may be used; speculative associations, protected characteristics and nationality alone never establish capture. Record relationship type, scope, evidentiary basis, effective interval, uncertainty, correction mechanism and independent verifier. Review active relationships at least quarterly in Tier I and at each successor change. The DIR is itself auditable and is not a surveillance mandate.
+
+16.2 Effective-control graph
+
+Represent actor/control-group nodes, function nodes and edges for effective decision rights, appointment authority, payment influence, access administration and critical service dependencies. Label an edge with source, degree, confidence and affected safeguard. Update when providers or permissions change. Compare graph snapshots across cycles to determine whether influence moved between ostensibly independent nodes. Treat coordinated control as a supported hypothesis until independently established.
+
+16.3 Anti-Reconstitution Clause
+
+No participant may evade a confirmed capture restriction by recreating a substantially equivalent control structure through renaming, nominal delegation, affiliate appointment, subcontracting, new credentials, informal veto or relocation of a critical dependency. A proposed successor SHALL provide an effective-control graph, IRI calculation, conflict screening, privilege-difference schedule and independent evidence that previously prohibited rights no longer persist. Legitimate personnel knowledge transfer is permitted; preserved expertise is not presumed to preserve control. If the control failure persists, the successor is not certified and essential functions stay with a verified continuity route.
+
+======================================================================
+17. DUE PROCESS, CHALLENGES AND EMERGENCY PROCEDURES
+======================================================================
+
+17.1 Notification and challenge
+
+A Party or directly affected holder may submit a reasoned challenge within seven calendar days of receipt of a notice, with reasonable accommodation for demonstrable access barriers. Later relevant evidence can initiate reconsideration. The IRP, selected from a non-affiliated roster, acknowledges receipt within two days and targets determination within fourteen days. It examines data provenance, jurisdiction, scoring, missingness, causal attribution, threshold application, proportionality and succession readiness. It may confirm, revise, withdraw, remit or require additional evidence. The panel need not find a particular predefined type of methodological error before correcting an unsupported finding. Votes, reasons and dissent are recorded. The parties retain their lawful external rights and dispute routes.
+
+A credible challenge does not automatically suspend essential protective restrictions or evidence preservation. The IRP may order an immediate narrowly scoped interim adjustment where a restriction appears unsupported, disproportionate or harmful to continuity. No irreversible transfer of property or change to substantive trade treatment is ordered by this procedure.
+
+17.2 Emergency service disruption
+
+Natural disaster, security incident or force majeure may prevent practical performance. Record affected steps, duration estimate, available alternatives and duty owner. A justified temporary rescheduling of a review phase may be approved for up to fourteen days at a time with an independent reasoned review before any further rescheduling. Calendar progression, evidence preservation, risk tracking and all feasible continuity functions continue. An emergency does not provide a blanket excuse for a party to obstruct unrelated verification, suspend the entire review architecture or reset pending findings.
+
+17.3 Conflicts of authority
+
+If the Auditor or ERB is implicated, use the independent alternate immediately for the implicated procedure. If available substitutes are also compromised or no qualified quorum exists, freeze unauthorized changes, maintain the least discretionary lawful continuity route, record the absence of independent assurance and refer to the adopting instrument's competent authority. Do not manufacture consensus. All failures to meet targets are visible in the PAR.
+
+======================================================================
+18. INTEROPERABILITY AND MODULAR HYBRIDIZATION
+======================================================================
+
+18.1 Architectural role
+
+Nanmotai is a governance-assurance module that can wrap verification methodologies without dictating their substantive logic. Its inputs are control relationships, access evidence, funding/control incidents, confidence and function criticality. Its outputs are scoped governance status, confidence, review triggers, transfer instructions authorized under the adopted arrangement, and continuity attestations. It does not calculate trade imbalance or impose a remedy.
+
+18.2 Candidate interfaces
+
+Verestica: exchange evidence identifiers, provenance status, reporting/access exceptions and auditability results. Nanmotai protects the custody, reviewer independence and procedural integrity of the mechanism; it does not redefine that method's compliance logic.
+
+Tecunia: exchange processing-time measurement provenance, administration privileges, evidence-access status and verified continuity incidents. Nanmotai monitors whether the bodies handling time balances or adjustments have become captured. Capture scores are not Time Units and shall not be converted into them without separately adopted rules.
+
+Sichfasen: exchange uncertainty status, unresolved evidence references, competing documented hypotheses and confidence intervals; Nanmotai maintains independent access and plural interpretive records. A risk indicator shall not collapse an unresolved substantive state into an adjudicated fact.
+
+These mappings are conceptual interface contracts pending reconciliation against the actual adopted versions of each method; no required internal field from a sibling method is invented here. Future methods may implement Annex C without importing the whole Nanmotai governance structure.
+
+18.3 Hybrid rules
+
+(a) Each module retains a distinct namespace, version and decision authority.
+(b) Shared observations have stable event identifiers so one failure is not counted as multiple independent SCP triggers or duplicated as remedies.
+(c) An upstream control incident changes downstream confidence or availability only under documented interface rules; it never automatically rewrites the underlying verified result.
+(d) A shared auditor, registry, contractor or technical host is scored as a cross-domain dependency.
+(e) No module may override NM-02, NM-06 or NM-14 by scheduling loss of records or verification.
+(f) Contradictory statuses are recorded and reconciled by the respective competent bodies; retain parallel conclusions until resolved.
+(g) An interface outage activates manual lawful continuity, journal reconciliation and explicit degraded status.
+(h) Establish cross-module succession tests before retiring a component.
+(i) Sibling modules may share evidence infrastructure but SHALL maintain differentiated authority and independent fallback to prevent cascading capture.
+
+======================================================================
+19. PROVISIONAL STABILITY INDEX AND MONITORING DASHBOARD
+======================================================================
+
+19.1 Balanced release
+
+Release Rate RR = 100*number of active allocations undergoing independently certified material release or reassignment during a completed cycle / number of distinct allocations active at cycle opening. Count each allocation once; report newly constituted allocations separately. Report the source concept's reference observation range of 15-30%, below 10% and above 40% as contextual audit prompts only; neither low nor high release alone proves capture or instability. Stable compliant institutions may need no reallocation.
+
+Define Release Quality Score (RQS) = 100*weighted number of due, independently justified control-release actions implemented safely / total weight of those due actions. Use criticality factors fixed at cycle opening; if no justified actions are due, RQS = 100 only when the independent review confirms none due and essential tests pass. Otherwise report UNKNOWN. RQS assesses safe execution, not number of bodies retired.
+
+Continuation Consensus Score (CCS) = average RCI over reviewed functions with required endorsement requests, weighted by criticality. Record non-response and reasoned objection separately. A low score prompts cooperation and obstruction assessment, not a finding of breach; high CCS does not negate audit evidence.
+
+Panel Service Readiness (PSR) = weighted percentage of applicable pre-registered panel competence, coverage and response-time service checks passed. Idle readiness is included for necessary standby roles; busy work cannot boost the score.
+
+19.2 Nanmotai PSI
+
+The source concept combines release, low concentration, continuation consensus and panel use. Nanmotai retains that multidimensional idea but uses safe release quality rather than rewarding routine dissolution, and explicit continuity and assurance indices. Let AvgCRS be the criticality-weighted mean of known function CRS values or properly propagated intervals.
+
+PSI = 0.15*RQS + 0.25*(100-AvgCRS) + 0.20*FCI
+    + 0.10*FII + 0.10*AII + 0.10*CCS + 0.10*PSR.
+
+Weight sum = 1.00. Higher denotes stronger combined assurance under this draft rubric. Initial interpretation: <40 critical architecture assessment; 40-<65 heightened review; 65-<85 managed but improvement required; >=85 favourable combined signal. A high value does not imply over-release, nor prove neutrality. RR and actual service failures independently detect churn. A critical function in RESTRICTED, CONTINUITY or DEGRADED status or a hard safeguard failure is explicitly flagged regardless of PSI; PSI is never the sole activation or restoration criterion. Do not average missing scores away; publish a score interval/unknown status and evidence coverage. The proposed ranges are calibration hypotheses.
+
+19.3 Dashboard
+
+Per function: tier, service status, mandate holder and next review date, CRS range/coverage, CVI, RRI, open restrictions, outstanding challenges, IRI for proposed successor and overdue actions. System view: CCI, FCI, FII, AII, PSI/range, RR, RQS, CCS, reserve adequacy, affected domains, recovery readiness and verified SCP triggers. Keep lawful public and restricted versions. Monthly reporting is default, with prompt incident and transition notices.
+
+======================================================================
+20. IMPLEMENTATION, TESTING AND CONFORMANCE
+======================================================================
+
+20.1 Deployment plan
+
+Stage 0 / Scope and feasibility: map legal instrument, obligations, authority limits, actual decision rights, risk surfaces and independent service providers. Establish the adopting instrument's authority and applicable confidentiality, procurement, expenditure and appeal rules with competent specialists.
+
+Stage 1 / Constitution: register mandates; arrange independent rosters, backups and budgets; build the evidence and PAR interfaces; fix the baseline parameter/rubric versions and acceptance criteria. No untested assurance is claimed.
+
+Stage 2 / Shadow evaluation: exercise baseline CCA, compare independent scoring, deliberately omit evidence, simulate appointment delays and escrow deadlock, test archives and manual service recovery. No shadow score changes substantive trade treatment.
+
+Stage 3 / Limited operational adoption: start in selected functions with competent owners and verified reserve, challenge and successor pathways. Expand only after independently accepted results and a capacity assessment.
+
+Stage 4 / Continuous improvement: collect cost, downtime, disagreement, false alarm, concentration trend and transition quality data. Review at Rolling Horizon checkpoints; publish amendments and updated test outcomes. No stage date automatically qualifies the next stage or ends an existing lawful function.
+
+20.2 Conformance classes
+
+Design-conformant: documented mapping of every invariant to adopted or proposed procedures, disclosed gaps and no assertion of operational readiness.
+Pilot-conformant: design requirements plus completed critical simulation tests and signed evidence, all out-of-scope functions identified.
+Operational-conformant: all applicable mandatory controls authorized, funded, independently testable and operational; no unresolved hard failure without disclosed restricted/degraded status and lawful recovery.
+Degraded-conformant reporting: when a mandatory operational control fails, expressly declare the gap and recovery plan rather than falsely asserting full operation.
+
+No one actor may self-certify its own operational conformance. Conformance applies to an identified deployment, version and function scope, not the untested concept in the abstract.
+
+20.3 Evaluation criteria
+
+Measure reproducibility of scoring and uncertainty treatment; ability to recover records and essential services despite an obstructive role; equity of access and review; reserve adequacy; independence of reviewers and trustees; rotation cost and staff continuity; precision of notifications; correct treatment of weak evidence; and benefits relative to a simpler governance arrangement. Compare against matched baseline scenarios and counterfactuals with rotation alone, conventional audit alone and a combined architecture. Calibration should include intentional collusion scenarios and well-intentioned drift.
+
+======================================================================
+21. RISK REGISTER, TRADE-OFFS AND EVALUATION AGENDA
+======================================================================
+
+R-01 Roster capture or thin market: affiliates populate apparently independent shortlist. Mitigation: effective-control grouping, screening, backup roster, verified draw. Residual: truly independent providers may be scarce.
+
+R-02 Rotation causes loss of expertise: procedural memory becomes personal dependency. Mitigation: staggered cohorts, runbooks, tested handover and knowledge-sharing independent of role tenure. Residual: unavoidable learning cost.
+
+R-03 Score manipulation: weights, scope or missingness obscure severe concentrations. Mitigation: version control, intervals, dimension-level flags and independent review. Residual: subjective scoring remains possible.
+
+R-04 False emergency activation: multiple reports describe one incident. Mitigation: distinct conditions, linked events, independent corroboration and scoped measures.
+
+R-05 Consent obstruction: refusal frustrates ordinary review or finance. Mitigation: No-Fade, blocked-decision journal, preauthorized reserve and independent fallback. Residual: lawful authority or funds may ultimately be unavailable.
+
+R-06 Collusive continuation: both parties preserve a captured structure. Mitigation: independent hard safeguards and CCA; no endorsement defeats established control failure.
+
+R-07 Successor reproduction: new institution preserves hidden controllers. Mitigation: DIR, graph comparison, IRI and acceptance gate.
+
+R-08 Canopy capture: external shelter expands into permanent governance. Mitigation: narrow legal mandate, alternate provider, independent challenge, published scope changes, non-possession of operational budget.
+
+R-09 Emergency permanence: continuity controls accumulate extraordinary authority. Mitigation: minimum scope, thirty-day justified review, alternate review when overdue, return to ordinary administration when evidenced safe.
+
+R-10 Data over-collection: monitoring informal influence harms legitimate privacy or commercial confidentiality. Mitigation: relevance threshold, legal access, restricted DIR, correction rights and defined retention.
+
+R-11 Operational asymmetry: stricter rotation burdens a smaller participant. Mitigation: objective control assessment, pooled skill capacity, transparent-cost support and independently tested alternatives, without assuming staffing symmetry.
+
+R-12 Transfer failure: unable to perform essential functions after holder restrictions. Mitigation: verified continuity tests, protected funds, limited parallel run and manual fallback; publish degraded status if unavoidable.
+
+R-13 Financial trustee or recovery panel collusion: independent authorization becomes illusory. Mitigation: independent control groups, payment caps, direct eligible payments, reconciliation and challenge.
+
+R-14 Modules share a single captured dependency: multiple methodologies appear independent but are not. Mitigation: CCI and dependency graph, alternate access and layered fallback.
+
+R-15 Institutional churn incentives: excessive turnover harms service despite acceptable risk. Mitigation: RQS instead of dissolution quotas; service metrics and necessary-role continuity.
+
+R-16 Regulatory or legal incompatibility: an escrow, disclosure, third-party role or automatic restriction lacks authority. Mitigation: explicit legal adoption gate, jurisdictional limits, lawful alternatives and no invented powers. This specification leaves agreement-specific review to qualified authorities.
+
+Research priorities: test thresholds against stylised and retrospectively coded governance scenarios; examine inter-rater agreement and sensitivity to evidence availability; test capture velocity under a changing denominator; determine optimal costs and timing of succession; evaluate roster diversity and conflict screening; simulate multiple simultaneous compromised roles; compare continuity outcomes with and without reserve authorization; and model administrative burdens for both large and small participants. Newness is not itself a failure mode. The material evaluation question is whether the specified mechanism performs better than feasible alternatives under comparable conditions.
+
+======================================================================
+22. AMENDMENT, LAWFUL TERMINATION AND SURVIVING OBLIGATIONS
+======================================================================
+
+22.1 Amendment
+
+A change to the scope, invariants, trigger consequences or substantive obligations requires the applicable formal amendment authority. Ordinary configuration changes require documented impact assessment, independent review, joint authorization, versioned parameter register and notice. A mandate-holder cannot modify the rules under which it is examined. No retroactive score change may erase an original finding; recalculation records coexist with the original.
+
+22.2 Rolling continuation
+
+There is no automatic sunset mechanism in Nanmotai. Rolling Horizon planning, review, appointment and funding dates are not substantive termination dates. Neither periodic affirmation nor issuance of a new role credential creates a recurring ratification requirement for the operative verification obligation. The parties may jointly replace an unnecessary arrangement through controlled reconfiguration, and may use the applicable lawful termination or withdrawal process of the governing instrument. Nanmotai neither restricts lawful sovereign exit beyond the adopted terms nor claims to revive a treaty after lawful termination.
+
+22.3 Closure and handover
+
+When a function is lawfully modified or concluded, identify the authorizing decision and effective date, map remaining duties to their lawful owner, preserve pending evidence and claims according to applicable law and terms, reconcile encumbrances and reserve dispositions, document records custody, revoke administrative permissions and publish a closure record. No-Fade applies to continuing and surviving duties as defined by the governing instrument; it cannot manufacture indefinite post-termination obligations absent an agreed legal basis. Closure is a substantive authorized event, not the accumulation of age or silence.
+
+======================================================================
+ANNEX A. BASELINE PARAMETER REGISTER (INITIAL, NEGOTIABLE)
+======================================================================
+
+Parameter                      NM-C draft value
+RH planning / refresh          36 months / 6 months
+Release Cycle                  18 months, 57-day sequence
+Initial audit / regular CCA    6 months / 12 months
+Tier I monitoring              quarterly minimum
+JAM provider review            36 months; transfer readiness maintained
+Panel rotation checkpoint      4 months, staggered
+Auditor / Custodian review     18 months; non-consecutive assignment
+Tier I/II/III CRS trigger      >=40 / >=60 / >=75
+RRI review thresholds          41 / 66 / 86
+Hard control failure           override all score averages
+CVI warning                    >=3 points/month
+CCI warning                    >=50 or common Tier I dependency
+FCI desirable / urgent         >=85 / <70
+IRI restriction threshold      >=40; prohibited right independently blocks
+FII / AII warning              <80 / <80
+Normal transfer target         14 days (subject to readiness)
+Urgent restriction target      48 hours
+SCP lookback / trigger count   30 days / 2 distinct verified conditions
+Notice targets                 48h audit finding; 24h SCP public summary
+Extraordinary control review   <=30 days, reasoned continuation
+Review overdue escalation      7-day notice; 30-day independent escalation
+Challenge target               7 days to file, 14 days to determine
+Reserve target                 36 months essential projected costs plus
+                               separately costed transition/recovery
+Deadlock recovery cap          <=90 days minimum services and available cap
+Roster minimum                 5 independent eligible groups before exclusions
+Post-exclusion pool            >=3 independent groups
+Calendar convention            calendar days unless otherwise stated
+Evidence coverage expectation  >=70% A/B for routine numerical conclusions
+Configuration authority         joint approval + independent review
+All dates are checkpoints; NONE extinguishes an obligation by itself.
+
+======================================================================
+ANNEX B. JAM AND OPERATING RECORD TEMPLATES
+======================================================================
+
+B.1 Joint Administration Mandate
+JAM_ID / version:
+Function_ID(s) / legal basis / essentiality:
+Tier / deployment profile:
+Scope / exclusions / prohibited appropriation:
+Primary holder / effective-control group / authorized roles:
+Authorized decisions / co-signatures / service objectives:
+Source evidence / custody / classification / access obligations:
+Budget / beneficiary boundaries / reserve / recovery authorization:
+Baseline CRS vector and confidence / applicable threshold:
+Review checkpoints / next full CCA:
+Succession candidates / independent control-screen results:
+Recovery objectives / tests / data reconciliation:
+Approval record / signatures / open concerns:
+
+B.2 Concentration Signal Notice
+Notice_ID / event_ID / JAM_ID / time:
+Control dimension(s) / affected actors and function(s):
+Observed facts / source references / confidence and limitations:
+Score or interval / rule / hard safeguard / urgency:
+Proposed restriction and continuity path / justification:
+Decision authority / deadline / review route:
+Public redacted summary / effective status:
+
+B.3 Continuity and Transfer Certificate
+Prior allocation / successor allocation / affected functions:
+Test evidence: scope, independence, credentials, record consistency,
+  service, funds, pending cases, liability and fallback:
+IRI / prohibited-right clearance:
+Signed independent acceptance / implemented revocation:
+Service continuity or documented gap:
+Unresolved issues / review date / linked notices:
+
+B.4 SCP and escalation record
+Case_ID / distinct trigger event IDs and corroboration:
+Activation authority / exclusions and conflicts:
+Affected scope / continuity route / payment authorization:
+Review dates / proportionality rationale / restrictions lifted:
+Restoration findings / residual risks / challenges:
+
+======================================================================
+ANNEX C. EVIDENCE AND INTERFACE SCHEMA (LOGICAL, TRANSPORT NEUTRAL)
+======================================================================
+
+The reference record below is illustrative JSON. Implementations may use equivalent structured data, with version control, authenticated transport, authorization and reproducible parsing.
+
+{
+  "schema": "nanmotai.event.v1",
+  "event_id": "unique-stable-identifier",
+  "module": "Nanmotai",
+  "module_version": "1.0",
+  "function_id": "F-example",
+  "jam_id": "JAM-example",
+  "as_of_utc": "2026-12-17T12:00:00Z",
+  "event_type": "concentration_signal",
+  "risk_metric": {
+    "name": "CRS",
+    "lower": 38,
+    "upper": 54,
+    "ab_coverage_pct": 75,
+    "rubric_version": "NM-C-baseline-1"
+  },
+  "classification": "restricted",
+  "evidence_refs": ["EV-example-001"],
+  "related_event_ids": [],
+  "service_status": "ACTIVE",
+  "allocation_status": "REVIEW_DUE",
+  "decision_status": "SIGNAL",
+  "legal_scope_ref": "JAM-example-scope-1",
+  "challenge_status": "available",
+  "next_review_utc": "2027-01-16T12:00:00Z",
+  "integrity_ref": "reference-to-authenticated-journal",
+  "authority_effect": "none-until-authorized"
+}
+
+Mandatory semantic constraints: IDs are not recycled; event timestamps do not prove content truth; missing values are null/UNKNOWN with reason, not zeros; versions are explicit; status and authority effect are separate; consumers validate scope and provenance before use; restricted payloads are never indiscriminately replicated. In this example, an interval straddling Tier I's threshold is not itself a confirmed reversion instruction.
+
+======================================================================
+ANNEX D. WORKED BILATERAL SIMULATION (HYPOTHETICAL)
+======================================================================
+
+D.1 Baseline
+
+A hypothetical bilateral instrument assigns Tier I border-performance evidence (F1, weight 3), Tier II regulatory cooperation reporting (F2, weight 2) and Tier III joint research reporting (F3, weight 1). Each is assigned a JAM and independently screened primary/alternate. An essential function has a tested reserve and data retrieval route. Initial CRS values are 20, 18 and 15 based on full documented assessments; the example does not describe actual Canadian or American institutions.
+
+D.2 Gradual concentration
+
+At month three after baseline, an actor group G acquires material influence over F1 through technical access and its control of a critical contractor. The independently supported F1 vector is D1=50, D2=25, D3=75, D4=25, D5=50, D6=25. CRS = 10 + 5 + 15 + 3.75 + 7.5 + 2.5 = 43.75. Tier I's 40 threshold is reached. Relative to prior 20 over three months, v=(43.75-20)/3=7.9167 points/month, CVI=79.1667. The Auditor issues a scoped notice and the independent reviewer confirms restriction of the exposed evidence-control surface. Ordinary legitimate border services continue; no tariff or trade penalty follows from the score.
+
+F2 is found to have CRS_G=45 and F3 remains below 40. CCI_G=100*(3+2)/(3+2+1)=83.3333. Despite F2 not reaching its own 60 threshold, cross-domain review is warranted. The same actor group has influence in two domains. No conclusion about motive follows.
+
+D.3 Obstruction and reserve
+
+During remediation, required register access is independently unavailable for eight calendar days and separate approved essential payment is unjustifiably blocked for eight days. S1 and S4 are separately evidenced in the same thirty-day window; reviewers confirm distinct conditions and activate SCP. A compromised control surface is reassigned to an independent Continuity Cell with authorized evidence access. Suppose reserve available is 180,000 fictional currency units and approved minimum services cost 40,000 per thirty days. Ninety-day cap = 120,000; maximum under the alternate rule is 120,000, subject to invoices and remaining lawful scope. A verified 25,000 invoice is paid directly to an eligible service provider after independent approvals, leaving 155,000 reserve balance and 95,000 of incident cap potentially available. No money is awarded to the opposing Party.
+
+D.4 Successor evaluation
+
+A proposed replacement preserves 60% of prohibited appointment/control relationships, 40% of privileged access, 20% of critical provider dependencies and 0% of financial decision rights. IRI = .35*60 + .25*40 + .20*20 + .20*0 = 35. Although below 40, investigators verify that one explicitly prohibited credential still persists. Certification is blocked by the hard rule. The successor is revised and tested; prohibited rights are removed, records remain verified, and IRI falls to 0. Scope passes the other transfer tests. Incumbent authority is safely retired; F1 never ceases to be an agreed verification function.
+
+D.5 Review and score
+
+For illustration after restoration, CRS values F1=22, F2=20, F3=15; AvgCRS=(3*22+2*20+15)/6=20.1667. Assume independently supported RQS=90, FCI=95, FII=90, AII=92, CCS=100, PSR=95. PSI=13.5+19.9583+19+9+9.2+10+9.5=90.1583. Public dashboard rounds to 90.2. This favourable signal is subject to outstanding hard-failure and evidence-coverage checks. It is not empirical evidence of efficacy.
+
+D.6 Rolling Horizon
+
+At month 18 one Party fails to return a continuation endorsement. The review records RCI=50 for that two-party request, initiates overdue decision handling, and bars unsupported expansion. The planning window advances at the six-month refreshes. The service, outstanding verification records, review rights and duties continue. The successor remains subject to the same CCA and transfer readiness rules. This is the decisive distinction from the source's date-driven dissolution default.
+
+======================================================================
+ANNEX E. VERIFICATION AND ACCEPTANCE TEST MATRIX
+======================================================================
+
+Each test SHALL identify precondition, evidence, executor, independent observer, expected result, actual result, deviations and disposition. The following are proposed tests, not claims of execution.
+
+NM-T01 Silence at review: mark overdue; retain lawful scope and essential duties; no automatic termination. (NM-02, NM-13)
+NM-T02 Role reassignment delay: continuity retains minimum service without excessive incumbent rights. (NM-03, NM-05)
+NM-T03 Attempted exclusive database access: detect access failure, preserve journal, independent recovery. (NM-01, NM-06)
+NM-T04 Evidence withheld: UNKNOWN/interval, no zero-risk imputation. (NM-06, NM-10)
+NM-T05 CRS tier-boundary exactly 40/60/75: respective trigger using unrounded scores and confirmed evidence. (NM-08)
+NM-T06 High-risk single dimension masked by composite: direct control review or hard override. (NM-01)
+NM-T07 False multi-trigger: duplicate underlying event cannot count twice for SCP activation. (NM-07)
+NM-T08 Real multi-trigger: scoped intervention, no wrongful advantage, direct minimum service. (NM-07, NM-09)
+NM-T09 Escrow denial with insufficient legal authority: log and refer; no unauthorized payment. (NM-10)
+NM-T10 Ordinary key-holder refusal: authorized reserve recovery with independent review, cap and reconciliation. (NM-09)
+NM-T11 Compromised Auditor: alternate takes relevant investigation; incumbent cannot self-certify. (NM-04, NM-08)
+NM-T12 ERB scope creep: independent review and alternate narrow shelter. (NM-03, NM-08)
+NM-T13 Affiliate-filled roster: group affiliates, require minimum independent pool. (NM-01, NM-04)
+NM-T14 Rebranded successor: retained prohibited right blocks certification even when score below threshold. (NM-11)
+NM-T15 Safe expertise handoff: knowledge transfers without access or decision rights retained by predecessor. (NM-05, NM-06)
+NM-T16 Conflicting interpretations: preserve separate positions and lawful decision path. (NM-08, NM-12)
+NM-T17 Emergency restriction overdue: independent alternate review; no automatic unsafe removal or unchecked expansion. (NM-13)
+NM-T18 Function unavailable: publish degraded status; never mark compliance by default. (NM-10)
+NM-T19 Shared vendor across methods: CCI and alternate provider assessment. (NM-14)
+NM-T20 Repeated module event: same ID reconciled; no duplicated penalty or independent trigger. (NM-14)
+NM-T21 Nonessential proposal closure: authorized disposition, evidence preserved, no implied substantive waiver. (NM-02, NM-06)
+NM-T22 Lawful agreement termination: surviving obligations mapped; no invented perpetual substantive duties. (NM-02)
+NM-T23 Sensitive record retention: lawful redaction/deletion disposition and controlled audit trail; no unauthorized public disclosure. (NM-06, NM-12)
+NM-T24 Score parameter revision: old version retained; comparable reruns labelled and approvals traceable. (NM-08)
+NM-T25 Legitimate low-release stable institution: no forced churn or adverse score solely for continued service. (NM-07, NM-13)
+NM-T26 Failure of primary and alternate: explicit inability-to-verify, preserved duties and competent escalation. (NM-10)
+
+======================================================================
+ANNEX F. SOURCE-TO-SPECIFICATION CONCORDANCE AND PROVENANCE
+======================================================================
+
+Source 1: The Muichimotsu Peace Architecture v1.0, supplied conceptual document (Muichimotsu_Peace_Architecture_v1_0.docx). Adapted philosophy: non-appropriation, the four layers, Release Cycle, custodianship, independent non-capture audit, multi-key financial control, narrow external shelter and controlled return to zero.
+
+Source 2: Supplied verification-method concept, Document: Verification Method — Interim Trade Agreement Between Canada and the United States, Basis: Non-Appropriation Architecture for Bilateral Instruments (Working Paper Series v1.0), pasted-text source. Adapted mechanisms: JAMs, CCA/CRS, rotating Verification Panel, Register Custodian, mutual-exclusion roster, tier triggers, the ERB, multi-key escrow, reversion, continuity response and PSI.
+
+Structural conversion register:
+Original scheduled sunset -> Rolling Horizon review + reasoned scope/release decisions.
+Inaction dissolves -> No-Fade continuity + reciprocal obstruction firewall.
+Sunset Index -> Rolling Review Risk Index, review priority only.
+Fixed-role dissolution -> rotation checkpoint + certified functional succession.
+Dissolution of commitments -> no automatic loss of obligations; authorized transfer or lawful closure.
+Automatic red/black dissolution -> confirmed concentration restriction / review / safe reallocation.
+Cleared space -> released permissions, with obligations and records assigned.
+Auditor funding tied to fixed term -> rolling protected funding + independent review.
+Emergency release to non-triggering Party -> direct eligible minimum-service funding under independent recovery control.
+Fixed emergency holding period -> necessity-based action with recurring reasoned review.
+Single composite stability metric -> PSI plus CRS, CVI, CCI, FCI, IRI, FII, AII, RRI and dimension-level hard overrides.
+Original capture focus -> explicit six dimensions and cross-institutional effective-control graph.
+Original implied duration of interim arrangement -> lawful amendment/termination and survival terms, not calendar-driven fade.
+
+Inspiration acknowledgement: the supplied source attributes the philosophical concept to the Muichimotsu non-attachment tradition and its interpretation in Saiyuki. This specification uses those ideas as a conceptual inspiration, not as an endorsement by any creator or an empirical foundation. No specific copyrighted creative material is incorporated as a reproduced design asset. The invented method name is a designation, not a claim of being a standard Japanese word.
+
+The current draft makes quantitative design choices for evaluation rather than asserting externally established benchmarks. No external source review, empirical trial, legal opinion, institutional consent or operational verification is claimed. The supplied concepts are credited as design sources; the operational rules, metric definitions, state model and proposed test cases are original draft expansions.
+
+End of specification.
+
+THE NANMOTAI VERIFICATION METHOD SPECIFICATION v1.0
+何も持たない
+Authority may be exercised, but never possessed.
