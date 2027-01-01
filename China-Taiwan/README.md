@@ -1,1 +1,7 @@
-test
+Cross-Strait Relations: Peaceful Engagement and Regional Stabilization Frameworks
+
+This directory contains independently developed diplomatic frameworks and supporting mechanisms intended to encourage constructive dialogue, peaceful engagement, mutual understanding, and long-term stability across the Taiwan Strait and the wider region. These materials explore practical opportunities for de-escalation, confidence-building, crisis prevention, economic continuity, humanitarian cooperation, and the reduction of misunderstandings that could contribute to unintended escalation.
+
+The frameworks are offered without prejudice to existing political, constitutional, legal, or territorial positions. They neither seek to prescribe a particular political outcome nor require any participant to relinquish its stated position as a precondition for constructive engagement. Their primary purpose is to identify areas of shared interest and provide adaptable mechanisms through which differences may be addressed peacefully, with due regard for historical sensitivities, human welfare, and regional security.
+
+All original materials are freely donated for consideration under the **CC0 1.0 Universal Public Domain Dedication**. They may be adopted, adapted, reproduced, or incorporated into other diplomatic initiatives without restriction. These materials do not represent any government, political organization, or interested party and are offered in good faith in the interest of peaceful coexistence, mutual prosperity, and enduring regional stability.
