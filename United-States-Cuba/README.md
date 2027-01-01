@@ -1,1 +1,7 @@
-test
+United States–Cuba Relations: Diplomatic Engagement and Bilateral Stabilization Frameworks
+
+This directory contains independently developed diplomatic frameworks, protocols, and supporting mechanisms intended to encourage constructive engagement, peaceful coexistence, and the gradual improvement of relations between the United States and Cuba. These materials explore practical pathways toward diplomatic normalization, reciprocal confidence-building, economic cooperation, humanitarian relief, trade and sanctions-related dispute resolution, migration management, and regional security.
+
+The frameworks are offered with respect for the sovereignty, national dignity, cultural heritage, and legitimate security concerns of both nations. They acknowledge the historical complexities of bilateral relations, including longstanding political differences, economic restrictions, property claims, and humanitarian concerns. Rather than prescribing ideological alignment or predetermined political outcomes, these materials seek to identify areas of shared interest, reduce barriers to constructive engagement, and establish reciprocal, verifiable mechanisms through which cooperation may progressively develop.
+
+All original materials are freely donated for consideration under the **CC0 1.0 Universal Public Domain Dedication**. They may be adopted, adapted, reproduced, or incorporated into other diplomatic initiatives without restriction. These materials do not represent any government, political organization, or commercial interest and are offered in good faith in the interest of peaceful coexistence, human dignity, mutual prosperity, and enduring stability throughout the Caribbean and the wider Americas.
