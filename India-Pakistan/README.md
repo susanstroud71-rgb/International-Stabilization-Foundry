@@ -1,1 +1,7 @@
-test
+India–Pakistan Relations: Diplomatic Engagement and Regional Stabilization Frameworks
+
+This directory contains independently developed diplomatic frameworks, protocols, and supporting mechanisms intended to encourage peaceful engagement, constructive dialogue, and long-term stability between India and Pakistan. These materials explore practical pathways toward de-escalation, confidence-building, crisis prevention, humanitarian protection, water resource cooperation, economic opportunities, and the reduction of conventional and nuclear escalation risks.
+
+The frameworks are offered with respect for the sovereignty, national dignity, security concerns, cultural heritage, and historical sensitivities of both nations. They do not seek to predetermine the resolution of territorial disputes or prejudge existing legal and political positions. Instead, they aim to identify areas of mutual interest and establish adaptable mechanisms through which differences may be addressed peacefully, cooperation may be strengthened, and the well-being of affected communities may be safeguarded.
+
+All original materials are freely donated for consideration under the **CC0 1.0 Universal Public Domain Dedication**. They may be adopted, adapted, reproduced, or incorporated into other diplomatic initiatives without restriction. These materials do not represent any government, political organization, religious institution, or negotiating party and are offered in good faith in the interest of peace, mutual prosperity, humanitarian welfare, and enduring stability throughout South Asia.
